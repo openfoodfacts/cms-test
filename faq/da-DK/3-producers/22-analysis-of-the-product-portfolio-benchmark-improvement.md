@@ -1,23 +1,23 @@
 ---
-title: "{{< fa chart-bar size=2x >}} Analysis of the product portfolio (benchmark, improvement...)"
+title: "{{< fa chart-bar size=2x >}} Analyse af produktporteføljen (benchmark, forbedring...)"
 description: "1 question"
 lang: en-gb
 order: 22
 category-level: 1
-icon: chart-bar
+icon: søjlediagram
 ---
 
-{{< fa "chart-bar" size=3x >}}
+{{< fa "søjlediagram" size=3x >}}
 
-## How to access the reformulation recommandation to improve the Nutri-Score of my products?
+## Hvordan får jeg adgang til anbefalingerne om reformulering for at forbedre mine produkters ernæringsscore?
 
-When you are on the home page of the Producers Platform:
+Når du er på producentplatformens startside:
 
-1. click on the link "→ Number of products with improvement opportunities" at the top of the page.
+1. klik på linket "→ Antal produkter med forbedringsmuligheder" øverst på siden.
 
-2. you can consult all the opportunities detected by our system to improve your products
+2. du kan konsultere alle de muligheder, som vores system har opdaget for at forbedre dine produkter
 
-3. clicking on a type of opportunity will lead you to the list of products that are subject to improvement.
+3. klik på en type mulighed vil føre dig til listen over produkter, der er genstand for forbedring.
 
 → For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
