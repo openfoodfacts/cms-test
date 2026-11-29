@@ -1,37 +1,37 @@
 ---
-title: "{{< fa box size=2x >}} Manage my products"
-description: "16 questions"
+title: "{{< fa box size=2x >}} Administrer mine produkter"
+description: "16 spørgsmål"
 lang: en-gb
 order: 21
 category-level: 1
-icon: box
+icon: boks
 ---
 
-{{< fa "box" size=3x >}}
+{{< fa "boks" size=3x >}}
 
-## What guarantees the quality of the data in Open Food Facts?
+## Hvad garanterer kvaliteten af dataene i Open Food Facts?
 
-**To continuously improve the quality of the data we rely on 4 pillars:**
+**For løbende at forbedre datakvaliteten er vi afhængige af 4 forhold:**
 
-1. The community is constantly adding data and photos and is a veritable patrol of reviewers.
+1. Fællesskabet tilføjer konstant data og fotos og er en veritabel patrulje af anmeldere.
 
-2. We have set logic rules to identify errors on the product sheets.For example: if the sum of the weight of the ingredients is greater than the total weight of the product, there is an anomaly. We have around 50 others quality checks.
+2. Vi har fastsat logiske regler til at identificere fejl på produktarket.For eksempel: Hvis summen af vægten af ingredienserne er større end den samlede vægt af produktet, er der en anomali. Vi har omkring 50 andre kvalitetskontroller.
 
-3. Thanks to Machine Learning, we limit the risk of input errors. Our technology allows us to extract textual data from photos taken by contributors
+3. Takket være maskinlæring begrænser vi risikoen for inputfejl. Vores teknologi giver os mulighed for at udtrække tekstdata fra fotos taget af bidragydere
 
-4. Thanks to the support of Santé Publique France, we developed a portal allowing producers to upload their mass-produced data and thus correct/complete the community's contributions.
+4. Takket være støtte fra Santé Publique France har vi udviklet en portal, der giver producenter mulighed for at uploade deres masseproducerede data og dermed korrigere/fuldføre fællesskabets bidrag.
 
 ---
 
-## How to add products?
+## Hvordan tilføjer man produkter?
 
-To add products to our platform, you first need to decide how you want to proceed. There are 4 options:
+For at tilføje produkter til vores platform, skal du først beslutte, hvordan du vil fortsætte. Der er 4 muligheder:
 
-- **Manually**: if you have a small number of products, it is still possible to create each product sheet by hand on the Pro Platform.
+- **Manuelt**: Hvis du har et lille antal produkter, er det stadig muligt at oprette hvert produktark manuelt på Pro-platformen.
 
-- **Via a spreadsheet import**: you can download the spreadsheet [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) provided by Open Food Facts, or import directly an extraction from your IT system into the Pro platform.
+- **Via import af regneark**: Du kan downloade regnearksskabelonen (https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) fra Open Food Facts eller importere et uddrag direkte fra dit IT-system til Pro-platformen.
 
-- **Via product catalogues' connectors**. If you are client at EQUADIS, AGENA3000 or BAYARD, you can upload data in Open Food Facts in 1 click. If you are working with another PIM (Product Information Management), please contact us : producers@openfoodfacts.org
+- **Via produktkatalogernes forbindelser**. If you are client at EQUADIS, AGENA3000 or BAYARD, you can upload data in Open Food Facts in 1 click. If you are working with another PIM (Product Information Management), please contact us : producers@openfoodfacts.org
 
 - **Via a tailored connexion** between your company and Open Food Facts. If you count more than 1000 products in your portfolio, we can discuss the opportunity of build a specific connector to ease the data transfer.
 
@@ -171,7 +171,7 @@ You can access the pro platform’s tutorials:
 
 - Directly on [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
 
-→ You can also download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
+→ Du kan også downloade vores [brugervejledning](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
 
 ---
 
