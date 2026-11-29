@@ -1,29 +1,29 @@
 ---
-title: "{{< fa cube size=2x >}} Packaging"
+title: "{{< fa kubestørrelse=2x >}} Emballage"
 description: "3 questions"
 lang: en-gb
 order: 24
 category-level: 1
-icon: cube
+icon: terning
 ---
 
-{{< fa "cube" size=3x >}}
+{{< fa "terning" size=3x >}}
 
-## How can I add my packaging data to Open Food Facts?
+## Hvordan kan jeg tilføje mine emballagedata til Open Food Facts?
 
-As a producer, the most efficient way to add packaging data to your products is by filling in this [excel spreadsheet](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) the necessary information, from column "AU".
+Som producent er den mest effektive måde at tilføje emballagedata til dine produkter ved at udfylde de nødvendige oplysninger fra kolonnen "AU" i dette [Excel-regneark](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl).
 
-For each packaging component, you will need to enter:
+For hver emballagekomponent, skal du angive:
 
-- The number of units (ex: **4** pots of yogurts)
+- Antallet af enheder (f.eks.: **4** bægre yoghurt)
 
-- The shape (ex: **pot, lid, box, etc**)
+- Formen (f.eks.: **gryde, låg, æske osv.**)
 
-- The material (ex: **PET, paper, glass, etc**)
+- Materialet (f.eks.: **PET, papir, glas osv.**)
 
-- The recycling instruction (ex: **to recycle, to discard, etc**)
+- Genbrugsinstruktionerne (f.eks.: **at genbruge, at kassere osv.**)
 
-- The weight of one empty unit (in gr)
+- Vægten af én tom enhed (i gram)
 
 - The net quantity of product contained per unit
 
@@ -35,15 +35,15 @@ This spreadsheet can then be imported into our platform dedicated to professiona
 
 The "Tackling Food Packaging" project consists of collecting detailed information on the packaging of the most consumed products (shape, material, sorting instructions, weight, capacity).
 
-Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. This information will be freely reusable ("open data").
+Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. Disse oplysninger vil være frit genbrugelige ("åbne data").
 
-**For more info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+**For mere info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producenter)
 
 ---
 
-## Even after the end of the Tackling Food Packaging project, can I still add my packaging data?
+## Selv efter afslutningen af Tackling Food Packaging projektet, kan jeg stadig tilføje mine emballagedata?
 
-Even after the end of the project, it is possible to add packaging data as the packaging fields will remain on our website.
+Selv efter projektets afslutning er det muligt at tilføje emballeringsdata, da emballeringsfelterne forbliver på vores hjemmeside.
 
 ---
 
