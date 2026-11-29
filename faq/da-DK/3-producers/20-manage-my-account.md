@@ -1,5 +1,5 @@
 ---
-title: "{{< fa user size=2x >}} Manage my account"
+title: "{{< fa user size=2x >}} Administrer min konto"
 description: "3 questions"
 lang: en-gb
 order: 20
@@ -9,37 +9,37 @@ icon: bruger
 
 {{< fa "bruger" size=3x >}}
 
-## Can multiple Open Food Facts accounts be linked to a single company?
+## Kan flere Open Food Facts-konti knyttes til en enkelt virksomhed?
 
-Yes, please email [producers@openfoodfacts.org](mailto:support@openfoodfacts.org), so we can link all accounts to the same company.
+Ja, send venligst en e-mail til [producers@openfoodfacts.org](mailto:support@openfoodfacts.org), så vi kan linke alle konti til den samme virksomhed.
 
 ---
 
-## How to convert my Open Food Facts account into a Pro account?
+## Hvordan konverterer jeg min Open Food Facts-konto til en Pro-konto?
 
-You can access the [Pro platform](https://world.pro.openfoodfacts.org/) with your existing account's credentials.
+Du kan få adgang til [Pro-platformen](https://world.pro.openfoodfacts.org/) med dine eksisterende kontooplysninger.
 
-If you are a professional, you will need to use your professional email address so that we can validate your account.
+Hvis du er professionel, skal du bruge din professionelle e-mailadresse, så vi kan validere din konto.
 
 → For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Where can I find documentation to help me use the Pro platform?
+## Hvor kan jeg finde dokumentation til at hjælpe mig med at bruge Pro platformen?
 
-There are a few resources to help you make the most out of the Pro platform.
+Der er et par ressourcer, der kan hjælpe dig med at få mest muligt ud af Pro-platformen.
 
-You are welcome to:
+Du er velkommen til at:
 
-- check our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) - we invite you to download the PDF so that the links are clickable, which will ease your navigation through the document.
+- tjek vores [brugervejledning](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) - vi inviterer dig til at downloade PDF, så linkene er klikbare, som vil lette din navigation gennem dokumentet.
 
-- consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+- se vores [videovejledninger](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
 
-- share feedback or suggestions via [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit)
+- del feedback eller forslag via [denne formular](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit)
 
-- Schedule a call with Manon, our partnerships manager, if you have more questions: [here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
+- Planlæg et opkald med Manon, vores partnerskabschef, hvis du har flere spørgsmål: [her](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
 
-- Contact us via email: producers@openfoodfacts.org
+- Kontakt os via e-mail: producers@openfoodfacts.org
 
 ---
 
