@@ -23,7 +23,7 @@ Vi anbefaler dog, at du prioriterer følgende felter:
 - Allergener
 - og ingredienserne. Dette felt er ikke obligatorisk, men anbefales for optimal brug og bestemmelse af scorerne.
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ For yderligere information, download vores [brugervejledning](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) og/eller se vores [videovejledninger](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
@@ -31,9 +31,9 @@ Vi anbefaler dog, at du prioriterer følgende felter:
 
 Du kan downloade alle tilgængelige data på Open Food Facts. Pas på, dette kræver en masse diskplads, en kraftig computer, hvis du vil bruge et regneark, eller kendskab til R eller Python.
 
-You can also download a subset of the data (your brand for example) thanks to the advanced search.
+Du kan også downloade et udsnit af dataene (f.eks. dit brand) takket være den avancerede søgning.
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ For yderligere information, download vores [brugervejledning](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) og/eller se vores [videovejledninger](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
@@ -48,9 +48,9 @@ Vi er meget glade for, at du har besluttet at bidrage med dine produktdata til f
 
 Tak for din villighed til at deltage i arbejdet med gennemsigtighed i fødevarer!
 
-The best way to share feedback is by filling in [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit).
+Den bedste måde at dele feedback på er ved at udfylde [denne formular](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit).
 
-You can also contact us to make suggestions either via [our forum](https://forum.openfoodfacts.org/) or via [Slack](https://openfoodfacts.slack.com/ssb/redirect).
+Du kan også kontakte os for at komme med forslag enten via [vores forum](https://forum.openfoodfacts.org/) eller via [Slack](https://openfoodfacts.slack.com/ssb/redirect).
 
 Deltag i vores Slack og indtaste kanalen #producers til at komme i kontakt med os.
 
