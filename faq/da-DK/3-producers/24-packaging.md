@@ -1,6 +1,6 @@
 ---
 title: "{{< fa kubestørrelse=2x >}} Emballage"
-description: "3 questions"
+description: "3 spørgsmål"
 lang: en-gb
 order: 24
 category-level: 1
