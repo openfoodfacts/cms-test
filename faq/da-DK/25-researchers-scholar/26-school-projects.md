@@ -1,6 +1,6 @@
 ---
 title: "{{< fa file-o size=2x >}} Skoleprojekter"
-description: "2 questions"
+description: "2 spørgsmål"
 lang: en-gb
 order: 26
 category-level: 1
