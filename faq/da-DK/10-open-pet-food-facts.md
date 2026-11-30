@@ -1,6 +1,6 @@
 ---
 title: "{{< fa paw size=2x >}} Open Pet Food Facts"
-description: "2 questions"
+description: "2 spørgsmål"
 lang: en-gb
 order: 10
 category-level: 0
@@ -9,21 +9,21 @@ icon: paw
 
 {{< fa "paw" size=3x >}}
 
-## Why is there no Nutri-Score for animals?
+## Hvorfor er der ingen Nutri-Score for dyr?
 
-Each animal is different (a snake does not have the same nutritional needs as a cat or a dog)
+Hvert dyr er forskelligt (en slange har ikke de samme ernæringsmæssige behov som en kat eller en hund)
 
-Even within the same type of animal such as dogs, the nutritional needs vary according to the life of the sedentary lifestyle, a possible castration or diseases.
+Selv inden for samme dyretype, såsom hunde, varierer ernæringsbehovet afhængigt af den stillesiddende livsstil, en mulig kastration, alder eller sygdomme.
 
-It is therefore complicated to calculate a score for animal feed without involving dozens of researchers and creating dozens of different algorithms, which has not been done to date.
+Det er derfor kompliceret at beregne en score for dyrefoder uden at involvere snesevis af forskere og skabe snesevis af forskellige algoritmer, hvilket ikke er blevet gjort hidtil.
 
 ---
 
-## Where can I find the Open Pet Food Facts API ?
+## Hvor kan jeg finde Open Pet Food Facts API'en?
 
-Open Pet Food Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Pet Food Facts API.
+Open Pet Food Facts API er 98% den samme som Open Food Facts API, så hvis du bruger Open Food Facts API-dokumentationen, burde du have et ret klart overblik over Open Pet Food Facts API.
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+Bemærk, at funktioner som videnspanelerne, Eco-Score, Nutri-Score ikke understøttes (enten på grund af emnet, eller den gamle kodebase).
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
