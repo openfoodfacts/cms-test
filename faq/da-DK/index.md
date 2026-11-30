@@ -1,6 +1,6 @@
 ---
 # To be translated (strings between quotation marks)
-title: "FAQ - English"
+title: "FAQ - Engelsk"
 lang: "en-gb"
 
 # DO NOT TRANSLATE >>
@@ -10,10 +10,10 @@ listing:
     - "*/index.md"
   include:
     category-level: 0
-  type: grid
+  type: gitter
   grid-columns: 4
   sort: "order"
-  fields: [ title, beskrivelse ]
+  fields: [ titel, beskrivelse ]
   page-size: 100
 
 # << DO NOT TRANSLATE
