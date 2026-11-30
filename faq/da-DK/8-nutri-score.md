@@ -1,6 +1,6 @@
 ---
 title: "{{< fa heartbeat size=2x >}} Nutri-Score"
-description: "3 questions"
+description: "3 spørgsmål"
 lang: en-gb
 order: 8
 category-level: 0
