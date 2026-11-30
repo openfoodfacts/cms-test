@@ -1,10 +1,10 @@
 ---
-title: "{{< fa brands github size=2x >}} Technical FAQ"
+title: "{{< fa brands github size=2x >}} Teknisk FAQ"
 description: "1 question"
 lang: en-gb
 order: 16
 category-level: 0
-icon: brands github
+icon: mærker github
 ---
 
 {{< fa "varemærker" "github" size=3x >}}
