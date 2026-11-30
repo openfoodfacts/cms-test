@@ -21,7 +21,7 @@ Open Food Facts indeholder kun information om emballerede fødevarer. For gennem
 
 **Bemærk:** Listen herunder indeholder nogle af de vigtigste nationale fødevaredatabaser. If you think some other database should be included in the list, please contact us at: [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact)
 
-**List of National Food Databases**
+**Liste over nationale fødevaredatabaser**
 
 -
 
