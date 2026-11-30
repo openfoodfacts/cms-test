@@ -1,21 +1,21 @@
 ---
-title: "{{< fa graduation-cap size=2x >}} Researchers/Scholar"
-description: "1 subcategory"
+title: "{{< fa graduation-cap size=2x >}} Forskere/Stipendiat"
+description: "1 underkategori"
 lang: en-gb
 order: 25
 category-level: 0
-icon: graduation-cap
+icon: dimissionskasket
 listing:
   contents:
     - "*.md"
   include:
     category-level: 1
-  type: grid
+  type: gitter
   grid-columns: 4
   sort: "order"
-  fields: [ title, beskrivelse ]
+  fields: [ titel, beskrivelse ]
   page-size: 100
 ---
 
-{{< fa "graduation-cap" size=3x >}}
+{{< fa "dimissionskasket" size=3x >}}
 
