@@ -9,15 +9,15 @@ icon: mærker github
 
 {{< fa "varemærker" "github" size=3x >}}
 
-## Should I update all language files when I change a source string?
+## Skal jeg opdatere alle sprogfiler, når jeg ændrer en kildestreng?
 
-No you don't. You just need to update the English one
+Nej, det behøver du ikke. Du skal bare opdatere den engelske
 
-- Create your PR
+- Skab din PR
 
-Once it's merged, we will rebase crowdin-trigger manually and the Crowdin translation system triggerd by GitHub Actions will do the rest for other languages.
+Når det er flettet sammen, vil vi manuelt ombasere crowdin-trigger, og Crowdin-oversættelsessystemet, der udløses af GitHub Actions, vil klare resten for andre sprog.
 
-GitHub bot then creates a new PR automatically that we then review.
+GitHub-botten opretter derefter automatisk en ny PR, som vi derefter gennemgår.
 
 ---
 
