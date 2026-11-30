@@ -1,6 +1,6 @@
 ---
-title: "{{< fa user-circle size=2x >}} My Open Food Facts account"
-description: "2 questions"
+title: "{{< fa user-circle size=2x >}} Min Open Food Facts-konto"
+description: "2 spørgsmål"
 lang: en-gb
 order: 1
 category-level: 0
@@ -9,19 +9,19 @@ icon: user-circle
 
 {{< fa "user-circle" size=3x >}}
 
-## I want to delete my account
+## Jeg vil slette min konto
 
-Account deletion now happens directly in your preferences.
+Sletning af konto foregår nu under dine indstillinger.
 
-After login on [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), click on user name on top right corner, choose Account Parameters. It opens your preferences page. Go to the bottom of the page and use the "delete user" action.
+Efter login på [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), klik på brugernavnet i øverste højre hjørne og vælg Konto. Det åbner siden med dine indstillinger. Gå til bunden af siden, og vælg "slet bruger".
 
-If you are unable to login (or reset your password), please contact dpo - at - [openfoodfacts.org](http://openfoodfacts.org), using the email address you use to register account.
+Hvis du ikke kan logge ind (eller nulstille din adgangskode), bedes du kontakte databeskyttelsesmyndigheden på dpo - at - [openfoodfacts.org](http://openfoodfacts.org) ved hjælp af den e-mailadresse, du bruger til at oprette en konto.
 
 ---
 
-## How do I change my username?
+## Hvordan ændrer jeg mit brugernavn?
 
-Unfortunately, it's not possible. If you really want to change, you have to delete your account and create a new one.
+Desværre er det ikke muligt. Hvis du virkelig vil ændre brugernavnet, skal du slette din konto og oprette en ny.
 
 ---
 
