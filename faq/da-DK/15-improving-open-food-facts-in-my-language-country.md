@@ -1,17 +1,17 @@
 ---
-title: "{{< fa globe size=2x >}} Improving Open Food Facts in my language/country"
+title: "{{< fa globe size=2x >}} Forbedring af Open Food Facts på mit sprog/land"
 description: "3 spørgsmål"
 lang: en-gb
 order: 15
 category-level: 0
-icon: globe
+icon: globus
 ---
 
-{{< fa "globe" size=3x >}}
+{{< fa "globus" size=3x >}}
 
-## I would like to add a new logo for labels
+## Jeg vil gerne tilføje et nyt logo til etiketter
 
-Here is the process:
+Her er processen:
 
 - find the **canonical name** of the label in the [labels' taxonomy](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) (it's the first item in the list of the labels' synonyms, eg. en:100% vegetable)
 -
@@ -26,15 +26,15 @@ label on the packaging of a product, there is no need to ask permission.
 
 ---
 
-## How do I translate Open Food Facts to my language ?
+## Hvordan oversætter jeg Open Food Facts til mit sprog?
 
-Head over to [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
+Gå til [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
 
 ---
 
-## How do I translate this FAQ to my language ?
+## Hvordan oversætter jeg denne FAQ til mit sprog?
 
-Please ask contact@openfoodfacts.org for edit access to the knowledge base.
+Bed venligst contact@openfoodfacts.org om at redigere adgang til vidensbasen.
 
 ---
 
