@@ -1,6 +1,6 @@
 ---
 title: "{{< fa chart-line size=2x >}} Om scorerne"
-description: "3 questions"
+description: "3 spørgsmål"
 lang: en-gb
 order: 19
 category-level: 1
