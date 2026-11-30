@@ -33,7 +33,7 @@ du deltage i Facebook-gruppen af bidragydere:
 
 Kontakt producteurs@openfoodfacts.org eller gå direkte til
 
-[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org) then contact \*\*producteurs@openfoodfacts.org \*\*for a special export
+[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org) kontakt da \*\*producteurs@openfoodfacts.org \*\*for en særlig eksport
 
 ---
 
@@ -47,7 +47,7 @@ Siden /data er i øjeblikket nede. Du kan downloade dataene på [https://fr.open
 
 Open Food Facts API er 98% det samme som Open Beauty Facts API, så hvis du bruger Open Food Facts API-dokumentation, bør du have et godt indblik i Open Beauty Facts API.
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+Bemærk, at funktioner som videnspanelerne, Eco-Score, Nutri-Score ikke understøttes (enten på grund af emnet, eller den gamle kodebase).
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
