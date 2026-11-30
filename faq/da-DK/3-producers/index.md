@@ -10,10 +10,10 @@ listing:
     - "*.md"
   include:
     category-level: 1
-  type: grid
+  type: gitter
   grid-columns: 4
   sort: "order"
-  fields: [ title, beskrivelse ]
+  fields: [ titel, beskrivelse ]
   page-size: 100
 ---
 
