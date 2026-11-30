@@ -27,29 +27,29 @@ For the Eco-Score to be calculated exactly, the percentage of each ingredient an
 
 If this information is not already specified in the list of ingredients, you can add a column to mention it, with the following format:
 
-Wheat flour 16% (France)
+Hvedemel 16% (Frankrig)
 
-Chocolate 8% (Ivory Coast, Ecuador)
+Chokolade 8% (Elfenbenskysten, Ecuador)
 
-We need also the components of the packaging in the form of: 1 plastic film to throw away, 1 FSC cardboard box to recycle, 6 PET transparent plastic bottles of 1.5 L to recycle, 6 opaque colored plastic caps, 12 plastic cans 33 cl aluminum.
-
----
-
-## How are the values ​​of the 15 indicators combined?
-
-**To better understand the PEF system, you can read: explanation of the PEF score on the Eco-Score methodological site**
+Vi skal også bruge emballagens komponenter i form af: 1 plastikfilm til bortskaffelse, 1 FSC papkasse til genbrug, 6 gennemsigtige PET-plastflasker på 1,5 l til genbrug, 6 uigennemsigtige farvede plastiklåg, 12 plastikdåser 33 cl aluminium.
 
 ---
 
-## Does the local aspect concern the place of manufacture or the place of origin of the raw materials?
+## Hvordan kombineres værdierne af de 15 indikatorer?
 
-**The local aspect concerns the origin of the raw materials. This is why it is important to enter their percentages as well as their origins in the list of product ingredients or in the field dedicated to the origins of ingredients.**
+**For bedre at forstå PEF-systemet kan du læse: forklaring af PEF-scoren på Eco-Score-metodologiens hjemmeside**
 
 ---
 
-## How to enter the origins of ingredients for the eco-score?
+## Vedrører det lokale aspekt råmaterialernes fremstillingssted eller oprindelsessted?
 
-If you wish to share the information on the origin of the raw materials on your sheets, we invite you to include them in the list of ingredients.
+**Det lokale aspekt vedrører råmaterialernes oprindelse.** Derfor er det vigtigt at indtaste deres procenter samt deres oprindelse i listen over produktets ingredienser eller i feltet for ingrediensernes oprindelse.\*\*
+
+---
+
+## Hvordan indtaster man ingrediensernes oprindelse til eco-scoren?
+
+Hvis du ønsker at dele oplysninger om råmaterialernes oprindelse på dine ark, inviterer vi dig til at inkludere dem i ingredienslisten.
 
 ---
 
