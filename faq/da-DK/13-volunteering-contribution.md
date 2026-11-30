@@ -1,6 +1,6 @@
 ---
-title: "{{< fa edit size=2x >}} Volunteering / Contribution"
-description: "3 questions"
+title: "{{< fa edit size=2x >}} Frivilligt arbejde / Bidrag"
+description: "3 spørgsmål"
 lang: en-gb
 order: 13
 category-level: 0
@@ -9,17 +9,17 @@ icon: rediger
 
 {{< fa "rediger" size=3x >}}
 
-## Is there a way to remove uploaded images for products?
+## Er der en måde at fjerne uploadede billeder af produkter?
 
-Only moderators can remove photos, to avoid potential vandalism.
+Kun moderatorer kan fjerne billeder for at undgå potentiel hærværk.
 
-Just ask on Slack or at **contact@openfoodfacts.org** to remove your duplicates or any inappropriate photos (you should try to provide the barcode number or URL to so).
+Bare spørg på Slack eller på **contact@openfoodfacts.org** for at få fjernet dine dubletter eller upassende fotos (du bør forsøge at oplyse stregkodenummeret eller URL'en for at få det gjort).
 
-We also have a new image report API if you're a programmer.
+Vi har også en ny billedrapport API, hvis du er programmør.
 
 ---
 
-## I'm a designer. How can I help ?
+## Jeg er designer. Hvordan kan jeg hjælpe?
 
 We coordinate all design related activities on [https://github.com/openfoodfacts/openfoodfacts-design](https://github.com/openfoodfacts/openfoodfacts-design) and on a dedicated chat channel. We regularly do team meetings and brainjams on specific challenges.
 
