@@ -1,6 +1,6 @@
 ---
 title: "{{< fa bookmark size=2x >}} Etiketter"
-description: "2 questions"
+description: "2 spørgsmål"
 lang: en-gb
 order: 23
 category-level: 0
