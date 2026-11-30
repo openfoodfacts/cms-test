@@ -1,6 +1,6 @@
 ---
 title: "{{< fa user size=2x >}} Administrer min konto"
-description: "3 questions"
+description: "3 spørgsmål"
 lang: en-gb
 order: 20
 category-level: 1
