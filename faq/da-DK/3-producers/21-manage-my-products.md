@@ -133,14 +133,14 @@ You will be able to complete the data, add images, obtain automatic recommendati
 
 ## How long does it take for producer data to be updated on other app reusing Open Food Facts database?
 
-It depends on the apps. For those that use our APIs, which is the vast majority, it is immediate.  
-For the ones that use our daily exports, it's D+1 provided that they update it.
+It depends on the apps. For dem, der bruger vores API'er, hvilket er langt de fleste, er det øjeblikkeligt.  
+For dem, der bruger vores daglige eksport, er det D+1, forudsat at de opdaterer den.
 
 ---
 
-## Does importing the data from a product record complete or overwrite the existing product record?
+## Fuldfører eller overskriver import af data fra en produktpost den eksisterende produktpost?
 
-We use the barcode to identify products, if you import a record with the same barcode as an existing record, the information will be merged.
+Vi bruger stregkoden til at identificere produkter. Hvis du importerer en post med den samme stregkode som en eksisterende post, vil oplysningerne blive flettet sammen.
 
 For data such as ingredient list, nutritional values (only one correct value possible), the data sent via the producer platform will overwrite the existing data.
 
