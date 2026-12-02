@@ -1,52 +1,52 @@
 ---
-title: "{{< fa mobile size=2x >}} Mobile app"
+title: "{{< fa mobile size=2x >}} Mobilapp"
 description: "4 spørgsmål"
 lang: en-gb
 order: 2
 category-level: 0
-icon: mobile
+icon: mobil
 ---
 
-{{< fa "mobile" size=3x >}}
+{{< fa "mobil" size=3x >}}
 
-## How do I know which version of the app I'm using?
+## Hvordan ved jeg, hvilken version af appen jeg bruger?
 
-Go to **Profile**,
-then **FAQ**, then **About this app.**
+Gå til **Profil**,
+derefter **FAQ**, og derefter **Om denne app.**
 
-You should
-see a version number like 3.4.5+662. Don't forget to tell us the make and model
-of the phone if it's debugging.
-
----
-
-## The app does not scan
-
-This may be due to
-
-- a network problem
-
-- a permissions problem
-
-- a barcode problem
-
-Send us an email via Profile >> Contact Us >> Send us an email.
-
-All relevant information should be attached to your request.
+Du burde
+se et versionsnummer som 3.4.5+662. Glem ikke at fortælle os telefonens mærke og model
+hvis den fejler.
 
 ---
 
-## How can I help with improving the mobile app ?
+## Appen scanner ikke
 
-How can I help with improving the mobile app ?
+Dette kan skyldes
 
-You can [do so on the Mobile app repository](https://github.com/openfoodfacts/smooth-app)
+- et netværksproblem
+
+- et tilladelsesproblem
+
+- et stregkodeproblem
+
+Send os en e-mail via Profil >> Kontakt os >> Send os en e-mail.
+
+Alle relevante oplysninger skal vedlægges din besked.
 
 ---
 
-## Where can I send feedback about the app ?
+## Hvordan kan jeg hjælpe med at forbedre mobilappen?
 
-You can send feedback to mobile@openfoodfacts.org
+Hvordan kan jeg hjælpe med at forbedre mobilappen?
+
+Du kan [gøre det i mobilapp-arkivet](https://github.com/openfoodfacts/smooth-app)
+
+---
+
+## Hvor kan jeg sende feedback om appen?
+
+Du kan sende feedback til mobile@openfoodfacts.org
 
 ---
 
