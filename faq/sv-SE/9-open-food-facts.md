@@ -76,24 +76,24 @@ ta för lång tid att lista alla organisationer som förlitar sig på Open Food 
 plattformen.
 
 - Mer än 100 mobilappar
-  tillgodoser behoven hos många målgrupper: diabetes (VeryDiab), allergier, balanserad kost
-  med hjälp av artificiell intelligens (FoodVisor), funktionsnedsättningar med mera. Vår
-  databas möjliggjorde också skapandet av Yuka.
+tillgodoser behoven hos många målgrupper: diabetes (VeryDiab), allergier, balanserad kost
+med hjälp av artificiell intelligens (FoodVisor), funktionsnedsättningar med mera. Vår
+databas möjliggjorde också skapandet av Yuka.
 - Många webbplatser: CombienDeSucres.fr,
-  CestEmballePresDeChezVous.fr...
+CestEmballePresDeChezVous.fr...
 - Datajournalister: Les Décodeurs du Monde, BFM
-  TV
+TV
 - Forskare i nästan 100 vetenskapliga
-  artiklar
+artiklar
 - Matbanker och solidaritetsbutiker: ett
-  Data For Good-projekt som bygger vidare på ett pilotprojekt som initierades av
-  Franska Röda Korset, med integrering i kassasystemet hos ett litet
-  livsmedelskooperativ.
+Data For Good-projekt som bygger vidare på ett pilotprojekt som initierades av
+Franska Röda Korset, med integrering i kassasystemet hos ett litet
+livsmedelskooperativ.
 - Företag: Terraillon använder våra data
-  för att väcka sina uppkopplade vågar till liv.
+för att väcka sina uppkopplade vågar till liv.
 - Programmeringsskolor (Simplon, Open
-  Classrooms) har införlivat Open Food Facts som ett motiverande projekt i sina
-  kursplaner.
+Classrooms) har införlivat Open Food Facts som ett motiverande projekt i sina
+kursplaner.
 
 ---
 
