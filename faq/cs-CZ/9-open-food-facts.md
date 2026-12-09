@@ -75,24 +75,24 @@ bude trvat příliš dlouho, než budou vyjmenovány všechny organizace, které
 .
 
 - Více než 100 mobilních aplikací
-  řeší potřeby mnoha skupin publika: cukrovka (VeryDiab), alergie, vyváženost potravin
-  prostřednictvím umělé inteligence (FoodVisor), postižení a další. Naše databáze
-  také umožnila vytvoření Yuky.
+řeší potřeby mnoha skupin publika: cukrovka (VeryDiab), alergie, vyváženost potravin
+prostřednictvím umělé inteligence (FoodVisor), postižení a další. Naše databáze
+také umožnila vytvoření Yuky.
 - Mnoho webových stránek: CombienDeSucres.fr,
-  CestEmballePresDeChezVous.fr...
+CestEmballePresDeChezVous.fr...
 - Datoví novináři: Les Décodeurs du Monde, BFM
-  TV
+TV
 - Výzkumníci v téměř 100 vědeckých
-  článcích
+článcích
 - Potravinové banky a solidární obchody: projekt
-  Data For Good navazující na pilotní projekt zahájený
-  Francouzským červeným křížem, integrace do správy hotovosti malého potravinového
-  družstva.
+Data For Good navazující na pilotní projekt zahájený
+Francouzským červeným křížem, integrace do správy hotovosti malého potravinového
+družstva.
 - Společnosti: Terraillon využívá naše data
-  k provozování svých propojených vah.
+k provozování svých propojených vah.
 - Programovací školy (Simplon, Open
-  Classrooms) integrovaly Open Food Facts jako motivační projekt do svých
-  osnov.
+Classrooms) integrovaly Open Food Facts jako motivační projekt do svých
+osnov.
 
 ---
 
