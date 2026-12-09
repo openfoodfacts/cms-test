@@ -74,22 +74,22 @@ We have developped a free platform to let you easily import photos and data abou
 ייקח זמן רב להציג את כל הארגונים שסומכים על פלטפורמת Open Food Facts.
 
 - More than 100 mobile applications
-  address the needs of many audiences: diabetes (VeryDiab), allergies, food
-  balance via artificial intelligence (FoodVisor), disabilities, and more. מסד הנתונים שלנו סיפק את התשתית ליצור את Yuka.
+address the needs of many audiences: diabetes (VeryDiab), allergies, food
+balance via artificial intelligence (FoodVisor), disabilities, and more. מסד הנתונים שלנו סיפק את התשתית ליצור את Yuka.
 - מגוון רחב של אתרים: CombienDeSucres.fr,‏
-  CestEmballePresDeChezVous.fr...
+CestEmballePresDeChezVous.fr...
 - עתונאי נתונים : Les Décodeurs du Monde,‏ BFM
-  TV
+TV
 - חוקרים בכמעט 100 מאמרים מדעיים
 - Food banks and solidarity stores: a
-  Data For Good project in the continuity of a pilot project initiated by the
-  French Red Cross, integration in the cash management of a small food
-  cooperative.
+Data For Good project in the continuity of a pilot project initiated by the
+French Red Cross, integration in the cash management of a small food
+cooperative.
 - Companies: Terraillon uses our data
-  to give life to its connected scales.
+to give life to its connected scales.
 - Programming schools (Simplon, Open
-  Classrooms) have integrated Open Food Facts as a motivating project in their
-  curriculum.
+Classrooms) have integrated Open Food Facts as a motivating project in their
+curriculum.
 
 ---
 
