@@ -9,23 +9,23 @@ icon: dollar
 
 {{< fa "dollar" size=3x >}}
 
-## I’m a retailer and I want to contribute prices. How can I do that?
+## Jeg er detailhandler, og jeg vil gerne bidrage med priser. Hvordan kan jeg gøre det?
 
-You can contribute prices by using [our API](https://prices.openfoodfacts.org/api/docs). If you want to contribute prices at scale, please get in touch with us at [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
+Du kan bidrage med priser ved at bruge [vores API](https://prices.openfoodfacts.org/api/docs). Hvis du ønsker at bidrage med priser i stor skala, bedes du kontakte os på [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
 
 ---
 
-## Do you consider scraping prices from retailers’ websites?
+## Overvejer du at scrape priser fra forhandlernes hjemmesider?
 
-For legal and technical reasons, we don’t consider scraping prices from retailers’ websites as a valid way to contribute to Open Prices. We want to make sure that the prices we collect are accurate and up-to-date, and receiving scraped prices from contributors doesn’t allow us to do that.
+Af juridiske og tekniske grunde overvejer vi ikke at scrape priser fra forhandlernes hjemmesider som en gyldig måde at bidrage til Open Prices på. Vi ønsker at sikre, at de priser, vi indsamler, er nøjagtige og ajourførte, og det mener vi ikke at scrapede priser gør.
 
 Prisscraping er en overvejet mulighed i en fremtidig version af Open Prices, men det vil blive gjort af Open Prices selv, så vi kan have et bevis på prisen baseret på HTML-siden.
 
 ---
 
-## Why is Open Food Facts doing this (Open Prices)?
+## Hvorfor gør Open Food Facts dette (Open Prices)?
 
-Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
+Prisoplysninger er af afgørende betydning for at forstå fødevaresystemer. Det er en vigtig faktor i at forstå omkostningerne ved fødevarer og at fremme sundere kost. Data om Open Prices er en måde at gøre det lettere for forskere, journalister og borgere at få en bedre forståelse af, hvordan fødevarepriserne varierer geografisk og over tid.
 
 ---
 
