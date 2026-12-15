@@ -25,17 +25,17 @@ For hver emballagekomponent, skal du angive:
 
 - Vægten af én tom enhed (i gram)
 
-- The net quantity of product contained per unit
+- Nettomængden af produkt indeholdt pr. enhed
 
-This spreadsheet can then be imported into our platform dedicated to professionals.
+Dette regneark kan derefter importeres til vores platform dedikeret til professionelle.
 
 ---
 
-## What is the Tackling Food Packaging project?
+## Hvad er projektet "Tackling Food Packaging"?
 
-The "Tackling Food Packaging" project consists of collecting detailed information on the packaging of the most consumed products (shape, material, sorting instructions, weight, capacity).
+Projektet "Tackling Food Packaging" består af at indsamle detaljerede oplysninger om emballagen til de mest forbrugte produkter (form, materiale, sorteringsinstruktioner, vægt, kapacitet).
 
-Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. Disse oplysninger vil være frit genbrugelige ("åbne data").
+Baseret på en deltagerbaseret videnskabelig tilgang vil den både afhænge af, at virksomheder accepterer at dele deres emballagedata og spille spillet om gennemsigtighed, og af, at borgerne tillader indsamling af oplysninger om produkter. Disse oplysninger vil være frit genbrugelige ("åbne data").
 
 **For mere info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producenter)
 
