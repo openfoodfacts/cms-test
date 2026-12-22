@@ -9,22 +9,22 @@ icon: key
 
 {{< fa "key" size=3x >}}
 
-## How to access Open Products Facts on iPhone ?
+## Hvordan får man adgang til Open Products Facts på iPhone?
 
-Open Products Facts is available within the main Open Food Facts app. This integration allows iPhone users to access both databases through a single, convenient application.
+Open Products Facts er tilgængelig i Open Food Facts-appen. Denne integration giver iPhone-brugere adgang til begge databaser via én enkelt, praktisk applikation.
 
 ---
 
-## I would like to support Open Products Facts. What can I do ?
+## Jeg vil gerne støtte Open Products Facts. Hvad kan jeg gøre?
 
-Please read our wiki page, we have listed ways to get involved: [https://wiki.openfoodfacts.org/Open_Products_Facts](https://wiki.openfoodfacts.org/Open_Products_Facts)
+Læs venligst vores wikiside. Vi har listet måder at blive involveret på: [https://wiki.openfoodfacts.org/Open_Products_Facts](https://wiki.openfoodfacts.org/Open_Products_Facts)
 
-To support Open Products Facts, you can consider the following options, each tailored to different types of contributions:
+For at understøtte Open Products Facts kan du overveje følgende muligheder, der hver især er tilpasset forskellige typer bidrag:
 
 -
 
-**Philanthropic/State Sponsors for Open Products Facts**:
-Philanthropic contributions are crucial in realizing the vision of a comprehensive circular data platform, product scoring, and circular solutions aggregation, across more that 20000+ categories, a key goal of Open Products Facts. Many essential components of this vision are not yet funded, and your monetary support can make a significant impact. Your donations can help fund critical developments and infrastructure. To contribute financially, please get in touch at contact@openfoodfacts.org
+**Filantropiske/statslige sponsorer for Open Products Facts**:
+Filantropiske bidrag er afgørende for at realisere visionen om en omfattende cirkulær dataplatform, produktscoring og aggregering af cirkulære løsninger på tværs af mere end 20.000 kategorier, et centralt mål for Open Products Facts. Many essential components of this vision are not yet funded, and your monetary support can make a significant impact. Dine donationer kan hjælpe med at finansiere kritisk udvikling og infrastruktur. For at bidrage økonomisk, kontakt venligst contact@openfoodfacts.org
 
 -
 
@@ -42,7 +42,7 @@ Each type of contribution is important to the growth and success of Open Product
 
 ## Where can I find the Open Products Facts API ?
 
-Open Products Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Products Facts API. We also have written dedicated tutorial to allow to implement universal scan in your app.
+Open Products Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Products Facts API. Vi har også skrevet en dedikeret vejledning, der gør det muligt at implementere universel scanning i din app.
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
