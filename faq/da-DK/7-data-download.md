@@ -9,13 +9,13 @@ icon: cloud-download
 
 {{< fa "cloud-download" size=3x >}}
 
-## Where to get the data for a specific country?
+## Hvor kan man finde data for et bestemt land?
 
-Currently, there are no exports dedicated to specific countries.
+I øjeblikket er der ingen eksport dedikeret til bestemte lande.
 
-There are many ways to use our different exports combined with different tools to select the data related to a specific country.
+Der er mange måder at bruge vores forskellige eksporter kombineret med forskellige værktøjer til at udvælge data relateret til et specifikt land.
 
-You can have a look at [some of this techniques on our wiki](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
+Du kan tage et kig på [nogle af disse teknikker på vores wiki](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
 
 ---
 
