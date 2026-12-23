@@ -1,6 +1,6 @@
 ---
 # To be translated (strings between quotation marks)
-title: "FAQ - English"
+title: "FAQ - Inglês"
 lang: "en-gb"
 
 # DO NOT TRANSLATE >>
@@ -19,5 +19,5 @@ listing:
 # << DO NOT TRANSLATE
 ---
 
-# Frequently Asked Questions
+# Perguntas frequentes
 
