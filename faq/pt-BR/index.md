@@ -10,10 +10,10 @@ listing:
     - "*/index.md"
   include:
     category-level: 0
-  type: grid
+  type: grade
   grid-columns: 4
-  sort: "order"
-  fields: [ title, descrição ]
+  sort: "ordem"
+  fields: [ título, descrição ]
   page-size: 100
 
 # << DO NOT TRANSLATE
