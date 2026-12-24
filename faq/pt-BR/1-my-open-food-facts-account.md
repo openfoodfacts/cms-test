@@ -1,13 +1,13 @@
 ---
-title: "{{< fa user-circle size=2x >}} My Open Food Facts account"
-description: "2 questions"
+title: "{{< fa user-circle size=2x >}} Minha conta Open Food Facts"
+description: "2 perguntas"
 lang: en-gb
 order: 1
 category-level: 0
-icon: user-circle
+icon: círculo de usuários
 ---
 
-{{< fa "user-circle" size=3x >}}
+{{< fa "círculo de usuários" size=3x >}}
 
 ## Quero excluir minha conta
 
