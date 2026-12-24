@@ -1,6 +1,6 @@
 ---
 title: "{{< fa paw size=2x >}} Open Pet Food Facts"
-description: "2 questions"
+description: "2 perguntas"
 lang: en-gb
 order: 10
 category-level: 0
