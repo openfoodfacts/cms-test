@@ -1,23 +1,23 @@
 ---
-title: "{{< fa chart-bar size=2x >}} Analysis of the product portfolio (benchmark, improvement...)"
+title: "Análise do portfólio de produtos (benchmark, melhoria...)"
 description: "1 question"
 lang: en-gb
 order: 22
 category-level: 1
-icon: chart-bar
+icon: barra de gráfico
 ---
 
-{{< fa "chart-bar" size=3x >}}
+{{< fa "barra de gráfico" size=3x >}}
 
-## How to access the reformulation recommandation to improve the Nutri-Score of my products?
+## Como posso acessar a recomendação de reformulação para melhorar o Nutri-Score dos meus produtos?
 
-When you are on the home page of the Producers Platform:
+Quando você estiver na página inicial da Plataforma de Produtores:
 
-1. click on the link "→ Number of products with improvement opportunities" at the top of the page.
+1. Clique no link "→ Número de produtos com oportunidades de melhoria" no topo da página.
 
-2. you can consult all the opportunities detected by our system to improve your products
+2. Você pode consultar todas as oportunidades detectadas pelo nosso sistema para melhorar seus produtos.
 
-3. clicking on a type of opportunity will lead you to the list of products that are subject to improvement.
+3. Ao clicar em um tipo de oportunidade, você será direcionado para a lista de produtos que podem ser aprimorados.
 
 → Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
 
