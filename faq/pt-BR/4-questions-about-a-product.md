@@ -1,23 +1,23 @@
 ---
-title: "{{< fa shopping-basket size=2x >}} Questions about a product"
+title: "{{< fa shopping-basket size=2x >}} Perguntas sobre um produto"
 description: "1 question"
 lang: en-gb
 order: 4
 category-level: 0
-icon: shopping-basket
+icon: cesta de compras
 ---
 
-{{< fa "shopping-basket" size=3x >}}
+{{< fa "cesta de compras" size=3x >}}
 
-## I have a question / claim about a product
+## Tenho uma pergunta/reclamação sobre um produto.
 
-[https://world.openfoodfacts.org](https://world.openfoodfacts.org/) is a collaborative site created and fed by consumers to be able to decipher labels and compare products.
+[https://world.openfoodfacts.org](https://world.openfoodfacts.org/) é um site colaborativo criado e alimentado por consumidores para que possam decifrar rótulos e comparar produtos.
 
-For more information about a product or a claim, write to the manufacturer. We do not have contact information for manufacturers but they are most often on the packaging.
+Para obter mais informações sobre um produto ou uma alegação, escreva para o fabricante. Não possuímos informações de contato dos fabricantes, mas elas geralmente constam na embalagem.
 
-If you want to help us bring more transparency to consumers like you or us, you can use our iPhone or Android app to add products: [https://openfoodfacts.app](https://openfoodfacts.app/)
+Se você quiser nos ajudar a trazer mais transparência para consumidores como você ou nós, pode usar nosso aplicativo para iPhone ou Android para adicionar produtos: [https://openfoodfacts.app](https://openfoodfacts.app/)
 
-And to discuss about the project, you can join the Facebook group of contributors: [https://www.facebook.com/groups/openfoodfacts/](https://www.facebook.com/groups/openfoodfacts/) or chat with the other contributors on Slack:
+E para discutir sobre o projeto, você pode participar do grupo de colaboradores no Facebook: [https://www.facebook.com/groups/openfoodfacts/](https://www.facebook.com/groups/openfoodfacts/) ou conversar com os outros colaboradores no Slack:
 
 [https://slack.openfoodfacts.org](https://slack.openfoodfacts.org/)
 
