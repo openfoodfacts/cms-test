@@ -1,37 +1,37 @@
 ---
-title: "{{< fa box size=2x >}} Manage my products"
-description: "16 questions"
+title: "Gerenciar meus produtos"
+description: "16 perguntas"
 lang: en-gb
 order: 21
 category-level: 1
-icon: box
+icon: caixa
 ---
 
-{{< fa "box" size=3x >}}
+{{< fa "caixa" size=3x >}}
 
-## What guarantees the quality of the data in Open Food Facts?
+## O que garante a qualidade dos dados no Open Food Facts?
 
-**To continuously improve the quality of the data we rely on 4 pillars:**
+**Para melhorar continuamente a qualidade dos dados, contamos com 4 pilares:**
 
-1. The community is constantly adding data and photos and is a veritable patrol of reviewers.
+1. A comunidade está constantemente adicionando dados e fotos, sendo uma verdadeira patrulha de revisores.
 
-2. We have set logic rules to identify errors on the product sheets.For example: if the sum of the weight of the ingredients is greater than the total weight of the product, there is an anomaly. We have around 50 others quality checks.
+2. Definimos regras lógicas para identificar erros nas fichas de produto.Por exemplo: se a soma do peso dos ingredientes for maior que o peso total do produto, há uma anomalia. Temos cerca de 50 outros controles de qualidade.
 
-3. Thanks to Machine Learning, we limit the risk of input errors. Our technology allows us to extract textual data from photos taken by contributors
+3. Graças ao aprendizado de máquina, limitamos o risco de erros de entrada. Nossa tecnologia nos permite extrair dados textuais de fotos tiradas por colaboradores.
 
-4. Thanks to the support of Santé Publique France, we developed a portal allowing producers to upload their mass-produced data and thus correct/complete the community's contributions.
+4. Graças ao apoio da Santé Publique France, desenvolvemos um portal que permite aos produtores carregar os dados de sua produção em massa e, assim, corrigir/complementar as contribuições da comunidade.
 
 ---
 
-## How to add products?
+## Como adicionar produtos?
 
-To add products to our platform, you first need to decide how you want to proceed. There are 4 options:
+Para adicionar produtos à nossa plataforma, primeiro você precisa decidir como deseja proceder. Existem 4 opções:
 
-- **Manually**: if you have a small number of products, it is still possible to create each product sheet by hand on the Pro Platform.
+- **Manualmente**: se você tiver um número pequeno de produtos, ainda é possível criar cada ficha de produto manualmente na Plataforma Pro.
 
-- **Via a spreadsheet import**: you can download the spreadsheet [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) provided by Open Food Facts, or import directly an extraction from your IT system into the Pro platform.
+- **Via importação de planilha**: você pode baixar a planilha [modelo](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) fornecida pelo Open Food Facts ou importar diretamente uma extração do seu sistema de TI para a plataforma Pro.
 
-- **Via product catalogues' connectors**. If you are client at EQUADIS, AGENA3000 or BAYARD, you can upload data in Open Food Facts in 1 click. If you are working with another PIM (Product Information Management), please contact us : producers@openfoodfacts.org
+- **Através dos conectores dos catálogos de produtos**. Se você é cliente da EQUADIS, AGENA3000 ou BAYARD, pode carregar dados no Open Food Facts com um único clique. Se você estiver trabalhando com outro PIM (Product Information Management - Gestão de Informações de Produto), entre em contato conosco: producers@openfoodfacts.org
 
 - **Via a tailored connexion** between your company and Open Food Facts. If you count more than 1000 products in your portfolio, we can discuss the opportunity of build a specific connector to ease the data transfer.
 
@@ -55,32 +55,32 @@ There is no limit, you can upload the number of products you want on our platfor
 
 ## É possível excluir produtos que não são mais vendidos?
 
-If you want to remove a product that is no longer available on the market, you just have to check the box "this product is no longer sold" when you edit your product sheet.
+Se você deseja remover um produto que não está mais disponível no mercado, basta marcar a caixa "este produto não é mais vendido" ao editar a ficha do produto.
 
-If you want to remove several products, we recommend you follow the procedure mentioned in the [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf), on p. 18.
+Se você deseja remover vários produtos, recomendamos que siga o procedimento mencionado no [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf), na pág. 18.
 
 You can also contact us via producers@openfoodfacts.org if you have any questions.
 
-When the product is archived, it will no longer appear in Open Food Facts.It will however remain in our database so that we can keep a history of products sold over time.
+Quando o produto for arquivado, ele não aparecerá mais no Open Food Facts.No entanto, o produto permanecerá em nosso banco de dados para que possamos manter um histórico de vendas ao longo do tempo.
 
 ---
 
-## Does company information take precedence over information already present on the platform?
+## As informações da empresa têm prioridade sobre as informações já presentes na plataforma?
 
-When a producer places one of his products online with his producer account and a product sheet already exists, this will complete it.
+Quando um produtor cadastra um de seus produtos online através de sua conta de produtor e já existe uma ficha de produto, isso a completará automaticamente.
 
-The information that the producer will have posted will always have priority and he alone will be able to modify his products when the information is filled in.
+As informações que o produtor tiver publicado terão sempre prioridade e somente ele poderá modificar seus produtos após o preenchimento dessas informações.
 
-If the data sent via the platform is fragmented, the information added by the community from the packaging may complete it.
+Caso os dados enviados pela plataforma estejam fragmentados, as informações adicionadas pela comunidade a partir do empacotamento podem completá-los.
 
 ---
 
-## In what format should I send my data?
+## Em que formato devo enviar meus dados?
 
-A [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) is provided by Open Food Facts.
+Um [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) é fornecido pelo Open Food Facts.
 
-However, any spreadsheet format (xlsx, csv) will be importable in the platform.  
-Our algorithm is designed to automatically match the attributes from your file, with the ones present in Open Food Facts. Beware to always double-check the matching stage as you may need to adjust manually some of them.
+No entanto, qualquer formato de planilha (xlsx, csv) poderá ser importado para a plataforma.  
+Nosso algoritmo foi projetado para combinar automaticamente os atributos do seu arquivo com os presentes no Open Food Facts. Tenha sempre o cuidado de verificar novamente a etapa de correspondência, pois pode ser necessário ajustar manualmente algumas delas.
 
 If your information is fragmented between several spreadsheets, you can import them consecutively - making sure to do the matching if the format changes.
 
@@ -119,59 +119,59 @@ Estamos, portanto, felizes por poder importar seus produtos para o projeto que l
 
 ---
 
-## Product data from my company is available on Open Food Facts. Is it possible to take control of the associated producer account?
+## Product data from my company is available on Open Food Facts. É possível assumir o controle da conta do produtor associada?
 
-Yes of course! You can take control of the associated producer account by creating an Open Food Facts account with your business address. When you register, mention the name of the organization present on the form to be able to access the corresponding producer space.
+Sim claro! Você pode assumir o controle da conta do produtor associada criando uma conta no Open Food Facts com o endereço da sua empresa. Ao se cadastrar, mencione o nome da organização presente no formulário para poder acessar o espaço do produtor correspondente.
 
-A short validation step will be necessary to ensure that you are indeed the producer.
+Uma breve etapa de validação será necessária para garantir que você seja realmente o produtor.
 
-You will be able to complete the data, add images, obtain automatic recommendations for improving the Nutri-Score, and much more. All this is of course completely free. You can also connect a third-party product data management system such as EQUADIS , AGENA3000 and Bayard consulting.
+Você poderá completar os dados, adicionar imagens, obter recomendações automáticas para melhorar o Nutri-Score e muito mais. Tudo isso é, obviamente, completamente gratuito. Você também pode conectar um sistema de gerenciamento de dados de produtos de terceiros, como EQUADIS, AGENA3000 e Bayard Consulting.
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
-
----
-
-## How long does it take for producer data to be updated on other app reusing Open Food Facts database?
-
-It depends on the apps. For those that use our APIs, which is the vast majority, it is immediate.  
-For the ones that use our daily exports, it's D+1 provided that they update it.
+→ Para mais detalhes, convidamos você a baixar nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Does importing the data from a product record complete or overwrite the existing product record?
+## Quanto tempo demora para que os dados do produtor sejam atualizados em outros aplicativos que reutilizam o banco de dados Open Food Facts?
 
-We use the barcode to identify products, if you import a record with the same barcode as an existing record, the information will be merged.
-
-For data such as ingredient list, nutritional values (only one correct value possible), the data sent via the producer platform will overwrite the existing data.
-
-For data such as labels/categories/brands (several correct values possible), the information is merged. If data is incorrect on the public platform, you can modify the product sheet on the public platform to remove the incorrect values.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+Depende dos aplicativos. Para aqueles que usam nossas APIs, que são a grande maioria, é imediato.  
+Para aqueles que utilizam nossas exportações diárias, o prazo é D+1, desde que atualizem o sistema.
 
 ---
 
-## Is the order of ingredients important?
+## A importação de dados de um registro de produto completa ou sobrescreve o registro de produto existente?
 
-The order of the ingredientsis important: it represents the order by quantity.
-The best way to fill the ingredients is to follow exactly what is written on the packaging. That's why it is also so important to have photos of the ingredients printed.
+Usamos o código de barras para identificar os produtos. Se você importar um registro com o mesmo código de barras de um registro existente, as informações serão mescladas.
+
+Para dados como lista de ingredientes e valores nutricionais (apenas um valor correto é possível), os dados enviados pela plataforma do produtor substituirão os dados existentes.
+
+Para dados como rótulos/categorias/marcas (vários valores corretos possíveis), as informações são mescladas. Caso os dados estejam incorretos na plataforma pública, você pode modificar a ficha do produto na plataforma pública para remover os valores incorretos.
+
+→ Para mais detalhes, convidamos você a baixar nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Can I send images via AGENA3000 too?
+## A ordem dos ingredientes é importante?
 
-You can send images but in practice only the main image will be selected automatically, the other images will be sent, but not cropped / selected for ingredients, nutrition etc.
+A ordem dos ingredientes é importante: ela representa a ordem por quantidade.
+A melhor maneira de colocar os ingredientes é seguir exatamente o que está escrito na embalagem. Por isso, é tão importante ter fotos dos ingredientes impressas.
 
 ---
 
-## How to access the Pro platform’s tutorials?
+## Posso enviar imagens também pelo AGENA3000?
 
-You can access the pro platform’s tutorials:
+Você pode enviar imagens, mas na prática apenas a imagem principal será selecionada automaticamente; as outras imagens serão enviadas, mas não recortadas/selecionadas para ingredientes, informações nutricionais etc.
 
-- Via the pro platform itself: [https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+---
 
-- Directly on [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+## Como acessar os tutoriais da plataforma Pro?
 
-→ You can also download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
+Você pode acessar os tutoriais da plataforma profissional:
+
+- Através da própria plataforma profissional: [https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+
+- Diretamente no [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+
+→ Você também pode baixar nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
 
 ---
 
