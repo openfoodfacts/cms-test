@@ -1,6 +1,6 @@
 ---
 title: "{{< fa bookmark size=2x >}} Labels"
-description: "2 questions"
+description: "2 perguntas"
 lang: en-gb
 order: 23
 category-level: 0
