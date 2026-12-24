@@ -1,5 +1,5 @@
 ---
-title: "{{< fa chart-line size=2x >}} About the scores"
+title: "{{< fa chart-line size=2x >}} Sobre as pontuações"
 description: "3 questions"
 lang: en-gb
 order: 19
@@ -9,29 +9,29 @@ icon: chart-line
 
 {{< fa "chart-line" size=3x >}}
 
-## Who is responsible for calculating the footprint and/or score?
+## Quem é responsável por calcular a pegada ecológica e/ou a pontuação?
 
-The Nutri-Score, NOVA group and Eco-Score are calculated based on the data present in Open Food Facts. Our algorithms strictly follow the official methodologies of these scores.
-
----
-
-## What is the difference between the Eco-Score, the Nutri-Score and the NOVA group?
-
-The purpose of these indicators is to provide easy-to-understand information for the consumer.
-
-The [NOVA group](https://fr.openfoodfacts.org/nova) deals with the transformation of the product, the[Eco-Score](https://fr.openfoodfacts.org/ecoscore) with its environmental impact and the [Nutri-Score](https://fr.openfoodfacts.org/nutriscore) with the nutritional elements, knowing that the more a product has scores close to A, the more qualitative it is.
-
-The 3 scores do not deal with the same elements. It is therefore not possible to compare them with each other.
+O Nutri-Score, o grupo NOVA e o Eco-Score são calculados com base nos dados presentes no Open Food Facts. Nossos algoritmos seguem rigorosamente as metodologias oficiais dessas pontuações.
 
 ---
 
-## Is it possible to simulate the Eco-Score or Nutri-Score of my products?
+## Qual a diferença entre o Eco-Score, o Nutri-Score e o grupo NOVA?
 
-By registering on the producers' platform and upload your products' data, you can compute the Nutri-Score and Eco-Score associated with your products.
+O objetivo desses indicadores é fornecer informações fáceis de entender para o consumidor.
+
+O grupo [NOVA](https://fr.openfoodfacts.org/nova) lida com a transformação do produto, o [Eco-Score](https://fr.openfoodfacts.org/ecoscore) com seu impacto ambiental e o [Nutri-Score](https://fr.openfoodfacts.org/nutriscore) com os elementos nutricionais, sabendo que quanto mais próximo de A for a pontuação de um produto, mais qualitativo ele é.
+
+As 3 pontuações não tratam dos mesmos elementos. Portanto, não é possível compará-los entre si.
+
+---
+
+## É possível simular o Eco-Score ou o Nutri-Score dos meus produtos?
+
+Ao se cadastrar na plataforma de produtores e enviar os dados de seus produtos, você poderá calcular o Nutri-Score e o Eco-Score associados a eles.
 
 
 
-However, you must delete it once the simulation has been carried out so that it is not exported to the public platform with the products already marketed in your range.
+No entanto, você deve excluí-lo assim que a simulação for realizada, para que ele não seja exportado para a plataforma pública junto com os produtos já comercializados em sua linha.
 
 → Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
 
