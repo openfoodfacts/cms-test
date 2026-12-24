@@ -1,5 +1,5 @@
 ---
-title: "{{< fa brands github size=2x >}} Technical FAQ"
+title: "{{< fa brands github size=2x >}} Perguntas frequentes técnicas"
 description: "1 question"
 lang: en-gb
 order: 16
@@ -9,15 +9,15 @@ icon: brands github
 
 {{< fa "marcas" "github" size=3x >}}
 
-## Should I update all language files when I change a source string?
+## Devo atualizar todos os arquivos de idioma quando altero uma string de origem?
 
-No you don't. You just need to update the English one
+Não, você não precisa. Você só precisa atualizar a versão em inglês.
 
-- Create your PR
+- Crie seu PR
 
-Once it's merged, we will rebase crowdin-trigger manually and the Crowdin translation system triggerd by GitHub Actions will do the rest for other languages.
+Assim que a integração for concluída, faremos o rebase do crowdin-trigger manualmente e o sistema de tradução do Crowdin, acionado pelo GitHub Actions, cuidará do restante para os outros idiomas.
 
-GitHub bot then creates a new PR automatically that we then review.
+O bot do GitHub cria então um novo PR automaticamente, que depois revisamos.
 
 ---
 
