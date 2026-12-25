@@ -1,6 +1,6 @@
 ---
 title: "{{< fa cube size=2x >}} Embalagem"
-description: "3 questions"
+description: "3 perguntas"
 lang: en-gb
 order: 24
 category-level: 1
