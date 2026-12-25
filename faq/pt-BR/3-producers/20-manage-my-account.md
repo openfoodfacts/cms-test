@@ -1,6 +1,6 @@
 ---
 title: "Gerenciar minha conta"
-description: "3 questions"
+description: "3 perguntas"
 lang: en-gb
 order: 20
 category-level: 1
