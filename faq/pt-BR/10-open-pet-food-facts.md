@@ -4,10 +4,10 @@ description: "2 perguntas"
 lang: en-gb
 order: 10
 category-level: 0
-icon: paw
+icon: pata
 ---
 
-{{< fa "paw" size=3x >}}
+{{< fa "pata" size=3x >}}
 
 ## Por que não existem valores nutricionais para animais?
 
@@ -21,9 +21,9 @@ Portanto, é complicado calcular um valor para a alimentação sem envolver dive
 
 ## Onde posso encontrar a API do "Open Pet Food Facts"?
 
-Open Pet Food Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Pet Food Facts API.
+A API Open Pet Food Facts é 98% igual à API Open Food Facts, portanto, se você usar a documentação da API Open Food Facts, terá uma visão bastante clara da API Open Pet Food Facts.
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+Observe que recursos como os Painéis de Conhecimento, Eco-Score e Nutri-Score não são suportados (seja devido ao tema ou à versão antiga do código).
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
