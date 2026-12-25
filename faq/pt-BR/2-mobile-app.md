@@ -1,52 +1,51 @@
 ---
-title: "{{< fa mobile size=2x >}} Mobile app"
+title: "{{< fa mobile size=2x >}} Aplicativo móvel"
 description: "4 perguntas"
 lang: en-gb
 order: 2
 category-level: 0
-icon: mobile
+icon: celular
 ---
 
-{{< fa "mobile" size=3x >}}
+{{< fa "celular" size=3x >}}
 
-## How do I know which version of the app I'm using?
+## Como posso saber qual versão do aplicativo estou usando?
 
-Go to **Profile**,
-then **FAQ**, then **About this app.**
+Acesse **Perfil**,
+, depois **Perguntas frequentes** e, por fim, **Sobre este aplicativo.**
 
-You should
-see a version number like 3.4.5+662. Don't forget to tell us the make and model
-of the phone if it's debugging.
-
----
-
-## The app does not scan
-
-This may be due to
-
-- a network problem
-
-- a permissions problem
-
-- a barcode problem
-
-Send us an email via Profile >> Contact Us >> Send us an email.
-
-All relevant information should be attached to your request.
+Você deverá ver um número de versão como 3.4.5+662. Não se esqueça de nos dizer a marca e o modelo
+do telefone se estiver em modo de depuração.
 
 ---
 
-## How can I help with improving the mobile app ?
+## O aplicativo não escaneia.
 
-How can I help with improving the mobile app ?
+Isso pode ser devido a
 
-You can [do so on the Mobile app repository](https://github.com/openfoodfacts/smooth-app)
+- um problema de rede
+
+- um problema de permissões
+
+- um problema de código de barras
+
+Envie-nos um e-mail através de Perfil >> Contate-nos >> Envie-nos um e-mail.
+
+Todas as informações relevantes devem ser anexadas à sua solicitação.
 
 ---
 
-## Where can I send feedback about the app ?
+## Como posso ajudar a melhorar o aplicativo móvel?
 
-You can send feedback to mobile@openfoodfacts.org
+Como posso ajudar a melhorar o aplicativo móvel?
+
+Você pode [fazer isso no repositório do aplicativo móvel](https://github.com/openfoodfacts/smooth-app)
+
+---
+
+## Onde posso enviar feedback sobre o aplicativo?
+
+Você pode enviar comentários para mobile@openfoodfacts.org
 
 ---
 
