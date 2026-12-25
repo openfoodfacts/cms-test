@@ -17,7 +17,7 @@ Open food Facts é um banco de dados aberto operado pela licença ODbl. Assim qu
 
 ## Como eu posso acessar/coletar dados para os meus projetos?
 
-On Open Food Facts’ main page, at the top left corner of the screen, there’s a scrolling menu. At the bottom of it, you’ll find the “advanced search” option, on which you can click. It is then up to you to determine which criteria are the most relevant to your project(s). Once chosen, you’ll be able to download the obtained results by scrolling down at the bottom of the page and clicking on “Download results”.
+Na página principal do Open Food Facts, no canto superior esquerdo da tela, há um menu de rolagem. Na parte inferior, você encontrará a opção "busca avançada", na qual você pode clicar. Caberá a você determinar quais critérios são os mais relevantes para o(s) seu(s) projeto(s). Após selecionar a opção desejada, você poderá baixar os resultados obtidos rolando a página até o final e clicando em “Baixar resultados”.
 
 ---
 
