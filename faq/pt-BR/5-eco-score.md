@@ -1,55 +1,55 @@
 ---
 title: "{{< fa user-plus size=2x >}} Eco-Score"
-description: "5 questions"
+description: "5 perguntas"
 lang: en-gb
 order: 5
 category-level: 0
-icon: user-plus
+icon: usuário-plus
 ---
 
-{{< fa "user-plus" size=3x >}}
+{{< fa "usuário-plus" size=3x >}}
 
-## What is the Eco-Score methodology?
+## O que é a metodologia Eco-Score?
 
-The Eco-Score is based on the calculation of the life cycle analysis produced by ADEME (the ecological transition agency) and INRAE (the national institute for agronomic research). About fifteen components are calculated and linked to create the PEF score.
+O Eco-Score é baseado no cálculo da análise do ciclo de vida produzida pela ADEME (Agência para a Transição Ecológica) e pelo INRAE (Instituto Nacional de Pesquisa Agronômica). Cerca de quinze componentes são calculados e interligados para criar a pontuação PEF.
 
-To this PEF score are added bonuses and maluses (mode of production, origin of
+A essa pontuação PEF são adicionados bônus e penalidades (modo de produção, origem de
 
-ingredients, endangered species, packaging) in order to calculate the Eco-Score.
+ingredientes, espécies ameaçadas de extinção, embalagens) para calcular o Eco-Score.
 
-For more information, see the summary page [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) on Open Food Facts as well as on the Eco-Score consortium website. (Eco-Score presentation [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
-
----
-
-## What type of information must be given for the Eco-Score to be calculated as accurately as possible?
-
-For the Eco-Score to be calculated exactly, the percentage of each ingredient and its origin must be specified.
-
-If this information is not already specified in the list of ingredients, you can add a column to mention it, with the following format:
-
-Wheat flour 16% (France)
-
-Chocolate 8% (Ivory Coast, Ecuador)
-
-We need also the components of the packaging in the form of: 1 plastic film to throw away, 1 FSC cardboard box to recycle, 6 PET transparent plastic bottles of 1.5 L to recycle, 6 opaque colored plastic caps, 12 plastic cans 33 cl aluminum.
+Para obter mais informações, consulte a página de resumo [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) no Open Food Facts, bem como no site do consórcio Eco-Score. (Apresentação do Eco-Score [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
 
 ---
 
-## How are the values ​​of the 15 indicators combined?
+## Que tipo de informação deve ser fornecida para que o Eco-Score seja calculado com a maior precisão possível?
 
-**To better understand the PEF system, you can read: explanation of the PEF score on the Eco-Score methodological site**
+Para que o Eco-Score seja calculado com precisão, é necessário especificar a porcentagem de cada ingrediente e sua origem.
+
+Caso essa informação ainda não esteja especificada na lista de ingredientes, você pode adicionar uma coluna para mencioná-la, com o seguinte formato:
+
+Farinha de trigo 16% (França)
+
+Chocolate 8% (Costa do Marfim, Equador)
+
+Precisamos também dos componentes da embalagem, na forma de: 1 película plástica para descarte, 1 caixa de papelão com certificação FSC para reciclagem, 6 garrafas plásticas transparentes de PET de 1,5 L para reciclagem, 6 tampas plásticas opacas coloridas e 12 latas de alumínio de 33 cl.
 
 ---
 
-## Does the local aspect concern the place of manufacture or the place of origin of the raw materials?
+## Como são combinados os valores dos 15 indicadores?
 
-**The local aspect concerns the origin of the raw materials. This is why it is important to enter their percentages as well as their origins in the list of product ingredients or in the field dedicated to the origins of ingredients.**
+**Para melhor compreender o sistema PEF, consulte a explicação da pontuação PEF no site da metodologia Eco-Score.**
 
 ---
 
-## How to enter the origins of ingredients for the eco-score?
+## O aspecto local diz respeito ao local de fabricação ou ao local de origem das matérias-primas?
 
-If you wish to share the information on the origin of the raw materials on your sheets, we invite you to include them in the list of ingredients.
+**O aspecto local diz respeito à origem das matérias-primas. Por isso, é importante inserir as porcentagens e as origens dos ingredientes na lista de ingredientes do produto ou no campo dedicado à origem dos ingredientes.**
+
+---
+
+## Como inserir a origem dos ingredientes para o Eco-Score?
+
+Caso deseje compartilhar as informações sobre a origem das matérias-primas em suas fichas, convidamos você a incluí-las na lista de ingredientes.
 
 ---
 
