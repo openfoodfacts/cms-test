@@ -1,6 +1,6 @@
 ---
 title: "{{< fa brands github size=2x >}} Perguntas frequentes técnicas"
-description: "1 question"
+description: "1 pergunta"
 lang: en-gb
 order: 16
 category-level: 0
