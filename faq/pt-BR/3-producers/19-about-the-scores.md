@@ -1,6 +1,6 @@
 ---
 title: "{{< fa chart-line size=2x >}} Sobre as pontuações"
-description: "3 questions"
+description: "3 perguntas"
 lang: en-gb
 order: 19
 category-level: 1
