@@ -1,6 +1,6 @@
 ---
 title: "{{< fa book size=2x >}} Motor de Folksonomia"
-description: "1 question"
+description: "1 pergunta"
 lang: en-gb
 order: 31
 category-level: 0
