@@ -33,23 +33,23 @@ Para adicionar produtos à nossa plataforma, primeiro você precisa decidir como
 
 - **Através dos conectores dos catálogos de produtos**. Se você é cliente da EQUADIS, AGENA3000 ou BAYARD, pode carregar dados no Open Food Facts com um único clique. Se você estiver trabalhando com outro PIM (Product Information Management - Gestão de Informações de Produto), entre em contato conosco: producers@openfoodfacts.org
 
-- **Via a tailored connexion** between your company and Open Food Facts. If you count more than 1000 products in your portfolio, we can discuss the opportunity of build a specific connector to ease the data transfer.
+- **Através de uma conexão personalizada** entre a sua empresa e a Open Food Facts. Se o seu portfólio tiver mais de 1000 produtos, podemos discutir a possibilidade de desenvolver um conector específico para facilitar a transferência de dados.
 
-For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+Para mais detalhes, convidamos você a baixar nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Is there a way to automate product updates to the public database?
+## Existe alguma forma de automatizar as atualizações de produtos no banco de dados público?
 
-Yes, if you use EQUADIS, AGENA3000 or BAYARD product catalogues, and set up the right configuration, the import can be done automatically and therefore update the product data on Open Food Facts.
+Sim, se você usar os catálogos de produtos EQUADIS, AGENA3000 ou BAYARD e configurar corretamente, a importação pode ser feita automaticamente e, portanto, os dados do produto no Open Food Facts serão atualizados.
 
 → Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
 
 ---
 
-## Is the number of added products limited?
+## O número de produtos adicionados é limitado?
 
-There is no limit, you can upload the number of products you want on our platform.
+Não há limite, você pode fazer o upload da quantidade de produtos que desejar em nossa plataforma.
 
 ---
 
@@ -59,7 +59,7 @@ Se você deseja remover um produto que não está mais disponível no mercado, b
 
 Se você deseja remover vários produtos, recomendamos que siga o procedimento mencionado no [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf), na pág. 18.
 
-You can also contact us via producers@openfoodfacts.org if you have any questions.
+Você também pode entrar em contato conosco através do endereço producers@openfoodfacts.org caso tenha alguma dúvida.
 
 Quando o produto for arquivado, ele não aparecerá mais no Open Food Facts.No entanto, o produto permanecerá em nosso banco de dados para que possamos manter um histórico de vendas ao longo do tempo.
 
@@ -82,44 +82,44 @@ Um [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_fil
 No entanto, qualquer formato de planilha (xlsx, csv) poderá ser importado para a plataforma.  
 Nosso algoritmo foi projetado para combinar automaticamente os atributos do seu arquivo com os presentes no Open Food Facts. Tenha sempre o cuidado de verificar novamente a etapa de correspondência, pois pode ser necessário ajustar manualmente algumas delas.
 
-If your information is fragmented between several spreadsheets, you can import them consecutively - making sure to do the matching if the format changes.
+Se suas informações estiverem fragmentadas em várias planilhas, você pode importá-las consecutivamente, certificando-se de fazer a correspondência caso o formato mude.
 
-You can also import an Excel file in addition to an EQUADIS or AGENA3000 import, if the data is not yet in your information system. In these cases, don't forget to request an export to the public database from the interface.
-
-→ Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
-
----
-
-## With which product catalogs are you integrated?
-
-Manufacturers can now send their product data and photos in real time from **Equadis,** **AGENA3000 and BAYARD consulting** to Open Food Facts.
-
-You will of course also benefit from the reformulation suggestions and all the features of the platform.
-
-[Our blog post](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration) explains the steps to follow if you are an EQUADIS customer.
-
-If you are an AGENA3000 customer (Product A3 PIM INDUSTRY), you just have to select the recipient "Open Food Facts" when sending your product sheets. [More information on this blog post](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector).
-
-If you are a customer of another product data catalog (Salsify - ex-Alkemics, ConsoTrust, 1worldSync, Akeneo, PIMWorks, etc.) please let us know at [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
+Você também pode importar um arquivo Excel além da importação do EQUADIS ou AGENA3000, caso os dados ainda não estejam em seu sistema de informação. Nesses casos, não se esqueça de solicitar a exportação para o banco de dados público através da interface.
 
 → Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
 
 ---
 
-## How to add products without barcodes via the Pro platform?
+## Com quais catálogos de produtos você está integrado?
 
-For products without a barcode, on the site or on the producer platform, there is a "Product without barcode" button in the left column which allows you to add them. An identifier is then generated automatically.
+Os fabricantes agora podem enviar dados e fotos de seus produtos em tempo real da **Equadis,** **AGENA3000 e BAYARD consulting** para o Open Food Facts.
+
+Você também se beneficiará, naturalmente, das sugestões de reformulação e de todos os recursos da plataforma.
+
+[Nossa postagem no blog](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration) explica os passos a seguir se você for um cliente EQUADIS.
+
+Se você é cliente da AGENA3000 (Produto A3 PIM INDUSTRY), basta selecionar o destinatário "Open Food Facts" ao enviar suas fichas técnicas de produtos. [Mais informações nesta postagem do blog](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector).
+
+Se você é cliente de outro catálogo de dados de produtos (Salsify - ex-Alkemics, ConsoTrust, 1worldSync, Akeneo, PIMWorks, etc.) Por favor, nos informe através do endereço [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
+
+→ Para mais detalhes, convidamos você a baixar o nosso [guia do usuário](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) e/ou consultar nossos [tutoriais em vídeo](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55):-)
+
+---
+
+## Como adicionar produtos sem código de barras através da plataforma Pro?
+
+Para produtos sem código de barras, no site ou na plataforma do produtor, existe um botão "Produto sem código de barras" na coluna da esquerda que permite adicioná-los. Em seguida, um identificador é gerado automaticamente.
 
 ---
 
 ## Podem produtos animais, produtos não alimentares, cosméticos e outros produtos ser integrados no Open Food Facts?
 
-We have created specific projects for cosmetics, for animal feed, as well as for other products:Open Beauty Facts,Open Pet Food FactsandOpen Products Factsrespectively.
+Criamos projetos específicos para cosméticos, ração animal e outros produtos: Open Beauty Facts, Open Pet Food Facts e Open Products Facts, respectivamente.
 Estamos, portanto, felizes por poder importar seus produtos para o projeto que lhes convém.
 
 ---
 
-## Product data from my company is available on Open Food Facts. É possível assumir o controle da conta do produtor associada?
+## Os dados dos produtos da minha empresa estão disponíveis no Open Food Facts. É possível assumir o controle da conta do produtor associada?
 
 Sim claro! Você pode assumir o controle da conta do produtor associada criando uma conta no Open Food Facts com o endereço da sua empresa. Ao se cadastrar, mencione o nome da organização presente no formulário para poder acessar o espaço do produtor correspondente.
 
