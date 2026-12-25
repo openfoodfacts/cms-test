@@ -1,6 +1,6 @@
 ---
 title: "{{< fa shopping-basket size=2x >}} Perguntas sobre um produto"
-description: "1 question"
+description: "1 pergunta"
 lang: en-gb
 order: 4
 category-level: 0
