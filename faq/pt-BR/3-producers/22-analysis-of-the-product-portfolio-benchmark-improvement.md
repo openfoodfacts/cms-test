@@ -1,6 +1,6 @@
 ---
 title: "Análise do portfólio de produtos (benchmark, melhoria...)"
-description: "1 question"
+description: "1 pergunta"
 lang: en-gb
 order: 22
 category-level: 1
