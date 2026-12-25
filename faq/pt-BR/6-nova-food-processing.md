@@ -1,6 +1,6 @@
 ---
 title: "{{< fa flask size=2x >}} NOVA / Processamento de alimentos"
-description: "1 question"
+description: "1 pergunta"
 lang: en-gb
 order: 6
 category-level: 0
