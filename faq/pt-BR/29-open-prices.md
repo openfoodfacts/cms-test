@@ -1,31 +1,31 @@
 ---
-title: "{{< fa dollar size=2x >}} Open Prices"
+title: "{{< fa dollar size=2x >}} Preços de abertura"
 description: "3 perguntas"
 lang: en-gb
 order: 29
 category-level: 0
-icon: dollar
+icon: dólar
 ---
 
-{{< fa "dollar" size=3x >}}
+{{< fa "dólar" size=3x >}}
 
-## I’m a retailer and I want to contribute prices. How can I do that?
+## Sou um varejista e quero contribuir com os preços. Como posso fazer isso?
 
-You can contribute prices by using [our API](https://prices.openfoodfacts.org/api/docs). If you want to contribute prices at scale, please get in touch with us at [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
+Você pode contribuir com preços usando [nossa API](https://prices.openfoodfacts.org/api/docs). Se você deseja contribuir com preços em larga escala, entre em contato conosco pelo endereço <a href="mailto:contact@openfoodfacts.org">contact@openfoodfacts.org</a>.
 
 ---
 
-## Do you consider scraping prices from retailers’ websites?
+## Você já pensaram em extrair preços dos sites dos varejistas?
 
-For legal and technical reasons, we don’t consider scraping prices from retailers’ websites as a valid way to contribute to Open Prices. We want to make sure that the prices we collect are accurate and up-to-date, and receiving scraped prices from contributors doesn’t allow us to do that.
+Por razões legais e técnicas, não consideramos a extração de preços de sites de varejistas como uma forma válida de contribuir para o Open Prices. Queremos garantir que os preços que coletamos sejam precisos e atualizados, e receber preços copiados de colaboradores não nos permite fazer isso.
 
 A coleta de preços é uma opção considerada em uma versão futura do Open Prices, mas ela seria feita pelo próprio Open Prices para podermos ter uma prova do preço com base na página HTML.
 
 ---
 
-## Why is Open Food Facts doing this (Open Prices)?
+## Por que o Open Food Facts está fazendo isso (Open Prices)?
 
-Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
+As informações sobre preços são de suma importância para a compreensão dos sistemas alimentares. É um fator fundamental para entender o custo dos alimentos e promover dietas mais saudáveis. Os dados de preços iniciais são uma forma de facilitar a compreensão, por parte de pesquisadores, jornalistas e cidadãos, de como os preços dos alimentos variam geograficamente e ao longo do tempo.
 
 ---
 
