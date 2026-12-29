@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cloud-download size=2x >}} Data download"
-description: "1 question"
+title: "{{< fa cloud-download size=2x >}} Скачивание данных"
+description: "1 вопрос"
 lang: en-gb
 order: 7
 category-level: 0
@@ -9,13 +9,13 @@ icon: cloud-download
 
 {{< fa "cloud-download" size=3x >}}
 
-## Where to get the data for a specific country?
+## Где получить данные по конкретной стране?
 
-Currently, there are no exports dedicated to specific countries.
+В настоящее время нет экспортов, предназначенных для отдельных стран.
 
-There are many ways to use our different exports combined with different tools to select the data related to a specific country.
+Существует множество способов использовать различные экспорты данных вместе с разными инструментами, чтобы отобрать данные по конкретной стране.
 
-You can have a look at [some of this techniques on our wiki](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
+Вы можете ознакомиться с [некоторыми из этих методов в нашей вики](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
 
 ---
 
