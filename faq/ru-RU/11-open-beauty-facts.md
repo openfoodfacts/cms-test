@@ -1,6 +1,6 @@
 ---
 title: "{{< fa tags size=2x >}} Open Beauty Facts"
-description: "4 questions"
+description: "4 вопроса"
 lang: en-gb
 order: 11
 category-level: 0
@@ -9,45 +9,45 @@ icon: tags
 
 {{< fa "tags" size=3x >}}
 
-## Does Open Beauty Facts have an analysis laboratory?
+## Есть ли у Open Beauty Facts аналитическая лаборатория?
 
-Open Beauty Facts unfortunately does not have an analysis laboratory: we are an association of volunteers whose goal is to create a Wikipedia of cosmetics.
+К сожалению, у Open Beauty Facts нет аналитической лаборатории: мы — ассоциация волонтёров, цель которой — создать «Википедию косметики».
 
-That said, if you would like to help us provide more transparency for
+Тем не менее, если вы хотите помочь нам обеспечить большую прозрачность для
 
-consumers, you can use our iPhone, Android and
+потребителей, вы можете использовать наши приложения для iPhone, Android и
 
-Windows Phone to add products:
+Windows Phone, чтобы добавлять продукты:
 
 [https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner](https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner)
 
-And to exchange and discuss the possible uses of the project, you
+А чтобы обмениваться мнениями и обсуждать возможные способы использования проекта, вы
 
-can join the Facebook group of contributors:
+можете присоединиться к группе участников в Facebook:
 
 [https://www.facebook.com/groups/356858984359591/](https://www.facebook.com/groups/356858984359591/)
 
 ---
 
-## How do I import my products into Open Beauty Facts?
+## Как импортировать свои продукты в Open Beauty Facts?
 
-Contact producteurs@openfoodfacts.org or go directly to
+Напишите на producteurs@openfoodfacts.org или перейдите напрямую на
 
-[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org) then contact \*\*producteurs@openfoodfacts.org \*\*for a special export
-
----
-
-## Where can I download Open Beauty Facts data?
-
-The /data page is currently broken. You can download the data at [https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv](https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv)
+[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org), а затем напишите на **producteurs@openfoodfacts.org**, чтобы получить специальный экспорт.
 
 ---
 
-## Where can I find the Open Beauty Facts API and data exports ?
+## Где скачать данные Open Beauty Facts?
 
-Open Food Facts API is 98% the same as Open Beauty Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Beauty Facts API.
+Страница /data сейчас не работает. Скачать данные можно здесь: [https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv](https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv)
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+---
+
+## Где найти API Open Beauty Facts и выгрузки данных?
+
+API Open Food Facts на 98% совпадает с API Open Beauty Facts, поэтому документация API Open Food Facts должна дать вам достаточно ясное представление об API Open Beauty Facts.
+
+Обратите внимание: такие функции, как информационные панели, Eco-Score и Nutri-Score, не поддерживаются (либо из-за тематики, либо из-за устаревшей кодовой базы).
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
