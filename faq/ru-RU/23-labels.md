@@ -1,6 +1,6 @@
 ---
-title: "{{< fa bookmark size=2x >}} Labels"
-description: "2 questions"
+title: "{{< fa bookmark size=2x >}} Этикетки"
+description: "2 вопроса"
 lang: en-gb
 order: 23
 category-level: 0
@@ -9,15 +9,15 @@ icon: bookmark
 
 {{< fa "bookmark" size=3x >}}
 
-## As a label, is it important to create an account ?
+## Важно ли создать аккаунт, если вы представляете этикетку?
 
-As a label, as you are not the direct producer of the products, you do not need to create a producer’s account.
+Если вы представляете этикетку, вам не нужно создавать аккаунт производителя, поскольку вы не являетесь непосредственным производителем продуктов.
 
 ---
 
-## I am a label, how can I participate in the project?
+## Я представляю этикетку — как я могу участвовать в проекте?
 
-As a label the most relevant thing to do is to contact us **(producers@openfoodfacts.org)** and send us the list of the products on which your label is displayed so that we can add them on the related product sheets.
+Если вы представляете этикетку, самое полезное — связаться с нами **(producers@openfoodfacts.org)** и прислать список продуктов, на которых размещена ваша этикетка, чтобы мы добавили их в соответствующие карточки продуктов.
 
 ---
 
