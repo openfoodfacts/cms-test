@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cube size=2x >}} Packaging"
-description: "3 questions"
+title: "{{< fa cube size=2x >}} Упаковка"
+description: "3 вопроса"
 lang: en-gb
 order: 24
 category-level: 1
@@ -9,41 +9,41 @@ icon: cube
 
 {{< fa "cube" size=3x >}}
 
-## How can I add my packaging data to Open Food Facts?
+## Как добавить данные об упаковке в Open Food Facts?
 
-As a producer, the most efficient way to add packaging data to your products is by filling in this [excel spreadsheet](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) the necessary information, from column "AU".
+Если вы производитель, самый эффективный способ добавить данные об упаковке для ваших продуктов — заполнить эту [таблицу Excel](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) необходимой информацией начиная со столбца «AU».
 
-For each packaging component, you will need to enter:
+Для каждого компонента упаковки необходимо указать:
 
-- The number of units (ex: **4** pots of yogurts)
+- Количество единиц (например: **4** баночки йогурта)
 
-- The shape (ex: **pot, lid, box, etc**)
+- Форма (например: **баночка, крышка, коробка и т. д.**)
 
-- The material (ex: **PET, paper, glass, etc**)
+- Материал (например: **PET, бумага, стекло и т. д.**)
 
-- The recycling instruction (ex: **to recycle, to discard, etc**)
+- Указание по утилизации (например: **переработать, выбросить и т. д.**)
 
-- The weight of one empty unit (in gr)
+- Вес одной пустой единицы (в г)
 
-- The net quantity of product contained per unit
+- Количество продукта нетто в одной единице
 
-This spreadsheet can then be imported into our platform dedicated to professionals.
-
----
-
-## What is the Tackling Food Packaging project?
-
-The "Tackling Food Packaging" project consists of collecting detailed information on the packaging of the most consumed products (shape, material, sorting instructions, weight, capacity).
-
-Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. This information will be freely reusable ("open data").
-
-**For more info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+Затем эту таблицу можно импортировать на нашу платформу для профессионалов.
 
 ---
 
-## Even after the end of the Tackling Food Packaging project, can I still add my packaging data?
+## Что такое проект «Tackling Food Packaging»?
 
-Even after the end of the project, it is possible to add packaging data as the packaging fields will remain on our website.
+Проект «Tackling Food Packaging» заключается в сборе подробной информации об упаковке наиболее часто потребляемых продуктов (форма, материал, инструкции по сортировке, вес, вместимость).
+
+Основанный на подходе гражданской науки, проект будет опираться как на компании, готовые делиться данными об упаковке и играть по правилам прозрачности, так и на граждан, помогающих собирать информацию о продуктах. Эту информацию можно будет свободно использовать повторно («открытые данные»).
+
+**Подробнее:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+
+---
+
+## Можно ли добавлять данные об упаковке даже после завершения проекта «Tackling Food Packaging»?
+
+Даже после завершения проекта добавлять данные об упаковке по-прежнему можно: поля для упаковки останутся на нашем сайте.
 
 ---
 
