@@ -1,6 +1,6 @@
 ---
-title: "{{< fa mobile size=2x >}} Mobile app"
-description: "4 questions"
+title: "{{< fa mobile size=2x >}} Мобильное приложение"
+description: "4 вопроса"
 lang: en-gb
 order: 2
 category-level: 0
@@ -9,44 +9,41 @@ icon: mobile
 
 {{< fa "mobile" size=3x >}}
 
-## How do I know which version of the app I'm using?
+## Как узнать, какая версия приложения у меня установлена?
 
-Go to **Profile**,
-then **FAQ**, then **About this app.**
+Перейдите в **Профиль**, затем в **FAQ**, затем в **Об этом приложении.**
 
-You should
-see a version number like 3.4.5+662. Don't forget to tell us the make and model
-of the phone if it's debugging.
+Вы увидите номер версии, например 3.4.5+662. Не забудьте сообщить нам марку и модель телефона, если речь идёт об отладке.
 
 ---
 
-## The app does not scan
+## Приложение не сканирует
 
-This may be due to
+Это может быть связано с:
 
-- a network problem
+- проблемой с сетью
 
-- a permissions problem
+- проблемой с разрешениями
 
-- a barcode problem
+- проблемой со штрихкодом
 
-Send us an email via Profile >> Contact Us >> Send us an email.
+Отправьте нам письмо через Профиль >> Связаться с нами >> Отправить нам письмо.
 
-All relevant information should be attached to your request.
-
----
-
-## How can I help with improving the mobile app ?
-
-How can I help with improving the mobile app ?
-
-You can [do so on the Mobile app repository](https://github.com/openfoodfacts/smooth-app)
+К запросу следует приложить всю необходимую информацию.
 
 ---
 
-## Where can I send feedback about the app ?
+## Как я могу помочь улучшить мобильное приложение?
 
-You can send feedback to mobile@openfoodfacts.org
+Как я могу помочь улучшить мобильное приложение?
+
+Вы можете [сделать это в репозитории мобильного приложения](https://github.com/openfoodfacts/smooth-app)
+
+---
+
+## Куда я могу отправить отзыв о приложении?
+
+Отзывы можно отправлять на mobile@openfoodfacts.org
 
 ---
 
