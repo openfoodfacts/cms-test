@@ -1,6 +1,6 @@
 ---
-title: "{{< fa user-circle size=2x >}} My Open Food Facts account"
-description: "2 questions"
+title: "{{< fa user-circle size=2x >}} Мой аккаунт Open Food Facts"
+description: "2 вопроса"
 lang: en-gb
 order: 1
 category-level: 0
@@ -9,19 +9,19 @@ icon: user-circle
 
 {{< fa "user-circle" size=3x >}}
 
-## I want to delete my account
+## Хочу удалить свой аккаунт
 
-Account deletion now happens directly in your preferences.
+Теперь удалить аккаунт можно прямо в настройках.
 
-After login on [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), click on user name on top right corner, choose Account Parameters. It opens your preferences page. Go to the bottom of the page and use the "delete user" action.
+Войдя на [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), нажмите на имя пользователя в правом верхнем углу и выберите «Параметры аккаунта». Откроется страница ваших настроек. Перейдите вниз страницы и выберите действие «Удалить пользователя».
 
-If you are unable to login (or reset your password), please contact dpo - at - [openfoodfacts.org](http://openfoodfacts.org), using the email address you use to register account.
+Если вы не можете войти в аккаунт (или сбросить пароль), обратитесь к специалисту по защите данных (DPO) через [openfoodfacts.org](http://openfoodfacts.org), используя адрес электронной почты, указанный при регистрации аккаунта.
 
 ---
 
-## How do I change my username?
+## Как изменить имя пользователя?
 
-Unfortunately, it's not possible. If you really want to change, you have to delete your account and create a new one.
+К сожалению, это невозможно. Если вы действительно хотите изменить имя пользователя, придётся удалить аккаунт и создать новый.
 
 ---
 
