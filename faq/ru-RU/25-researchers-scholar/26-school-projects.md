@@ -1,6 +1,6 @@
 ---
 title: "{{< fa file-o size=2x >}} Школьные проекты"
-description: "2 questions"
+description: "2 вопроса"
 lang: en-gb
 order: 26
 category-level: 1
@@ -17,7 +17,7 @@ Open Food Facts — это открытая база данных, открыт�
 
 ## Как я могу получить доступ и собрать данные для моих проектов?
 
-On Open Food Facts’ main page, at the top left corner of the screen, there’s a scrolling menu. At the bottom of it, you’ll find the “advanced search” option, on which you can click. It is then up to you to determine which criteria are the most relevant to your project(s). Once chosen, you’ll be able to download the obtained results by scrolling down at the bottom of the page and clicking on “Download results”.
+На главной странице Open Food Facts в левом верхнем углу экрана есть прокручиваемое меню. Внизу меню находится пункт «Расширенный поиск», на который можно нажать. Далее вам нужно определить, какие критерии лучше всего подходят для вашего проекта (или проектов). После выбора критериев вы сможете скачать полученные результаты: прокрутите страницу до конца и нажмите «Скачать результаты».
 
 ---
 
