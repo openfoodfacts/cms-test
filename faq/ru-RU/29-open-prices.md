@@ -1,6 +1,6 @@
 ---
 title: "{{< fa dollar size=2x >}} Open Prices"
-description: "3 questions"
+description: "3 вопроса"
 lang: en-gb
 order: 29
 category-level: 0
@@ -9,23 +9,23 @@ icon: dollar
 
 {{< fa "dollar" size=3x >}}
 
-## I’m a retailer and I want to contribute prices. How can I do that?
+## Я розничный продавец и хочу добавлять цены. Как это сделать?
 
-You can contribute prices by using [our API](https://prices.openfoodfacts.org/api/docs). If you want to contribute prices at scale, please get in touch with us at [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
+Вы можете добавлять цены с помощью [нашего API](https://prices.openfoodfacts.org/api/docs). Если вы хотите передавать цены в большом объёме, свяжитесь с нами по адресу [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
 
 ---
 
-## Do you consider scraping prices from retailers’ websites?
+## Рассматриваете ли вы парсинг цен с сайтов розничных продавцов?
 
-For legal and technical reasons, we don’t consider scraping prices from retailers’ websites as a valid way to contribute to Open Prices. We want to make sure that the prices we collect are accurate and up-to-date, and receiving scraped prices from contributors doesn’t allow us to do that.
+По юридическим и техническим причинам мы не считаем парсинг цен с сайтов розничных продавцов допустимым способом пополнения Open Prices. Мы хотим быть уверены, что собираемые цены точны и актуальны, а получение автоматически собранных цен от участников не позволяет нам этого гарантировать.
 
 Возможность извлечения данных о ценах рассматривается в качестве опции в будущей версии Open Prices, но Open Prices будет осуществлять ее самостоятельно, чтобы мы могли получить подтверждение цены на основе HTML-страницы.
 
 ---
 
-## Why is Open Food Facts doing this (Open Prices)?
+## Зачем Open Food Facts это делает (Open Prices)?
 
-Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
+Информация о ценах имеет первостепенное значение для понимания продовольственных систем. Это ключевой фактор для понимания стоимости продуктов питания и продвижения более здорового рациона. Открытие данных о ценах помогает исследователям, журналистам и гражданам лучше понимать, как цены на продукты различаются в зависимости от региона и времени.
 
 ---
 
