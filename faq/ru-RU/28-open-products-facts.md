@@ -1,6 +1,6 @@
 ---
 title: "{{< fa key size=2x >}} Open Products Facts"
-description: "3 questions"
+description: "3 вопроса"
 lang: en-gb
 order: 28
 category-level: 0
@@ -9,40 +9,37 @@ icon: key
 
 {{< fa "key" size=3x >}}
 
-## How to access Open Products Facts on iPhone ?
+## Как открыть Open Products Facts на iPhone?
 
-Open Products Facts is available within the main Open Food Facts app. This integration allows iPhone users to access both databases through a single, convenient application.
-
----
-
-## I would like to support Open Products Facts. What can I do ?
-
-Please read our wiki page, we have listed ways to get involved: [https://wiki.openfoodfacts.org/Open_Products_Facts](https://wiki.openfoodfacts.org/Open_Products_Facts)
-
-To support Open Products Facts, you can consider the following options, each tailored to different types of contributions:
-
--
-
-**Philanthropic/State Sponsors for Open Products Facts**:
-Philanthropic contributions are crucial in realizing the vision of a comprehensive circular data platform, product scoring, and circular solutions aggregation, across more that 20000+ categories, a key goal of Open Products Facts. Many essential components of this vision are not yet funded, and your monetary support can make a significant impact. Your donations can help fund critical developments and infrastructure. To contribute financially, please get in touch at contact@openfoodfacts.org
-
--
-
-**Data Contributors Using the Open Products Facts App**:
-Data contributions are vital for scaling Open Products Facts. By using the Android app to add new product information, update existing entries, or verify data, you help expand and refine the database. This collective effort contributes to building a robust and reliable resource for everyone.
-
--
-
-**Technical Contributors to Open Products Facts**:
-If you have technical skills in areas like programming, data analysis, or user experience design, your expertise can significantly benefit Open Products Facts. Engaging in the development of the app, improving its functionality, or enhancing user interfaces are valuable contributions. To get involved, join the #openproductsfacts Slack channel, where the Open Products Facts community collaborates. You can find a link to this Slack workspace on the Open Food Facts website.
-
-Each type of contribution is important to the growth and success of Open Products Facts, helping to create a more sustainable and informative platform for everyone.
+Open Products Facts доступен в основном приложении Open Food Facts. Благодаря этой интеграции пользователи iPhone могут работать с обеими базами данных в одном удобном приложении.
 
 ---
 
-## Where can I find the Open Products Facts API ?
+## Я хочу поддержать Open Products Facts. Что я могу сделать?
 
-Open Products Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Products Facts API. We also have written dedicated tutorial to allow to implement universal scan in your app.
+Прочитайте страницу нашей вики — мы перечислили там способы присоединиться к проекту: [https://wiki.openfoodfacts.org/Open_Products_Facts](https://wiki.openfoodfacts.org/Open_Products_Facts)
+
+Чтобы поддержать Open Products Facts, вы можете выбрать один из вариантов ниже — каждый рассчитан на свой тип участия:
+
+-
+
+**Благотворительные и государственные спонсоры Open Products Facts**: благотворительный вклад критически важен для реализации видения комплексной платформы циркулярных данных, оценки продуктов и агрегации циркулярных решений для 20000+ категорий — ключевой цели Open Products Facts. Многие важные элементы этой концепции ещё не имеют финансирования, и ваша финансовая поддержка может сыграть существенную роль. Ваши пожертвования помогут финансировать ключевые разработки и инфраструктуру. Чтобы внести финансовый вклад, напишите нам на contact@openfoodfacts.org
+
+-
+
+**Участники, пополняющие данные через приложение Open Products Facts**: вклад в данные имеет решающее значение для масштабирования Open Products Facts. Добавляя информацию о новых продуктах, обновляя существующие записи или проверяя данные в приложении для Android, вы помогаете расширять и совершенствовать базу данных. Эти общие усилия помогают создавать надёжный и достоверный ресурс для всех.
+
+-
+
+**Технические участники Open Products Facts**: если у вас есть технические навыки в таких областях, как программирование, анализ данных или UX-дизайн, ваша экспертиза может принести большую пользу Open Products Facts. Участие в разработке приложения, улучшение его функциональности и работа над пользовательскими интерфейсами — ценный вклад. Чтобы присоединиться, заходите в канал #openproductsfacts в Slack, где сообщество Open Products Facts работает вместе. Ссылку на это рабочее пространство Slack можно найти на сайте Open Food Facts.
+
+Каждый вид вклада важен для роста и успеха Open Products Facts и помогает создавать более устойчивую и информативную платформу для всех.
+
+---
+
+## Где найти API Open Products Facts?
+
+API Open Products Facts на 98% совпадает с API Open Food Facts, поэтому документация по API Open Food Facts даёт достаточно ясное представление об API Open Products Facts. Мы также подготовили отдельное руководство, которое поможет реализовать универсальное сканирование в вашем приложении.
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
