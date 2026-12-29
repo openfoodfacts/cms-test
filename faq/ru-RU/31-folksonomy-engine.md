@@ -1,6 +1,6 @@
 ---
 title: "{{< fa book size=2x >}} Folksonomy Engine"
-description: "1 question"
+description: "1 вопрос"
 lang: en-gb
 order: 31
 category-level: 0
@@ -9,9 +9,9 @@ icon: book
 
 {{< fa "book" size=3x >}}
 
-## What is the Folksonomy Engine ?
+## Что такое Folksonomy Engine?
 
-The Folksonomy Engine is a system that allows users to add custom tags, or properties, to food products in Open Food Facts, the world's largest open-food database. This lets people categorize and describe food in new ways, beyond the existing predefined properties.
+Folksonomy Engine — это система, которая позволяет пользователям добавлять собственные теги, или свойства, продуктам питания в Open Food Facts, крупнейшей в мире открытой базе данных о продуктах. Это позволяет людям по-новому распределять продукты питания по категориям и описывать их, выходя за рамки существующих предустановленных свойств.
 
 ---
 
