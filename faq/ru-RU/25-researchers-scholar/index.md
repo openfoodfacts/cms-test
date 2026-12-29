@@ -1,6 +1,6 @@
 ---
-title: "{{< fa graduation-cap size=2x >}} Researchers/Scholar"
-description: "1 subcategory"
+title: "{{< fa graduation-cap size=2x >}} Исследователи / учёные"
+description: "1 подкатегория"
 lang: en-gb
 order: 25
 category-level: 0
