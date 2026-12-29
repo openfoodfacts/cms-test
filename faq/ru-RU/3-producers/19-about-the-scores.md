@@ -1,6 +1,6 @@
 ---
-title: "{{< fa chart-line size=2x >}} About the scores"
-description: "3 questions"
+title: "{{< fa chart-line size=2x >}} Об оценках"
+description: "3 вопроса"
 lang: en-gb
 order: 19
 category-level: 1
@@ -9,29 +9,29 @@ icon: chart-line
 
 {{< fa "chart-line" size=3x >}}
 
-## Who is responsible for calculating the footprint and/or score?
+## Кто отвечает за расчёт экологического следа и/или оценки?
 
-The Nutri-Score, NOVA group and Eco-Score are calculated based on the data present in Open Food Facts. Our algorithms strictly follow the official methodologies of these scores.
-
----
-
-## What is the difference between the Eco-Score, the Nutri-Score and the NOVA group?
-
-The purpose of these indicators is to provide easy-to-understand information for the consumer.
-
-The [NOVA group](https://fr.openfoodfacts.org/nova) deals with the transformation of the product, the[Eco-Score](https://fr.openfoodfacts.org/ecoscore) with its environmental impact and the [Nutri-Score](https://fr.openfoodfacts.org/nutriscore) with the nutritional elements, knowing that the more a product has scores close to A, the more qualitative it is.
-
-The 3 scores do not deal with the same elements. It is therefore not possible to compare them with each other.
+Nutri-Score, группа NOVA и Eco-Score рассчитываются на основе данных, представленных в Open Food Facts. Наши алгоритмы строго следуют официальным методикам расчёта этих оценок.
 
 ---
 
-## Is it possible to simulate the Eco-Score or Nutri-Score of my products?
+## В чём разница между Eco-Score, Nutri-Score и группой NOVA?
 
-By registering on the producers' platform and upload your products' data, you can compute the Nutri-Score and Eco-Score associated with your products.
+Цель этих показателей — дать потребителю простую и понятную информацию.
+
+Группа [NOVA](https://fr.openfoodfacts.org/nova) описывает степень переработки продукта, [Eco-Score](https://fr.openfoodfacts.org/ecoscore) — его воздействие на окружающую среду, а [Nutri-Score](https://fr.openfoodfacts.org/nutriscore) — показатели пищевой ценности; чем ближе оценки продукта к A, тем выше его качество.
+
+Эти 3 оценки характеризуют разные показатели. Поэтому сравнивать их между собой нельзя.
+
+---
+
+## Можно ли смоделировать Eco-Score или Nutri-Score для моих продуктов?
+
+Зарегистрировавшись на платформе для производителей и отправив данные о своих продуктах, вы сможете рассчитать Nutri-Score и Eco-Score для своих продуктов.
 
 
 
-However, you must delete it once the simulation has been carried out so that it is not exported to the public platform with the products already marketed in your range.
+Однако после завершения моделирования его нужно удалить, чтобы оно не экспортировалось на публичную платформу вместе с продуктами вашего ассортимента, уже поступившими в продажу.
 
 → Для получения более подробной информации мы предлагаем вам скачать наш [путеводитель пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или ознакомиться с [видео уроками](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
