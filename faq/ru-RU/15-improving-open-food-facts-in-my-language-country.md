@@ -1,6 +1,6 @@
 ---
-title: "{{< fa globe size=2x >}} Improving Open Food Facts in my language/country"
-description: "3 questions"
+title: "{{< fa globe size=2x >}} Улучшение Open Food Facts на моём языке и в моей стране"
+description: "3 вопроса"
 lang: en-gb
 order: 15
 category-level: 0
@@ -9,32 +9,30 @@ icon: globe
 
 {{< fa "globe" size=3x >}}
 
-## I would like to add a new logo for labels
+## Я хочу добавить новый логотип для этикеток
 
-Here is the process:
+Вот как это делается:
 
-- find the **canonical name** of the label in the [labels' taxonomy](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) (it's the first item in the list of the labels' synonyms, eg. en:100% vegetable)
+- найдите **каноническое название** этикетки в [таксономии этикеток](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) (это первый элемент в списке синонимов этикетки, например en:100% vegetable)
 -
 
-**get the logo in a good quality**: avoid using the contributor's photo which are not suited for this case; most labels have official websistes high quality logos, sometimes in vector format (even better for us); as long as we use a logo to objectively inform about the presence of a
-label on the packaging of a product, there is no need to ask permission.
-----------------------------------------------------------------------------------------
+## **используйте логотип хорошего качества**: не берите фотографию участника, если она не подходит для этого случая; у большинства этикеток есть официальные сайты с логотипами высокого качества, иногда в векторном формате (это даже лучше для нас); поскольку мы используем логотип для объективного информирования о наличии этикетки на упаковке продукта, спрашивать разрешение не нужно.
 
-**name the file like this**:   name-of-the-label.[width]x90.png  where width is the width for the logo when it is 90 pixels high. The filenames need to be unaccented, in lowercase and using "-" instead of spaces.
+**назовите файл так**: name-of-the-label.[width]x90.png, где width — ширина логотипа при высоте 90 пикселей. Имена файлов должны быть без диакритических знаков, в нижнем регистре, а вместо пробелов нужно использовать «-».
 
-- then add the logo in the directory that corresponds to its canonical name. If the canonical name is en:something, then they need to be in /en/. The root directory for logos is [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang)
+- затем добавьте логотип в каталог, соответствующий его каноническому названию. Если каноническое название — en:something, то логотип должен находиться в /en/. Корневой каталог для логотипов: [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang)
 
 ---
 
-## How do I translate Open Food Facts to my language ?
+## Как перевести Open Food Facts на мой язык?
 
-Head over to [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
+Перейдите по ссылке: [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
 
 ---
 
-## How do I translate this FAQ to my language ?
+## Как перевести этот FAQ на мой язык?
 
-Please ask contact@openfoodfacts.org for edit access to the knowledge base.
+Чтобы получить права на редактирование базы знаний, напишите на contact@openfoodfacts.org.
 
 ---
 
