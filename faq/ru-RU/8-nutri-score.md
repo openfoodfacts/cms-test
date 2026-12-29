@@ -1,6 +1,6 @@
 ---
 title: "{{< fa heartbeat size=2x >}} Nutri-Score"
-description: "3 questions"
+description: "3 вопроса"
 lang: en-gb
 order: 8
 category-level: 0
@@ -9,23 +9,23 @@ icon: heartbeat
 
 {{< fa "heartbeat" size=3x >}}
 
-## What should I do if the Nutri-Score of my products is not correct?
+## Что делать, если Nutri-Score моих продуктов указан неверно?
 
-In the event of a problem with your Nutri-Score, check that your information is correct on the “modify” tab of your product sheet. If any information is missing or incorrect, do not hesitate to contact us at\*\* producers@openfoodfacts.org\*\*
-
----
-
-## What type of information should I provide so that the Nutri-Score is calculated as accurately as possible?
-
-The calculation of the Nutri-Score will be done with the nutritional table of your product.
-
-Don't forget to include the percentage of fruits, vegetables and nuts in your table, so that the calculated Nutri-Score is not incorrect.
+Если с вашим Nutri-Score возникла проблема, проверьте правильность данных на вкладке «Изменить» в карточке вашего продукта. Если какие-либо сведения отсутствуют или указаны неверно, не стесняйтесь обращаться к нам по адресу **producers@openfoodfacts.org**
 
 ---
 
-## Where does the Nutri-Score come from ?
+## Какие сведения нужно указать, чтобы Nutri-Score рассчитывался максимально точно?
 
-The Nutri-Score is managed by Santé Publique France. It summarizes the table of nutritional values ​​so that everyone can understand it. The goal is to provide access to clear and understandable nutritional information for everyone.
+Расчёт Nutri-Score будет выполняться на основе таблицы пищевой ценности вашего продукта.
+
+Не забудьте указать в таблице процентное содержание фруктов, овощей и орехов, чтобы рассчитанный Nutri-Score не оказался неверным.
+
+---
+
+## Откуда взялся Nutri-Score?
+
+Nutri-Score находится в ведении Santé Publique France. Он обобщает таблицу пищевой ценности, чтобы каждый мог её понять. Цель — обеспечить всем доступ к понятной и ясной информации о пищевой ценности.
 
 ---
 
