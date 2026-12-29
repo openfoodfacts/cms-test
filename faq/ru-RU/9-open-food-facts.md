@@ -1,6 +1,6 @@
 ---
 title: "{{< fa question-circle size=2x >}} Open Food Facts"
-description: "9 questions"
+description: "9 вопросов"
 lang: en-gb
 order: 9
 category-level: 0
@@ -9,29 +9,29 @@ icon: question-circle
 
 {{< fa "question-circle" size=3x >}}
 
-## What is the difference with other web sites, services and mobile applications that already allow to view food products information?
+## В чём отличие от других сайтов, сервисов и мобильных приложений, которые уже позволяют просматривать информацию о продуктах питания?
 
 Основное отличие является для нас критическим: наши данные находятся в свободном доступе для всех и для любого использования. Это то, что называется открытыми данными.
 
-Почти все другие сайты, сервисы и приложения запрещают другим лицам воспроизводить и повторно использовать их данные. Наоборот, они ревниво хранят их для себя. In almost all cases, their terms of service explicitly forbid any non-personal use and any extraction of all the data or parts of the data.
+Почти все другие сайты, сервисы и приложения запрещают другим лицам воспроизводить и повторно использовать их данные. Наоборот, они ревниво хранят их для себя. Почти во всех случаях их условия обслуживания прямо запрещают любое использование в неличных целях и любое извлечение данных — как полностью, так и частично.
 
-Мы считаем, что информация о продуктах питания слишком важна и полезна, чтобы хранить её в тайне. So when we started the Open Food Facts project and mobile app, back in 2012, we decided to do exactly the opposite: not only we allow use and reuse of our database, freely and without fee, to everyone and for all uses (including commercial), but we also encourage it!
+Мы считаем, что информация о продуктах питания слишком важна и полезна, чтобы хранить её в тайне. Поэтому, когда в 2012 году мы запускали проект Open Food Facts и мобильное приложение, мы решили сделать всё наоборот: мы не только разрешаем всем свободно и бесплатно использовать и повторно использовать нашу базу данных в любых целях (включая коммерческие), но и приветствуем это!
 
-Making the data publicly available (what is known as _open data_) allows individuals, associations, companies, researchers etc. from all around the world to think up and develop applications for the data that we certainly would never have thought about.
-
----
-
-## What is Open Food Facts' economic model
-
-Участниками являются волонтёры. Их вклады собраны в открытой базе данных, которая может быть использована всеми и для любых целей. (see the [Terms of reuse](https://en.openfoodfacts.org/terms-of-use#reuse))
-
-Everyone (including but not limited to Open Food Facts contributors and creators) can thus redistribute and/or reuse the data to build web sites, services, software, mobile applications, or to write articles and studies. Они могут свободно предоставлять полученную в результате работу или продавать или монетизировать ее (например, с помощью рекламы), при условии соблюдения условий повторного использования.
-
-We are also strictly independent from the food industry, and all the services and software we build are free. For example, our Platform for Producers is totally free, and we are all the more pleased with that because we think it might help them improve their products.
+Открытый доступ к данным (так называемые _открытые данные_) позволяет частным лицам, ассоциациям, компаниям, исследователям и другим со всего мира придумывать и разрабатывать приложения на основе этих данных, о которых мы бы сами никогда не подумали.
 
 ---
 
-## Can I add product pictures or data from the manufacturer's site, shopping sites or other sites?
+## Какая экономическая модель у Open Food Facts
+
+Участниками являются волонтёры. Их вклады собраны в открытой базе данных, которая может быть использована всеми и для любых целей. (см. [Условия повторного использования](https://en.openfoodfacts.org/terms-of-use#reuse))
+
+Таким образом, любой человек (в том числе участники и создатели Open Food Facts, но не только они) может распространять и/или повторно использовать данные для создания сайтов, сервисов, программного обеспечения, мобильных приложений, а также для написания статей и исследований. Они могут свободно предоставлять полученную в результате работу или продавать или монетизировать ее (например, с помощью рекламы), при условии соблюдения условий повторного использования.
+
+Мы также полностью независимы от пищевой промышленности, а все создаваемые нами сервисы и программы бесплатны. Например, наша платформа для производителей полностью бесплатна, и мы особенно рады этому, потому что она, по нашему мнению, может помочь им улучшить свои продукты.
+
+---
+
+## Могу ли я добавлять фотографии продуктов или данные с сайта производителя, сайтов магазинов или других сайтов?
 
 Скорее нет. Почти все прочие сайты запрещают воспроизводство и переиспользование их данных и изображений, и именно поэтому мы создали Open Food Facts: чтобы сделать все данные доступными для всех пользователей и любых использований.
 
@@ -39,83 +39,65 @@ We are also strictly independent from the food industry, and all the services an
 
 ---
 
-## How can I contact the Open Food Facts team, ask questions or make suggestions?
+## Как связаться с командой Open Food Facts, задать вопрос или внести предложение?
 
-You can ask questions or make suggestions on theforumor contact us by e-mail:contact@openfoodfacts.org
+Вы можете задать вопросы или внести предложения на форуме или связаться с нами по электронной почте: contact@openfoodfacts.org
 
-If you are a producer, please email us at [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org).
+Если вы производитель, напишите нам на [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org).
 
-If you are a journalist, please email us at [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
+Если вы журналист, напишите нам на [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
 
-Please note: [Open Food Facts is a collaborative database of food products](https://world.openfoodfacts.org/discover), we do not sell any product and we do not have links to their producers. For a question or complain about a product, you need to write directly to the producer (address on the product label).
-
----
-
-## Is the information and data on products verified?
-
-The information and data is submited by the Open Food Facts contributors. Участники также отправляют фотографии продукта, его этикетки, списки ингредиентов и таблицу питательной ценности. В случае сомнений, посетители могут самостоятельно проверить точность, а в случае ошибки они могут исправить ее на месте.
-
-Чтобы упростить обнаружение потенциальных ошибок, мы будем постепенно добавлять автоматические проверки. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. Если количество питательных веществ составляет более 100%, то это определенно ошибка.
-
-Наконец, многие производители присылают нам фото и данные об их продуктах, используя нашу Платформу для производителей. If you are a producer, please [contact us](mailto:producers@openfoodfacts.org)
+Обратите внимание: [Open Food Facts — это совместная база данных о продуктах питания](https://world.openfoodfacts.org/discover), мы не продаём никакие продукты и не связаны с их производителями. С вопросами или претензиями по продукту обращайтесь напрямую к производителю (адрес указан на этикетке продукта).
 
 ---
 
-## I am a food product manufacturer, can I add my own products?
+## Проверяются ли сведения и данные о продуктах?
 
-Да! Единственное условие - согласие с тем, чтобы данные и фотографии были доступны по открытой лицензии. (see the [Terms of contribution](https://en.openfoodfacts.org/terms-of-use#contribution))
+Информация и данные предоставляются участниками Open Food Facts. Участники также отправляют фотографии продукта, его этикетки, списки ингредиентов и таблицу питательной ценности. В случае сомнений, посетители могут самостоятельно проверить точность, а в случае ошибки они могут исправить ее на месте.
 
-We have developped a free platform to let you easily import photos and data about your products, regardless of your size. Это позволит вам импортировать исчерпывающие и актуальные данные и изображения в Open Food Facts, которые будут доступны в более чем ста других приложений о питании. Additionaly, the platform provides suggestions to improve the Nutri-Score of your products. Contact-us to discuss how we could proceed: [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
+Чтобы упростить обнаружение потенциальных ошибок, мы будем постепенно добавлять автоматические проверки. Например, если пищевая ценность продукта сильно отличается от других продуктов той же категории, это может быть ошибкой. Если количество питательных веществ составляет более 100%, то это определенно ошибка.
 
----
-
-## Who uses Open Food Facts data?
-
-It would
-take too long to list all the organizations that rely on the Open Food Facts
-platform.
-
-- More than 100 mobile applications
-address the needs of many audiences: diabetes (VeryDiab), allergies, food
-balance via artificial intelligence (FoodVisor), disabilities, and more. Our
-database also allowed the creation of Yuka.
-- Lots of websites: CombienDeSucres.fr,
-CestEmballePresDeChezVous.fr...
-- Data-journalists : Les Décodeurs du Monde, BFM
-TV
-- Researchers in nearly 100 scientific
-articles
-- Food banks and solidarity stores: a
-Data For Good project in the continuity of a pilot project initiated by the
-French Red Cross, integration in the cash management of a small food
-cooperative.
-- Companies: Terraillon uses our data
-to give life to its connected scales.
-- Programming schools (Simplon, Open
-Classrooms) have integrated Open Food Facts as a motivating project in their
-curriculum.
+Наконец, многие производители присылают нам фото и данные об их продуктах, используя нашу Платформу для производителей. Если вы производитель, [свяжитесь с нами](mailto:producers@openfoodfacts.org)
 
 ---
 
-## How can I support Open Food Facts?
+## Я производитель продуктов питания, могу ли я добавить свою продукцию?
 
-Open Food
-Facts is a 1901 non-profit association. You can help us by [participating in the project](https://fr-en.openfoodfacts.org/contribute) and by supporting us financially with your [donations](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous)
-(66% deductible) and also by using the Lilo
-search engine.
+Да! Единственное условие - согласие с тем, чтобы данные и фотографии были доступны по открытой лицензии. (см. [Условия участия](https://en.openfoodfacts.org/terms-of-use#contribution))
 
-**Thank
-you very much!**
+Мы разработали бесплатную платформу, которая позволяет легко импортировать фотографии и данные о ваших продуктах независимо от масштаба вашего бизнеса. Это позволит вам импортировать исчерпывающие и актуальные данные и изображения в Open Food Facts, которые будут доступны в более чем ста других приложений о питании. Кроме того, платформа предлагает рекомендации по улучшению Nutri-Score ваших продуктов. Свяжитесь с нами, чтобы обсудить, как мы можем действовать дальше: [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
 
 ---
 
-## I can't find the answer to my question
+## Кто использует данные Open Food Facts?
 
-If you can't find an answer to your question(s), don't hesitate to contact us via:
+Перечислять все организации, которые опираются на платформу Open Food Facts, было бы слишком долго.
 
-- Our Slack: [https://slack.openfoodfacts.org/](https://slack.openfoodfacts.org/)
+- Более 100 мобильных приложений удовлетворяют потребности самых разных аудиторий: людей с диабетом (VeryDiab), аллергиями, тех, кто следит за балансом питания с помощью искусственного интеллекта (FoodVisor), людей с ограниченными возможностями и многих других. Наша база данных также позволила создать Yuka.
+- Множество сайтов: CombienDeSucres.fr, CestEmballePresDeChezVous.fr...
+- Журналисты, работающие с данными: Les Décodeurs du Monde, BFM TV
+- Исследователи — почти 100 научных статей
+- Продовольственные банки и магазины солидарности: проект Data For Good, продолжающий пилотный проект Французского Красного Креста, и интеграция в управление кассовыми операциями небольшого продовольственного кооператива.
+- Компании: Terraillon использует наши данные, чтобы вдохнуть жизнь в свои подключённые весы.
+- Школы программирования (Simplon, Open Classrooms) включили Open Food Facts в свои учебные программы как мотивирующий проект.
 
-- Our forum: [https://forum.openfoodfacts.org/](https://forum.openfoodfacts.org/)
+---
+
+## Как я могу поддержать Open Food Facts?
+
+Open Food Facts — некоммерческая ассоциация, действующая по закону 1901 года. Вы можете помочь нам, [участвуя в проекте](https://fr-en.openfoodfacts.org/contribute) и поддерживая нас финансово своими [пожертвованиями](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous) (налоговый вычет 66%), а также пользуясь [поисковой системой Lilo](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts).
+
+**Большое спасибо!**
+
+---
+
+## Не могу найти ответ на свой вопрос
+
+Если вы не нашли ответ на свой вопрос, не стесняйтесь связаться с нами:
+
+- Наш Slack: [https://slack.openfoodfacts.org/](https://slack.openfoodfacts.org/)
+
+- Наш форум: [https://forum.openfoodfacts.org/](https://forum.openfoodfacts.org/)
 
 ---
 
