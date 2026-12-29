@@ -1,6 +1,6 @@
 ---
-title: "{{< fa newspaper size=2x >}} Press & Media Requests"
-description: "1 question"
+title: "{{< fa newspaper size=2x >}} Запросы для прессы и СМИ"
+description: "1 вопрос"
 lang: en-gb
 order: 14
 category-level: 0
@@ -9,10 +9,9 @@ icon: newspaper
 
 {{< fa "newspaper" size=3x >}}
 
-## How can I get press visuals on Open Food Facts?
+## Как получить визуальные материалы для прессы об Open Food Facts?
 
-Please contact : presse@openfoodfacts.org
-[https://blog.openfoodfacts.org/en/press-release-new-mobile-app](https://blog.openfoodfacts.org/en/press-release-new-mobile-app)
+Пожалуйста, свяжитесь с нами: presse@openfoodfacts.org [https://blog.openfoodfacts.org/en/press-release-new-mobile-app](https://blog.openfoodfacts.org/en/press-release-new-mobile-app)
 
 ---
 
