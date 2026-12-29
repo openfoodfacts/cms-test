@@ -1,6 +1,6 @@
 ---
 title: "{{< fa user-plus size=2x >}} Eco-Score"
-description: "5 questions"
+description: "5 вопросов"
 lang: en-gb
 order: 5
 category-level: 0
@@ -9,47 +9,47 @@ icon: user-plus
 
 {{< fa "user-plus" size=3x >}}
 
-## What is the Eco-Score methodology?
+## Что такое методология Eco-Score?
 
-The Eco-Score is based on the calculation of the life cycle analysis produced by ADEME (the ecological transition agency) and INRAE (the national institute for agronomic research). About fifteen components are calculated and linked to create the PEF score.
+Eco-Score основан на расчёте анализа жизненного цикла, разработанного ADEME (Агентством по экологическому переходу) и INRAE (Национальным институтом агрономических исследований). Около пятнадцати компонентов рассчитываются и объединяются, образуя показатель PEF.
 
-To this PEF score are added bonuses and maluses (mode of production, origin of
+К этому показателю PEF добавляются бонусы и штрафы (способ производства, происхождение
 
-ingredients, endangered species, packaging) in order to calculate the Eco-Score.
+ингредиентов, исчезающие виды, упаковка), чтобы рассчитать Eco-Score.
 
-For more information, see the summary page [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) on Open Food Facts as well as on the Eco-Score consortium website. (Eco-Score presentation [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
-
----
-
-## What type of information must be given for the Eco-Score to be calculated as accurately as possible?
-
-For the Eco-Score to be calculated exactly, the percentage of each ingredient and its origin must be specified.
-
-If this information is not already specified in the list of ingredients, you can add a column to mention it, with the following format:
-
-Wheat flour 16% (France)
-
-Chocolate 8% (Ivory Coast, Ecuador)
-
-We need also the components of the packaging in the form of: 1 plastic film to throw away, 1 FSC cardboard box to recycle, 6 PET transparent plastic bottles of 1.5 L to recycle, 6 opaque colored plastic caps, 12 plastic cans 33 cl aluminum.
+Подробнее см. на сводной странице [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) на Open Food Facts, а также на сайте консорциума Eco-Score. (Презентация Eco-Score [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
 
 ---
 
-## How are the values ​​of the 15 indicators combined?
+## Какие сведения нужно указать, чтобы Eco-Score рассчитывался максимально точно?
 
-**To better understand the PEF system, you can read: explanation of the PEF score on the Eco-Score methodological site**
+Чтобы Eco-Score рассчитывался точно, необходимо указать процентное содержание каждого ингредиента и его происхождение.
+
+Если эта информация ещё не указана в списке ингредиентов, можно добавить столбец, чтобы указать её в следующем формате:
+
+Пшеничная мука 16% (Франция)
+
+Шоколад 8% (Кот-д’Ивуар, Эквадор)
+
+Нам также нужны компоненты упаковки в таком виде: 1 пластиковая плёнка, которую нужно выбросить, 1 картонная коробка FSC для переработки, 6 прозрачных пластиковых бутылок PET объёмом 1,5 л для переработки, 6 непрозрачных цветных пластиковых крышек, 12 алюминиевых банок по 33 сл.
 
 ---
 
-## Does the local aspect concern the place of manufacture or the place of origin of the raw materials?
+## Как объединяются значения 15 показателей?
 
-**The local aspect concerns the origin of the raw materials. This is why it is important to enter their percentages as well as their origins in the list of product ingredients or in the field dedicated to the origins of ingredients.**
+**Чтобы лучше понять систему PEF, вы можете прочитать объяснение показателя PEF на методическом сайте Eco-Score**
 
 ---
 
-## How to enter the origins of ingredients for the eco-score?
+## Локальный аспект относится к месту производства или к месту происхождения сырья?
 
-If you wish to share the information on the origin of the raw materials on your sheets, we invite you to include them in the list of ingredients.
+**Локальный аспект касается происхождения сырья. Именно поэтому важно указывать их процентное содержание и происхождение в списке ингредиентов продукта или в поле, предназначенном для происхождения ингредиентов.**
+
+---
+
+## Как указать происхождение ингредиентов для Eco-Score?
+
+Если вы хотите делиться информацией о происхождении сырья в карточках ваших продуктов, предлагаем указать её в списке ингредиентов.
 
 ---
 
