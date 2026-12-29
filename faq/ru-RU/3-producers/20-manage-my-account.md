@@ -1,6 +1,6 @@
 ---
-title: "{{< fa user size=2x >}} Manage my account"
-description: "3 questions"
+title: "{{< fa user size=2x >}} Управление аккаунтом"
+description: "3 вопроса"
 lang: en-gb
 order: 20
 category-level: 1
@@ -9,37 +9,37 @@ icon: пользователь
 
 {{< fa "пользователь" size=3x >}}
 
-## Can multiple Open Food Facts accounts be linked to a single company?
+## Можно ли привязать несколько аккаунтов Open Food Facts к одной компании?
 
-Yes, please email [producers@openfoodfacts.org](mailto:support@openfoodfacts.org), so we can link all accounts to the same company.
+Да, напишите на [producers@openfoodfacts.org](mailto:support@openfoodfacts.org), и мы привяжем все аккаунты к одной компании.
 
 ---
 
-## How to convert my Open Food Facts account into a Pro account?
+## Как преобразовать мой аккаунт Open Food Facts в Pro-аккаунт?
 
-You can access the [Pro platform](https://world.pro.openfoodfacts.org/) with your existing account's credentials.
+Вы можете войти на [платформу Pro](https://world.pro.openfoodfacts.org/) с данными своего существующего аккаунта.
 
-If you are a professional, you will need to use your professional email address so that we can validate your account.
+Если вы профессиональный пользователь, вам нужно будет указать рабочий адрес электронной почты, чтобы мы могли подтвердить ваш аккаунт.
 
 → Для получения более подробной информации мы предлагаем вам скачать наш [путеводитель пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или ознакомиться с [видео уроками](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Where can I find documentation to help me use the Pro platform?
+## Где найти документацию по работе с платформой Pro?
 
-There are a few resources to help you make the most out of the Pro platform.
+Вот несколько материалов, которые помогут вам максимально эффективно использовать платформу Pro.
 
-You are welcome to:
+Вы можете:
 
-- check our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) - we invite you to download the PDF so that the links are clickable, which will ease your navigation through the document.
+- ознакомиться с нашим [руководством пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) — советуем скачать PDF, чтобы ссылки были кликабельными и по документу было удобнее перемещаться.
 
-- consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+- посмотреть наши [видеоуроки](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
 
-- share feedback or suggestions via [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit)
+- оставить отзыв или предложение через [эту форму](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit)
 
-- Schedule a call with Manon, our partnerships manager, if you have more questions: [here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
+- Если у вас остались вопросы, назначьте звонок с Манон, нашим менеджером по партнёрствам: [здесь](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
 
-- Contact us via email: producers@openfoodfacts.org
+- Свяжитесь с нами по электронной почте: producers@openfoodfacts.org
 
 ---
 
