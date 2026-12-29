@@ -1,6 +1,6 @@
 ---
-title: "{{< fa box size=2x >}} Manage my products"
-description: "16 questions"
+title: "{{< fa box size=2x >}} Управление продуктами"
+description: "16 вопросов"
 lang: en-gb
 order: 21
 category-level: 1
@@ -9,169 +9,169 @@ icon: box
 
 {{< fa "box" size=3x >}}
 
-## What guarantees the quality of the data in Open Food Facts?
+## Что гарантирует качество данных в Open Food Facts?
 
-**To continuously improve the quality of the data we rely on 4 pillars:**
+**Чтобы постоянно повышать качество данных, мы опираемся на 4 принципа:**
 
-1. The community is constantly adding data and photos and is a veritable patrol of reviewers.
+1. Сообщество постоянно добавляет данные и фотографии, а также служит настоящим патрулём проверяющих.
 
-2. We have set logic rules to identify errors on the product sheets.For example: if the sum of the weight of the ingredients is greater than the total weight of the product, there is an anomaly. We have around 50 others quality checks.
+2. Мы настроили логические правила для выявления ошибок в карточках продуктов.Например: если сумма веса ингредиентов превышает общий вес продукта, это указывает на аномалию. У нас есть ещё около 50 других проверок качества.
 
-3. Thanks to Machine Learning, we limit the risk of input errors. Our technology allows us to extract textual data from photos taken by contributors
+3. Благодаря машинному обучению мы снижаем риск ошибок при вводе данных. Наша технология позволяет извлекать текстовые данные из фотографий, сделанных участниками
 
-4. Thanks to the support of Santé Publique France, we developed a portal allowing producers to upload their mass-produced data and thus correct/complete the community's contributions.
-
----
-
-## How to add products?
-
-To add products to our platform, you first need to decide how you want to proceed. There are 4 options:
-
-- **Manually**: if you have a small number of products, it is still possible to create each product sheet by hand on the Pro Platform.
-
-- **Via a spreadsheet import**: you can download the spreadsheet [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) provided by Open Food Facts, or import directly an extraction from your IT system into the Pro platform.
-
-- **Via product catalogues' connectors**. If you are client at EQUADIS, AGENA3000 or BAYARD, you can upload data in Open Food Facts in 1 click. If you are working with another PIM (Product Information Management), please contact us : producers@openfoodfacts.org
-
-- **Via a tailored connexion** between your company and Open Food Facts. If you count more than 1000 products in your portfolio, we can discuss the opportunity of build a specific connector to ease the data transfer.
-
-For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+4. При поддержке Santé Publique France мы разработали портал, который позволяет производителям загружать данные о своей продукции в массовом порядке и тем самым исправлять и дополнять вклад сообщества.
 
 ---
 
-## Is there a way to automate product updates to the public database?
+## Как добавить продукты?
 
-Yes, if you use EQUADIS, AGENA3000 or BAYARD product catalogues, and set up the right configuration, the import can be done automatically and therefore update the product data on Open Food Facts.
+Прежде чем добавлять продукты на нашу платформу, вам нужно выбрать способ. Есть 4 варианта:
+
+- **Вручную**: если продуктов немного, вы можете создать каждую карточку продукта вручную на платформе Pro.
+
+- **Через импорт из электронной таблицы**: вы можете скачать [шаблон](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) электронной таблицы, предоставленный Open Food Facts, или напрямую импортировать выгрузку из вашей ИТ-системы на платформу Pro.
+
+- **Через коннекторы каталогов продуктов**. Если вы являетесь клиентом EQUADIS, AGENA3000 или BAYARD, вы можете загрузить данные в Open Food Facts в один клик. Если вы работаете с другой системой PIM (Product Information Management), свяжитесь с нами: producers@openfoodfacts.org
+
+- **Через индивидуальное подключение** между вашей компанией и Open Food Facts. Если в вашем ассортименте более 1000 продуктов, мы можем обсудить создание специального коннектора для удобной передачи данных.
+
+За более подробной информацией предлагаем скачать наше [руководство пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или посмотреть наши [видеоуроки](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+
+---
+
+## Можно ли автоматизировать обновление продуктов в публичной базе данных?
+
+Да, если вы используете каталоги продуктов EQUADIS, AGENA3000 или BAYARD и настроите нужную конфигурацию, импорт может выполняться автоматически, обновляя данные о продуктах в Open Food Facts.
 
 → Для получения более подробной информации мы предлагаем вам скачать наш [путеводитель пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или ознакомиться с [видео уроками](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Is the number of added products limited?
+## Есть ли ограничение на количество добавляемых продуктов?
 
-There is no limit, you can upload the number of products you want on our platform.
+Ограничений нет: вы можете загрузить на нашу платформу любое количество продуктов.
 
 ---
 
 ## Можно ли удалить продукты, которые больше не производятся?
 
-If you want to remove a product that is no longer available on the market, you just have to check the box "this product is no longer sold" when you edit your product sheet.
+Если вы хотите удалить продукт, который больше не продаётся, просто установите флажок «Этот продукт больше не продаётся» при редактировании карточки продукта.
 
-If you want to remove several products, we recommend you follow the procedure mentioned in the [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf), on p. 18.
+Если вы хотите удалить несколько продуктов, рекомендуем воспользоваться процедурой, описанной в [руководстве пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf) на с. 18.
 
-You can also contact us via producers@openfoodfacts.org if you have any questions.
+Если у вас возникнут вопросы, вы также можете связаться с нами по адресу producers@openfoodfacts.org.
 
-When the product is archived, it will no longer appear in Open Food Facts.It will however remain in our database so that we can keep a history of products sold over time.
-
----
-
-## Does company information take precedence over information already present on the platform?
-
-When a producer places one of his products online with his producer account and a product sheet already exists, this will complete it.
-
-The information that the producer will have posted will always have priority and he alone will be able to modify his products when the information is filled in.
-
-If the data sent via the platform is fragmented, the information added by the community from the packaging may complete it.
+После архивации продукт больше не будет отображаться в Open Food Facts.Однако он останется в нашей базе данных, чтобы мы могли сохранять историю продававшихся продуктов.
 
 ---
 
-## In what format should I send my data?
+## Имеет ли информация компании приоритет над данными, уже представленными на платформе?
 
-A [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) is provided by Open Food Facts.
+Если производитель публикует один из своих продуктов через аккаунт производителя, а карточка продукта уже существует, она будет дополнена.
 
-However, any spreadsheet format (xlsx, csv) will be importable in the platform.  
-Our algorithm is designed to automatically match the attributes from your file, with the ones present in Open Food Facts. Beware to always double-check the matching stage as you may need to adjust manually some of them.
+Информация, размещённая производителем, всегда имеет приоритет, и только он сможет изменять свои продукты, когда эти данные заполнены.
 
-If your information is fragmented between several spreadsheets, you can import them consecutively - making sure to do the matching if the format changes.
+Если данные, отправленные через платформу, разрозненны, информация, добавленная сообществом на основе упаковки, может их дополнить.
 
-You can also import an Excel file in addition to an EQUADIS or AGENA3000 import, if the data is not yet in your information system. In these cases, don't forget to request an export to the public database from the interface.
+---
+
+## В каком формате нужно отправлять данные?
+
+Open Food Facts предоставляет [шаблон](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl).
+
+Тем не менее на платформу можно импортировать электронные таблицы в любом формате (xlsx, csv).  
+Наш алгоритм автоматически сопоставляет атрибуты из вашего файла с атрибутами Open Food Facts. Обязательно перепроверяйте этап сопоставления: возможно, некоторые соответствия придётся настроить вручную.
+
+Если ваши данные распределены по нескольким таблицам, вы можете импортировать их последовательно, не забывая выполнять сопоставление при изменении формата.
+
+Вы также можете импортировать файл Excel в дополнение к импорту из EQUADIS или AGENA3000, если данных ещё нет в вашей информационной системе. В таких случаях не забудьте запросить экспорт в публичную базу данных через интерфейс.
 
 → Для получения более подробной информации мы предлагаем вам скачать наш [путеводитель пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или ознакомиться с [видео уроками](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## With which product catalogs are you integrated?
+## С какими каталогами продуктов вы интегрированы?
 
-Manufacturers can now send their product data and photos in real time from **Equadis,** **AGENA3000 and BAYARD consulting** to Open Food Facts.
+Производители теперь могут в реальном времени передавать данные о продуктах и фотографии из **Equadis**, **AGENA3000 и BAYARD consulting** в Open Food Facts.
 
-You will of course also benefit from the reformulation suggestions and all the features of the platform.
+Разумеется, вам также будут доступны рекомендации по изменению рецептуры и все возможности платформы.
 
-[Our blog post](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration) explains the steps to follow if you are an EQUADIS customer.
+В [нашей статье в блоге](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration) описаны шаги для клиентов EQUADIS.
 
-If you are an AGENA3000 customer (Product A3 PIM INDUSTRY), you just have to select the recipient "Open Food Facts" when sending your product sheets. [More information on this blog post](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector).
+Если вы являетесь клиентом AGENA3000 (Product A3 PIM INDUSTRY), вам достаточно выбрать получателя «Open Food Facts» при отправке карточек продуктов. [Подробнее об этом в статье блога](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector).
 
-If you are a customer of another product data catalog (Salsify - ex-Alkemics, ConsoTrust, 1worldSync, Akeneo, PIMWorks, etc.) please let us know at [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
+Если вы являетесь клиентом другого каталога данных о продуктах (Salsify — бывший Alkemics, ConsoTrust, 1worldSync, Akeneo, PIMWorks и др.) сообщите нам об этом по адресу [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
 
 → Для получения более подробной информации мы предлагаем вам скачать наш [путеводитель пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или ознакомиться с [видео уроками](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## How to add products without barcodes via the Pro platform?
+## Как добавить продукты без штрихкодов через платформу Pro?
 
-For products without a barcode, on the site or on the producer platform, there is a "Product without barcode" button in the left column which allows you to add them. An identifier is then generated automatically.
+Для продуктов без штрихкода на сайте или на платформе для производителей в левом столбце есть кнопка «Продукт без штрихкода», позволяющая добавить их. Затем идентификатор создаётся автоматически.
 
 ---
 
 ## Могут ли продукты для животных, непродовольственные товары, косметика и другие продукты быть интегрированы в Open Food Facts?
 
-We have created specific projects for cosmetics, for animal feed, as well as for other products:Open Beauty Facts,Open Pet Food FactsandOpen Products Factsrespectively.
+Мы создали отдельные проекты для косметики, кормов для животных, а также других товаров: Open Beauty Facts, Open Pet Food Facts и Open Products Facts соответственно.
 Поэтому мы рады иметь возможность импортировать ваши продукты в проект, который им подходит.
 
 ---
 
-## Product data from my company is available on Open Food Facts. Is it possible to take control of the associated producer account?
+## Данные о продуктах моей компании уже есть в Open Food Facts. Можно ли получить контроль над связанным аккаунтом производителя?
 
-Yes of course! You can take control of the associated producer account by creating an Open Food Facts account with your business address. When you register, mention the name of the organization present on the form to be able to access the corresponding producer space.
+Да, конечно! Вы можете получить контроль над связанным аккаунтом производителя, создав аккаунт Open Food Facts с вашим рабочим адресом электронной почты. При регистрации назовите организацию, указанную в форме, чтобы получить доступ к соответствующему пространству производителя.
 
-A short validation step will be necessary to ensure that you are indeed the producer.
+Потребуется короткий этап проверки, чтобы убедиться, что вы действительно являетесь производителем.
 
-You will be able to complete the data, add images, obtain automatic recommendations for improving the Nutri-Score, and much more. All this is of course completely free. You can also connect a third-party product data management system such as EQUADIS , AGENA3000 and Bayard consulting.
+Вы сможете дополнять данные, добавлять изображения, получать автоматические рекомендации по улучшению Nutri-Score и многое другое. Всё это, конечно, совершенно бесплатно. Вы также можете подключить стороннюю систему управления данными о продуктах, например EQUADIS, AGENA3000 или Bayard consulting.
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
-
----
-
-## How long does it take for producer data to be updated on other app reusing Open Food Facts database?
-
-It depends on the apps. For those that use our APIs, which is the vast majority, it is immediate.  
-For the ones that use our daily exports, it's D+1 provided that they update it.
+→ За более подробной информацией предлагаем скачать наше [руководство пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или посмотреть наши [видеоуроки](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Does importing the data from a product record complete or overwrite the existing product record?
+## Сколько времени занимает обновление данных производителя в других приложениях, использующих базу данных Open Food Facts?
 
-We use the barcode to identify products, if you import a record with the same barcode as an existing record, the information will be merged.
-
-For data such as ingredient list, nutritional values (only one correct value possible), the data sent via the producer platform will overwrite the existing data.
-
-For data such as labels/categories/brands (several correct values possible), the information is merged. If data is incorrect on the public platform, you can modify the product sheet on the public platform to remove the incorrect values.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+Зависит от приложений. В приложениях, использующих наши API (а это подавляющее большинство), обновление происходит сразу.  
+Для тех, кто использует наши ежедневные выгрузки, — D+1, если они их обновляют.
 
 ---
 
-## Is the order of ingredients important?
+## Импорт данных из карточки продукта дополняет или перезаписывает существующую карточку продукта?
 
-The order of the ingredientsis important: it represents the order by quantity.
-The best way to fill the ingredients is to follow exactly what is written on the packaging. That's why it is also so important to have photos of the ingredients printed.
+Мы используем штрихкод для идентификации продуктов: если вы импортируете запись с тем же штрихкодом, что и у существующей записи, информация будет объединена.
+
+Для таких данных, как список ингредиентов и показатели пищевой ценности (возможно только одно правильное значение), данные, отправленные через платформу для производителей, перезапишут существующие данные.
+
+Для таких данных, как этикетки, категории и бренды (возможно несколько правильных значений), информация объединяется. Если данные на публичной платформе неверны, вы можете отредактировать карточку продукта на публичной платформе и удалить неверные значения.
+
+→ За более подробной информацией предлагаем скачать наше [руководство пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) и/или посмотреть наши [видеоуроки](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Can I send images via AGENA3000 too?
+## Важен ли порядок ингредиентов?
 
-You can send images but in practice only the main image will be selected automatically, the other images will be sent, but not cropped / selected for ingredients, nutrition etc.
+Порядок ингредиентов важен: он отражает порядок по количеству.
+Лучший способ указать ингредиенты — точно следовать тому, что написано на упаковке. Поэтому так важно иметь фотографии списка ингредиентов, напечатанного на упаковке.
 
 ---
 
-## How to access the Pro platform’s tutorials?
+## Можно ли также отправлять изображения через AGENA3000?
 
-You can access the pro platform’s tutorials:
+Вы можете отправлять изображения, но на практике автоматически будет выбрано только основное изображение; остальные изображения будут отправлены, но не обрезаны и не выбраны для ингредиентов, пищевой ценности и т. д.
 
-- Via the pro platform itself: [https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+---
 
-- Directly on [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+## Как получить доступ к обучающим материалам платформы Pro?
 
-→ You can also download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
+Вы можете открыть обучающие материалы платформы Pro:
+
+- На самой платформе Pro: [https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+
+- Напрямую на [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+
+→ Вы также можете скачать наше [руководство пользователя](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
 
 ---
 
