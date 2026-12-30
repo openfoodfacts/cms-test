@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cube size=2x >}} Packaging"
-description: "3 questions"
+title: "{{< fa cube size=2x >}} パッケージ"
+description: "3件の質問"
 lang: en-gb
 order: 24
 category-level: 1
@@ -9,41 +9,41 @@ icon: cube
 
 {{< fa "cube" size=3x >}}
 
-## How can I add my packaging data to Open Food Facts?
+## Open Food Facts に自社のパッケージデータを追加するにはどうすればよいですか？
 
-As a producer, the most efficient way to add packaging data to your products is by filling in this [excel spreadsheet](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) the necessary information, from column "AU".
+生産者の方であれば、製品のパッケージデータを追加する最も効率的な方法は、こちらの [Excel スプレッドシート](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) に「AU」列以降の必要な情報を入力することです。
 
-For each packaging component, you will need to enter:
+包装部品ごとに、次の情報を入力する必要があります。
 
-- The number of units (ex: **4** pots of yogurts)
+- ユニット数（例：ヨーグルト**4**ポット）
 
-- The shape (ex: **pot, lid, box, etc**)
+- 形状（例：**ポット、フタ、箱など**）
 
-- The material (ex: **PET, paper, glass, etc**)
+- 素材（例：**PET、紙、ガラスなど**）
 
-- The recycling instruction (ex: **to recycle, to discard, etc**)
+- リサイクルの指示（例：**リサイクル、廃棄など**）
 
-- The weight of one empty unit (in gr)
+- 空の1ユニットの重量（単位：g）
 
-- The net quantity of product contained per unit
+- 1ユニットあたりの正味量
 
-This spreadsheet can then be imported into our platform dedicated to professionals.
-
----
-
-## What is the Tackling Food Packaging project?
-
-The "Tackling Food Packaging" project consists of collecting detailed information on the packaging of the most consumed products (shape, material, sorting instructions, weight, capacity).
-
-Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. This information will be freely reusable ("open data").
-
-**For more info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+このスプレッドシートは、その後、プロ向けの専用プラットフォームにインポートできます。
 
 ---
 
-## Even after the end of the Tackling Food Packaging project, can I still add my packaging data?
+## Tackling Food Packaging プロジェクトとは何ですか？
 
-Even after the end of the project, it is possible to add packaging data as the packaging fields will remain on our website.
+「Tackling Food Packaging」プロジェクトは、最も消費量の多い製品のパッケージに関する詳細情報（形状、素材、分別方法、重量、容量）を収集する取り組みです。
+
+参加型科学のアプローチに基づき、パッケージデータの共有と透明性への協力に同意する企業と、製品情報の収集に協力する市民の双方の力に支えられます。この情報はオープンデータとして自由に再利用できるようになります。
+
+**詳しくは：** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+
+---
+
+## Tackling Food Packaging プロジェクトの終了後も、パッケージデータを追加できますか？
+
+プロジェクト終了後も、当サイトにパッケージの入力項目は残るため、引き続きパッケージデータを追加できます。
 
 ---
 
