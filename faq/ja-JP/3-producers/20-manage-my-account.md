@@ -1,6 +1,6 @@
 ---
-title: "{{< fa user size=2x >}} Manage my account"
-description: "3 questions"
+title: "{{< fa user size=2x >}} アカウントの管理"
+description: "3件の質問"
 lang: en-gb
 order: 20
 category-level: 1
@@ -9,37 +9,37 @@ icon: ユーザー
 
 {{< fa "ユーザー" size=3x >}}
 
-## Can multiple Open Food Facts accounts be linked to a single company?
+## 1つの企業に複数の Open Food Facts アカウントを紐付けられますか？
 
-Yes, please email [producers@openfoodfacts.org](mailto:support@openfoodfacts.org), so we can link all accounts to the same company.
-
----
-
-## How to convert my Open Food Facts account into a Pro account?
-
-You can access the [Pro platform](https://world.pro.openfoodfacts.org/) with your existing account's credentials.
-
-If you are a professional, you will need to use your professional email address so that we can validate your account.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+はい。[producers@openfoodfacts.org](mailto:support@openfoodfacts.org) までメールでご連絡いただければ、すべてのアカウントを同じ企業に紐付けられます。
 
 ---
 
-## Where can I find documentation to help me use the Pro platform?
+## Open Food Facts のアカウントを Proアカウントに切り替えるにはどうすればよいですか？
 
-There are a few resources to help you make the most out of the Pro platform.
+既存のアカウントの認証情報で [Proプラットフォーム](https://world.pro.openfoodfacts.org/) にアクセスできます。
 
-You are welcome to:
+事業者の方は、アカウントの認証に業務用のメールアドレスを使用する必要があります。
 
-- check our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) - we invite you to download the PDF so that the links are clickable, which will ease your navigation through the document.
+→ 詳しくは、[ユーザーガイド](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)をダウンロードするか、[動画チュートリアル](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)をご覧ください :-)
 
-- consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+---
 
-- share feedback or suggestions via [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit)
+## Proプラットフォームの使い方を確認できるドキュメントはどこにありますか？
 
-- Schedule a call with Manon, our partnerships manager, if you have more questions: [here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
+Proプラットフォームを十分に活用するためのリソースをいくつか用意しています。
 
-- Contact us via email: producers@openfoodfacts.org
+以下をぜひご活用ください：
+
+- [ユーザーガイド](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) をご確認ください。PDFをダウンロードするとリンクをクリックできるようになり、ドキュメント内をスムーズに移動できます。
+
+- [動画チュートリアル](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) をご覧ください
+
+- [こちらのフォーム](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit) からフィードバックやご提案をお寄せください
+
+- その他のご質問がある場合は、パートナーシップ担当の Manon との通話を予約できます：[こちら](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3b8P2k9anVmeJzYiZ8lN0-lIrZiqfJecw2zB9zl82pzX9oGtt2XAMPnOfGwMj6bVa7dCunhktp)
+
+- メールでのお問い合わせ：producers@openfoodfacts.org
 
 ---
 
