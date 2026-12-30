@@ -1,6 +1,6 @@
 ---
-title: "{{< fa chart-bar size=2x >}} Analysis of the product portfolio (benchmark, improvement...)"
-description: "1 question"
+title: "{{< fa chart-bar size=2x >}} 製品ポートフォリオの分析（ベンチマーク、改善…）"
+description: "1件の質問"
 lang: en-gb
 order: 22
 category-level: 1
@@ -9,17 +9,17 @@ icon: chart-bar
 
 {{< fa "chart-bar" size=3x >}}
 
-## How to access the reformulation recommandation to improve the Nutri-Score of my products?
+## 製品の Nutri-Score を改善するための配合見直しに関する推奨事項は、どこで確認できますか？
 
-When you are on the home page of the Producers Platform:
+生産者プラットフォームのホームページを開いたら：
 
-1. click on the link "→ Number of products with improvement opportunities" at the top of the page.
+1. ページ上部にある「→ 改善の余地がある製品数」というリンクをクリックします。
 
-2. you can consult all the opportunities detected by our system to improve your products
+2. 自社製品を改善するためにシステムが検出した改善の余地をすべて確認できます。
 
-3. clicking on a type of opportunity will lead you to the list of products that are subject to improvement.
+3. 改善の余地の種類をクリックすると、改善対象の製品リストが表示されます。
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ 詳しくは、[ユーザーガイド](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)をダウンロードするか、[動画チュートリアル](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)をご覧ください :-)
 
 ---
 
