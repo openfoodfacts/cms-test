@@ -1,6 +1,6 @@
 ---
-title: "{{< fa shopping-basket size=2x >}} Questions about a product"
-description: "1 question"
+title: "{{< fa shopping-basket size=2x >}} 製品に関する質問"
+description: "1件の質問"
 lang: en-gb
 order: 4
 category-level: 0
@@ -9,15 +9,15 @@ icon: shopping-basket
 
 {{< fa "shopping-basket" size=3x >}}
 
-## I have a question / claim about a product
+## 製品について質問や申し立てがある場合
 
-[https://world.openfoodfacts.org](https://world.openfoodfacts.org/) is a collaborative site created and fed by consumers to be able to decipher labels and compare products.
+[https://world.openfoodfacts.org](https://world.openfoodfacts.org/) は、消費者がラベルを読み解き、製品を比較できるように、消費者によって作られ、支えられている共同サイトです。
 
-For more information about a product or a claim, write to the manufacturer. We do not have contact information for manufacturers but they are most often on the packaging.
+製品や申し立てについて詳しく知りたい場合は、メーカーにお問い合わせください。当プロジェクトではメーカーの連絡先情報を保有していませんが、多くの場合パッケージに記載されています。
 
-If you want to help us bring more transparency to consumers like you or us, you can use our iPhone or Android app to add products: [https://openfoodfacts.app](https://openfoodfacts.app/)
+消費者にもっと透明性を届ける取り組みにご協力いただける場合は、iPhone または Android アプリから製品を追加できます：[https://openfoodfacts.app](https://openfoodfacts.app/)
 
-And to discuss about the project, you can join the Facebook group of contributors: [https://www.facebook.com/groups/openfoodfacts/](https://www.facebook.com/groups/openfoodfacts/) or chat with the other contributors on Slack:
+また、プロジェクトについて意見を交わしたい場合は、コントリビューターの Facebook グループ [https://www.facebook.com/groups/openfoodfacts/](https://www.facebook.com/groups/openfoodfacts/) に参加するか、Slack で他のコントリビューターとチャットできます：
 
 [https://slack.openfoodfacts.org](https://slack.openfoodfacts.org/)
 
