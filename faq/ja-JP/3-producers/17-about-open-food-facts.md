@@ -1,6 +1,6 @@
 ---
-title: "{{< fa info-circle size=2x >}} About Open Food Facts"
-description: "4 questions"
+title: "{{< fa info-circle size=2x >}} Open Food Facts について"
+description: "4件の質問"
 lang: en-gb
 order: 17
 category-level: 1
@@ -9,50 +9,50 @@ icon: info-circle
 
 {{< fa "info-circle" size=3x >}}
 
-## What type of information should be shared?
+## どのような情報を共有すべきですか？
 
-Any information you have is welcome, from nutritional information to packaging information.
+栄養成分情報からパッケージ情報まで、お持ちの情報であればどんなものでも歓迎します。
 
-This makes it possible to establish a complete file, to calculate all the scores with precision and more generally a transparency appreciated by consumers.
+こうして製品情報を漏れなくまとめられるため、すべてのスコアを正確に算出でき、消費者から評価される透明性も高まります。
 
-However we do recommend you prioritize the following fields:
+ただし、以下の項目を優先して入力することをおすすめします：
 
-- Nutritional information
-- Product category (e.g. drinks, cheese, yogurt, etc.)
-- Name of the product
-- Allergens
-- and the ingredients, this field is not mandatory but recommended for an optimal usage and determination of the scores
+- 栄養成分情報
+- 製品カテゴリー（例：飲料、チーズ、ヨーグルトなど）
+- 製品名
+- アレルゲン
+- 原材料（この項目は必須ではありませんが、データを最適に活用し、スコアを算出するために推奨されます）
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
-
----
-
-## Can I download Open Food Facts data?
-
-You can download all the data available on Open Food Facts. Beware, this requires a lot of disk space, a powerful computer if you want to use a spreadsheet or knowledge of R or Python otherwise.
-
-You can also download a subset of the data (your brand for example) thanks to the advanced search.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ 詳しくは、[ユーザーガイド](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)をダウンロードするか、[動画チュートリアル](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)をご覧ください :-)
 
 ---
 
-## Is access to the Pro platform and the import of data free?
+## Open Food Facts のデータはダウンロードできますか？
 
-Absolutely, and it will be forever.All services provided by Open Food Facts are free of charge.  
-We are very pleased that you have decided to contribute your product data to food transparency, and we thank you for this.
+Open Food Facts で公開されているすべてのデータをダウンロードできます。注意：これには大容量のディスクスペースが必要です。スプレッドシートで扱う場合は高性能なコンピューターが、それ以外の方法で扱う場合は R や Python の知識が必要です。
+
+高度な検索を使えば、データの一部だけ（たとえば自社ブランドの製品など）をダウンロードすることもできます。
+
+→ 詳しくは、[ユーザーガイド](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)をダウンロードするか、[動画チュートリアル](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)をご覧ください :-)
 
 ---
 
-## I would like to suggest improvements for the professional platform, how can I do so ?
+## Proプラットフォームへのアクセスとデータのインポートは無料ですか？
 
-Thank you for your willingness to participate in food transparency!
+もちろんです。今後もずっと無料です。Open Food Facts が提供するすべてのサービスは無料です。  
+食品の透明性のために製品データをご提供いただけるとのこと、大変うれしく思います。ご協力に感謝いたします。
 
-The best way to share feedback is by filling in [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit).
+---
 
-You can also contact us to make suggestions either via [our forum](https://forum.openfoodfacts.org/) or via [Slack](https://openfoodfacts.slack.com/ssb/redirect).
+## Proプラットフォームに改善提案をしたいのですが、どうすればよいですか？
 
-Join our Slack and enter the channel #producers to get in touch with us.
+食品の透明性にご参加いただけるとのこと、ありがとうございます！
+
+フィードバックをお寄せいただく最もよい方法は、[こちらのフォーム](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit) へのご記入です。
+
+ご提案は、[フォーラム](https://forum.openfoodfacts.org/) または [Slack](https://openfoodfacts.slack.com/ssb/redirect) からもお寄せいただけます。
+
+Slack にご参加いただき、#producers チャンネルでお気軽にご連絡ください。
 
 ---
 
