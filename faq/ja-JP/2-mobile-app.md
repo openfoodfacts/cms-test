@@ -1,6 +1,6 @@
 ---
-title: "{{< fa mobile size=2x >}} Mobile app"
-description: "4 questions"
+title: "{{< fa mobile size=2x >}} モバイルアプリ"
+description: "4件の質問"
 lang: en-gb
 order: 2
 category-level: 0
@@ -9,44 +9,41 @@ icon: mobile
 
 {{< fa "mobile" size=3x >}}
 
-## How do I know which version of the app I'm using?
+## 使用中のアプリのバージョンはどうすれば確認できますか？
 
-Go to **Profile**,
-then **FAQ**, then **About this app.**
+**プロフィール**、**FAQ**、**このアプリについて**の順にタップします。
 
-You should
-see a version number like 3.4.5+662. Don't forget to tell us the make and model
-of the phone if it's debugging.
+3.4.5+662 のようなバージョン番号が表示されます。デバッグが必要な場合は、スマートフォンのメーカー名と型番も併せてお知らせください。
 
 ---
 
-## The app does not scan
+## アプリでスキャンできない
 
-This may be due to
+次のいずれかが原因になっている可能性があります。
 
-- a network problem
+- ネットワークの問題
 
-- a permissions problem
+- 権限の問題
 
-- a barcode problem
+- バーコードの問題
 
-Send us an email via Profile >> Contact Us >> Send us an email.
+プロフィール >> お問い合わせ >> メールでのお問い合わせ の順に進み、メールをお送りください。
 
-All relevant information should be attached to your request.
-
----
-
-## How can I help with improving the mobile app ?
-
-How can I help with improving the mobile app ?
-
-You can [do so on the Mobile app repository](https://github.com/openfoodfacts/smooth-app)
+お問い合わせの際は、関連する情報をすべて添えてください。
 
 ---
 
-## Where can I send feedback about the app ?
+## モバイルアプリの改善に協力するにはどうすればよいですか？
 
-You can send feedback to mobile@openfoodfacts.org
+モバイルアプリの改善に協力するにはどうすればよいですか？
+
+[モバイルアプリのリポジトリ](https://github.com/openfoodfacts/smooth-app)から貢献できます。
+
+---
+
+## アプリへのフィードバックはどこに送ればよいですか？
+
+フィードバックは mobile@openfoodfacts.org までお送りください。
 
 ---
 
