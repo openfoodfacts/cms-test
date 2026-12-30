@@ -1,6 +1,6 @@
 ---
 title: "{{< fa question-circle size=2x >}} Open Food Facts"
-description: "9 questions"
+description: "9つの質問"
 lang: en-gb
 order: 9
 category-level: 0
@@ -9,29 +9,29 @@ icon: question-circle
 
 {{< fa "question-circle" size=3x >}}
 
-## What is the difference with other web sites, services and mobile applications that already allow to view food products information?
+## 食品の情報をすでに閲覧できる他のWebサイト、サービス、モバイルアプリとの違いは何ですか？
 
 私たちにとって、主な違いは重大なものです。 私たちのデータは、すべての人が、あらゆる用途で自由に利用できます。これがオープンデータと呼ばれるものです
 
-他のほとんどすべてのサイト、サービス、およびアプリケーションは、他の人がデータを複製および再利用することを禁じています。 Quite to the contrary, the jealously keep it for themselves. In almost all cases, their terms of service explicitly forbid any non-personal use and any extraction of all the data or parts of the data.
+他のほとんどすべてのサイト、サービス、およびアプリケーションは、他の人がデータを複製および再利用することを禁じています。 Quite to the contrary, the jealously keep it for themselves. ほとんどの場合、そうしたサービスの利用規約は、個人的な利用以外の利用や、データ全体または一部の抽出を明確に禁止しています。
 
-We consider that cosmetics products information is too important and useful to keep it locked in a safe. So when we started the Open Food Facts project and mobile app, back in 2012, we decided to do exactly the opposite: not only we allow use and reuse of our database, freely and without fee, to everyone and for all uses (including commercial), but we also encourage it!
+We consider that cosmetics products information is too important and useful to keep it locked in a safe. そこで2012年にOpen Food Factsプロジェクトとモバイルアプリを立ち上げたとき、私たちは正反対の方針を選びました。データベースの利用と再利用を、誰にでも、無料で、商業利用を含むあらゆる目的で認めるだけでなく、積極的に奨励しています！
 
-Making the data publicly available (what is known as _open data_) allows individuals, associations, companies, researchers etc. from all around the world to think up and develop applications for the data that we certainly would never have thought about.
-
----
-
-## What is Open Food Facts' economic model
-
-貢献者はボランティアです。彼らの貢献は、誰でもあらゆる用途に使用できるオープン データベースに集められます。 (see the [Terms of reuse](https://en.openfoodfacts.org/terms-of-use#reuse))
-
-Everyone (including but not limited to Open Food Facts contributors and creators) can thus redistribute and/or reuse the data to build web sites, services, software, mobile applications, or to write articles and studies. 再利用の条件を尊重する限り、結果として得られた作品を無料で公開したり、販売したり収益化したり（広告など）することも自由です。
-
-We are also strictly independent from the food industry, and all the services and software we build are free. For example, our Platform for Producers is totally free, and we are all the more pleased with that because we think it might help them improve their products.
+データを公開する（いわゆ&#x308B;_&#x30AA;ープンデータ_）ことで、世界中の個人、団体、企業、研究者などが、私たち自身では決して思いつかなかったようなアプリケーションをデータから考案し、開発できるようになります。
 
 ---
 
-## Can I add product pictures or data from the manufacturer's site, shopping sites or other sites?
+## Open Food Factsのビジネスモデルとは
+
+貢献者はボランティアです。彼らの貢献は、誰でもあらゆる用途に使用できるオープン データベースに集められます。（[再利用規約](https://en.openfoodfacts.org/terms-of-use#reuse)をご覧ください）
+
+こうして、誰もが（Open Food Factsのコントリビューターや創設者に限らず）データを再配布したり再利用したりして、Webサイト、サービス、ソフトウェア、モバイルアプリを構築したり、記事や研究を執筆したりできます。再利用の条件を尊重する限り、結果として得られた作品を無料で公開したり、販売したり収益化したり（広告など）することも自由です。
+
+また、食品業界から完全に独立しており、私たちが開発するすべてのサービスとソフトウェアは無料です。たとえば、生産者向けプラットフォームは完全に無料です。それが生産者の製品改善に役立つと考えているので、私たちは特にうれしく思っています。
+
+---
+
+## メーカーのサイトや通販サイト、その他のサイトから製品の写真やデータを追加できますか？
 
 おそらくそうではない。 Almost all other sites forbid reproduction and reuse of their data and images, and that's actually the reason why we are creating Open Beauty Facts: to make all this data available to all and for all uses.
 
@@ -39,83 +39,65 @@ We are also strictly independent from the food industry, and all the services an
 
 ---
 
-## How can I contact the Open Food Facts team, ask questions or make suggestions?
+## Open Food Factsチームに連絡して質問や提案をするにはどうすればよいですか？
 
-You can ask questions or make suggestions on theforumor contact us by e-mail:contact@openfoodfacts.org
+ご質問やご提案はフォーラムでお寄せいただくか、contact@openfoodfacts.org までメールでご連絡ください。
 
-If you are a producer, please email us at [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org).
+生産者の方は、[producers@openfoodfacts.org](mailto:producers@openfoodfacts.org) までメールでお問い合わせください。
 
-If you are a journalist, please email us at [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
+報道関係者の方は、[presse@openfoodfacts.org](mailto:presse@openfoodfacts.org) までメールでお問い合わせください。
 
-Please note: [Open Food Facts is a collaborative database of food products](https://world.openfoodfacts.org/discover), we do not sell any product and we do not have links to their producers. For a question or complain about a product, you need to write directly to the producer (address on the product label).
-
----
-
-## Is the information and data on products verified?
-
-The information and data is submited by the Open Food Facts contributors. The contributors also send pictures of the product, its labels, ingredients lists and health and beauty claims. 疑わしい場合は、訪問者が自分で正確さを確認し、誤りがあればその場で修正することができます。
-
-潜在的なエラーをより簡単に検出するために、自動チェックを段階的に追加します。 e.g. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. 栄養素の合計が 100% を超える場合、それは間違いなくエラーです。
-
-最後に、多くの生産者が、当社の生産者向けプラットフォームを使用して、自社の製品の写真やデータを当社に送信します。 If you are a producer, please [contact us](mailto:producers@openfoodfacts.org)
+ご注意ください：[Open Food Factsは食品の共同データベース](https://world.openfoodfacts.org/discover)であり、当サイトではいかなる製品も販売しておらず、製品の生産者とも関係はありません。製品についての質問や苦情は、生産者（住所は製品のラベルに記載されています）に直接ご連絡ください。
 
 ---
 
-## I am a food product manufacturer, can I add my own products?
+## 製品の情報やデータは検証されていますか？
 
-はいはい はい はい はい はい はい はい はい はい はい はい はい はい はい はい はい 唯一の条件は、データと写真がオープンライセンスの下で利用可能になることを受け入れることです。 (see the [Terms of contribution](https://en.openfoodfacts.org/terms-of-use#contribution))
+情報やデータは、Open Food Factsのコントリビューターによって投稿されています。 The contributors also send pictures of the product, its labels, ingredients lists and health and beauty claims. 疑わしい場合は、訪問者が自分で正確さを確認し、誤りがあればその場で修正することができます。
 
-We have developped a free platform to let you easily import photos and data about your products, regardless of your size. これにより、完全かつ最新のデータとビジュアルを Open Food Facts にインポートし、100 を超える他の栄養アプリで表示できるようになります。 Additionaly, the platform provides suggestions to improve the Nutri-Score of your products. Contact-us to discuss how we could proceed: [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
+潜在的なエラーをより簡単に検出するために、自動チェックを段階的に追加します。 e.g. 例：ある製品の栄養成分情報が同じカテゴリーの製品と大きく異なる場合、誤りである可能性があります。栄養素の合計が 100% を超える場合、それは間違いなくエラーです。
 
----
-
-## Who uses Open Food Facts data?
-
-It would
-take too long to list all the organizations that rely on the Open Food Facts
-platform.
-
-- More than 100 mobile applications
-address the needs of many audiences: diabetes (VeryDiab), allergies, food
-balance via artificial intelligence (FoodVisor), disabilities, and more. Our
-database also allowed the creation of Yuka.
-- Lots of websites: CombienDeSucres.fr,
-CestEmballePresDeChezVous.fr...
-- Data-journalists : Les Décodeurs du Monde, BFM
-TV
-- Researchers in nearly 100 scientific
-articles
-- Food banks and solidarity stores: a
-Data For Good project in the continuity of a pilot project initiated by the
-French Red Cross, integration in the cash management of a small food
-cooperative.
-- Companies: Terraillon uses our data
-to give life to its connected scales.
-- Programming schools (Simplon, Open
-Classrooms) have integrated Open Food Facts as a motivating project in their
-curriculum.
+最後に、多くの生産者が、当社の生産者向けプラットフォームを使用して、自社の製品の写真やデータを当社に送信します。生産者の方は、[お問い合わせください](mailto:producers@openfoodfacts.org)。
 
 ---
 
-## How can I support Open Food Facts?
+## 食品メーカーですが、自社の製品を追加できますか？
 
-Open Food
-Facts is a 1901 non-profit association. You can help us by [participating in the project](https://fr-en.openfoodfacts.org/contribute) and by supporting us financially with your [donations](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous)
-(66% deductible) and also by using the Lilo
-search engine.
+はいはい はい はい はい はい はい はい はい はい はい はい はい はい はい はい はい 唯一の条件は、データと写真がオープンライセンスの下で利用可能になることを受け入れることです。（[コントリビューション規約](https://en.openfoodfacts.org/terms-of-use#contribution)をご覧ください）
 
-**Thank
-you very much!**
+製品の写真やデータを簡単にインポートできる無料プラットフォームを用意しました。企業規模を問わずご利用いただけます。これにより、完全かつ最新のデータとビジュアルを Open Food Facts にインポートし、100 を超える他の栄養アプリで表示できるようになります。さらに、このプラットフォームでは、製品のNutri-Scoreを改善するための提案も提供しています。進め方についてご相談ください：[producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
 
 ---
 
-## I can't find the answer to my question
+## Open Food Factsのデータは誰が使っていますか？
 
-If you can't find an answer to your question(s), don't hesitate to contact us via:
+Open Food Factsプラットフォームを利用しているすべての組織を挙げるには、時間がかかりすぎます。
 
-- Our Slack: [https://slack.openfoodfacts.org/](https://slack.openfoodfacts.org/)
+- 100以上のモバイルアプリが、糖尿病（VeryDiab）、アレルギー、人工知能による食事バランス（FoodVisor）、障害など、さまざまな利用者のニーズに応えています。私たちのデータベースは、Yukaの誕生も支えました。
+- 多数のWebサイト：CombienDeSucres.fr、CestEmballePresDeChezVous.fr...
+- データジャーナリスト：Les Décodeurs du Monde、BFM TV
+- 研究者：約100本の科学論文で活用
+- フードバンクや連帯ストア：フランス赤十字社が始めたパイロットプロジェクトを引き継ぐData For Goodプロジェクト、小規模な食品協同組合の現金管理への導入。
+- 企業：Terraillonは当データベースを活用して、コネクテッド体重計を実現しています。
+- プログラミングスクール（Simplon、Open Classrooms）が、Open Food Factsをやる気が出るプロジェクトとしてカリキュラムに取り入れています。
 
-- Our forum: [https://forum.openfoodfacts.org/](https://forum.openfoodfacts.org/)
+---
+
+## Open Food Factsを支援するにはどうすればよいですか？
+
+Open Food Factsは、1901年法に基づく非営利団体です。[プロジェクトへの参加](https://fr-en.openfoodfacts.org/contribute)や、[寄付](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous)（寄付額の66%が税額控除の対象）による資金面での支援、さらに[Lilo検索エンジン](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts)の利用によっても、私たちを支えることができます。
+
+**本当にありがとうございます！**
+
+---
+
+## 質問の答えが見つかりません
+
+質問の答えが見つからない場合は、次の方法でお気軽にお問い合わせください：
+
+- 公式Slack：[https://slack.openfoodfacts.org/](https://slack.openfoodfacts.org/)
+
+- 公式フォーラム：[https://forum.openfoodfacts.org/](https://forum.openfoodfacts.org/)
 
 ---
 
