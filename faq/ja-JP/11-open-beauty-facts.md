@@ -1,6 +1,6 @@
 ---
 title: "{{< fa tags size=2x >}} Open Beauty Facts"
-description: "4 questions"
+description: "4件の質問"
 lang: en-gb
 order: 11
 category-level: 0
@@ -9,45 +9,45 @@ icon: tags
 
 {{< fa "tags" size=3x >}}
 
-## Does Open Beauty Facts have an analysis laboratory?
+## Open Beauty Factsには分析ラボがありますか？
 
-Open Beauty Facts unfortunately does not have an analysis laboratory: we are an association of volunteers whose goal is to create a Wikipedia of cosmetics.
+残念ながら、Open Beauty Factsには分析ラボがありません。私たちは、化粧品のWikipediaを作ることを目指すボランティアの団体です。
 
-That said, if you would like to help us provide more transparency for
+とはいえ、消費者への透明性を高める取り組みにご協力いただける場合は、
 
-consumers, you can use our iPhone, Android and
+iPhone、Android、
 
-Windows Phone to add products:
+Windows Phoneの各アプリを使って製品を追加できます：
 
 [https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner](https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner)
 
-And to exchange and discuss the possible uses of the project, you
+また、このプロジェクトの活用方法について情報交換や議論をするには、
 
-can join the Facebook group of contributors:
+コントリビューターのFacebookグループに参加できます：
 
 [https://www.facebook.com/groups/356858984359591/](https://www.facebook.com/groups/356858984359591/)
 
 ---
 
-## How do I import my products into Open Beauty Facts?
+## Open Beauty Factsに自社製品をインポートするにはどうすればよいですか？
 
-Contact producteurs@openfoodfacts.org or go directly to
+producteurs@openfoodfacts.org までご連絡いただくか、直接次のサイトへアクセスしてください：
 
-[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org) then contact \*\*producteurs@openfoodfacts.org \*\*for a special export
-
----
-
-## Where can I download Open Beauty Facts data?
-
-The /data page is currently broken. You can download the data at [https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv](https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv)
+[https://world.pro.openfoodfacts.org](https://fr.pro.openfoodfacts.org) にアクセスし、特別なエクスポートを希望する場合は **producteurs@openfoodfacts.org** までご連絡ください。
 
 ---
 
-## Where can I find the Open Beauty Facts API and data exports ?
+## Open Beauty Factsのデータはどこでダウンロードできますか？
 
-Open Food Facts API is 98% the same as Open Beauty Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Beauty Facts API.
+現在、/dataページは正常に動作していません。データは [https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv](https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv) からダウンロードできます。
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+---
+
+## Open Beauty FactsのAPIとデータエクスポートはどこで確認できますか？
+
+Open Food FactsのAPIはOpen Beauty FactsのAPIと98%同じなので、Open Food FactsのAPIドキュメントを使えば、Open Beauty FactsのAPIもおおむね把握できるはずです。
+
+なお、ナレッジパネルやEco-Score、Nutri-Scoreといった機能には対応していません（テーマ上の理由か、古いコードベースによるものです）。
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
