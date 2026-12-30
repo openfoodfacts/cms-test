@@ -1,6 +1,6 @@
 ---
 title: "{{< fa user-plus size=2x >}} Eco-Score"
-description: "5 questions"
+description: "5つの質問"
 lang: en-gb
 order: 5
 category-level: 0
@@ -9,47 +9,47 @@ icon: user-plus
 
 {{< fa "user-plus" size=3x >}}
 
-## What is the Eco-Score methodology?
+## Eco-Score の算出方法とは何ですか？
 
-The Eco-Score is based on the calculation of the life cycle analysis produced by ADEME (the ecological transition agency) and INRAE (the national institute for agronomic research). About fifteen components are calculated and linked to create the PEF score.
+Eco-Score は、ADEME（フランス生態転換庁）と INRAE（フランス国立農学研究所）が作成したライフサイクル分析の評価に基づいています。約15の構成要素を計算して組み合わせ、PEF スコアを作成します。
 
-To this PEF score are added bonuses and maluses (mode of production, origin of
+この PEF スコアに、ボーナスと減点（生産方法、原材料の原産地、
 
-ingredients, endangered species, packaging) in order to calculate the Eco-Score.
+絶滅危惧種、パッケージ）が加えられ、Eco-Score が算出されます。
 
-For more information, see the summary page [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) on Open Food Facts as well as on the Eco-Score consortium website. (Eco-Score presentation [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
-
----
-
-## What type of information must be given for the Eco-Score to be calculated as accurately as possible?
-
-For the Eco-Score to be calculated exactly, the percentage of each ingredient and its origin must be specified.
-
-If this information is not already specified in the list of ingredients, you can add a column to mention it, with the following format:
-
-Wheat flour 16% (France)
-
-Chocolate 8% (Ivory Coast, Ecuador)
-
-We need also the components of the packaging in the form of: 1 plastic film to throw away, 1 FSC cardboard box to recycle, 6 PET transparent plastic bottles of 1.5 L to recycle, 6 opaque colored plastic caps, 12 plastic cans 33 cl aluminum.
+詳しくは、Open Food Facts のまとめページ [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) および Eco-Score コンソーシアムのウェブサイトをご覧ください。 （Eco-Score の紹介：[https://docs.score-environnemental.com/](https://docs.score-environnemental.com/)）
 
 ---
 
-## How are the values ​​of the 15 indicators combined?
+## Eco-Score をできるだけ正確に算出するには、どのような情報を提供する必要がありますか？
 
-**To better understand the PEF system, you can read: explanation of the PEF score on the Eco-Score methodological site**
+Eco-Score を正確に算出するには、各原材料の割合と原産地を指定する必要があります。
+
+この情報が原材料リストにまだ記載されていない場合は、列を追加して次の形式で記載できます。
+
+小麦粉 16%（フランス）
+
+チョコレート 8%（コートジボワール、エクアドル）
+
+また、パッケージの構成要素についても、次のような形式で必要です：廃棄するプラスチックフィルム1枚、リサイクルする FSC 段ボール箱1個、リサイクルする 1.5 L の透明 PET ボトル6本、不透明な色付きプラスチックキャップ6個、33 cl のアルミ缶12本。
 
 ---
 
-## Does the local aspect concern the place of manufacture or the place of origin of the raw materials?
+## 15の指標の値はどのように組み合わされますか？
 
-**The local aspect concerns the origin of the raw materials. This is why it is important to enter their percentages as well as their origins in the list of product ingredients or in the field dedicated to the origins of ingredients.**
+**PEF の仕組みをよりよく理解するには、Eco-Score の方法論サイトで PEF スコアの解説をご覧ください**
 
 ---
 
-## How to enter the origins of ingredients for the eco-score?
+## 「地元」という要素は、製造地と原材料の原産地のどちらを指しますか？
 
-If you wish to share the information on the origin of the raw materials on your sheets, we invite you to include them in the list of ingredients.
+**「地元」という要素は、原材料の原産地を指します。そのため、製品の原材料リストや原材料の原産地専用の欄に、原材料の割合と原産地を入力することが重要です。**
+
+---
+
+## Eco-Score のために原材料の原産地を入力するにはどうすればよいですか？
+
+製品シートで原材料の原産地情報を公開したい場合は、原材料リストに含めて記載することをおすすめします。
 
 ---
 
