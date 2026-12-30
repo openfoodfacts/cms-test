@@ -1,6 +1,6 @@
 ---
-title: "{{< fa user-circle size=2x >}} My Open Food Facts account"
-description: "2 questions"
+title: "{{< fa user-circle size=2x >}} Open Food Factsのマイアカウント"
+description: "2件の質問"
 lang: en-gb
 order: 1
 category-level: 0
@@ -9,19 +9,19 @@ icon: user-circle
 
 {{< fa "user-circle" size=3x >}}
 
-## I want to delete my account
+## アカウントを削除したい
 
-Account deletion now happens directly in your preferences.
+アカウントの削除は、ユーザー設定から直接行えるようになりました。
 
-After login on [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), click on user name on top right corner, choose Account Parameters. It opens your preferences page. Go to the bottom of the page and use the "delete user" action.
+[https://world.openfoodfacts.org/](https://world.openfoodfacts.org/) にログインしたら、右上のユーザー名をクリックし、「アカウント設定」を選択します。ユーザー設定ページが開きます。ページの最下部へ移動し、「ユーザー削除」の操作を実行します。
 
-If you are unable to login (or reset your password), please contact dpo - at - [openfoodfacts.org](http://openfoodfacts.org), using the email address you use to register account.
+ログインできない場合（またはパスワードをリセットできない場合）は、アカウント登録に使用したメールアドレスから、dpo - at - [openfoodfacts.org](http://openfoodfacts.org) までご連絡ください。
 
 ---
 
-## How do I change my username?
+## ユーザー名を変更するにはどうすればよいですか？
 
-Unfortunately, it's not possible. If you really want to change, you have to delete your account and create a new one.
+残念ながら、変更することはできません。どうしても変更したい場合は、アカウントを削除して新しいアカウントを作成する必要があります。
 
 ---
 
