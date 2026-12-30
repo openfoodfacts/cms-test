@@ -1,6 +1,6 @@
 ---
 title: "{{< fa dollar size=2x >}} Open Prices"
-description: "3 questions"
+description: "3件の質問"
 lang: en-gb
 order: 29
 category-level: 0
@@ -9,23 +9,23 @@ icon: dollar
 
 {{< fa "dollar" size=3x >}}
 
-## I’m a retailer and I want to contribute prices. How can I do that?
+## 小売業者ですが、価格を提供したいどうすればよいですか？
 
-You can contribute prices by using [our API](https://prices.openfoodfacts.org/api/docs). If you want to contribute prices at scale, please get in touch with us at [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
+[API](https://prices.openfoodfacts.org/api/docs)を使って価格情報を提供できます。大規模に価格情報を提供したい場合は、[contact@openfoodfacts.org](mailto:contact@openfoodfacts.org) までご連絡ください。
 
 ---
 
-## Do you consider scraping prices from retailers’ websites?
+## 小売店のウェブサイトから価格をスクレイピングすることは認められますか？
 
-For legal and technical reasons, we don’t consider scraping prices from retailers’ websites as a valid way to contribute to Open Prices. We want to make sure that the prices we collect are accurate and up-to-date, and receiving scraped prices from contributors doesn’t allow us to do that.
+法的・技術的な理由から、小売店のウェブサイトから価格をスクレイピングすることは、Open Prices への有効なコントリビューション方法とは見なしていません。収集する価格は正確で最新のものである必要がありますが、コントリビューターからスクレイピングした価格を受け取る方法ではそれができません。
 
 価格スクレイピングは、Open Prices の将来のバージョンでは検討中のオプションですが、HTML ページに基づいて価格を証明できるように、Open Prices 自体によって実行される予定です。
 
 ---
 
-## Why is Open Food Facts doing this (Open Prices)?
+## Open Food Facts が Open Prices に取り組むのはなぜですか？
 
-Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
+価格情報は、食料システムを理解するうえで何より重要です。食品のコストを理解し、より健康的な食生活を促進するための重要な要素でもあります。価格データをオープンにすることは、研究者やジャーナリスト、市民が、食品価格が地域や時間によってどのように変化するかをより深く理解する助けになります。
 
 ---
 
