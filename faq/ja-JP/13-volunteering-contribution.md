@@ -1,6 +1,6 @@
 ---
-title: "{{< fa edit size=2x >}} Volunteering / Contribution"
-description: "3 questions"
+title: "{{< fa edit size=2x >}} ボランティア／コントリビューション"
+description: "3件の質問"
 lang: en-gb
 order: 13
 category-level: 0
@@ -9,29 +9,29 @@ icon: 編集
 
 {{< fa "編集" size=3x >}}
 
-## Is there a way to remove uploaded images for products?
+## 製品にアップロードした画像を削除する方法はありますか？
 
-Only moderators can remove photos, to avoid potential vandalism.
+いたずらや荒らしを防ぐため、写真を削除できるのはモデレーターのみです。
 
-Just ask on Slack or at **contact@openfoodfacts.org** to remove your duplicates or any inappropriate photos (you should try to provide the barcode number or URL to so).
+重複した写真や不適切な写真の削除は、Slack または **contact@openfoodfacts.org** までご連絡ください（その際、バーコード番号や URL をお知らせいただくとスムーズです）。
 
-We also have a new image report API if you're a programmer.
-
----
-
-## I'm a designer. How can I help ?
-
-We coordinate all design related activities on [https://github.com/openfoodfacts/openfoodfacts-design](https://github.com/openfoodfacts/openfoodfacts-design) and on a dedicated chat channel. We regularly do team meetings and brainjams on specific challenges.
+プログラマーの方には、画像を通報するための新しい API もご用意しています。
 
 ---
 
-## In some cases the same product can have different nutritional values for each country, how is this handled in Open Food Facts ?
+## デザイナーの方へどのように協力できますか？
 
-99% of the time, producers will create different barcodes for different versions of their products. A famous example is the difference between French and German Nutella in terms of thickness, due to difference in bread across countries. 2 different formulas, 2 different barcodes.
+デザイン関連の活動はすべて [https://github.com/openfoodfacts/openfoodfacts-design](https://github.com/openfoodfacts/openfoodfacts-design) と専用のチャットチャンネルで調整しています。チームミーティングや、特定の課題についてアイデアを出し合うブレインジャムを定期的に開催しています。
 
-Barcode clash can however happen on shorter codes (EAN-8) that are typically reused by some stores across Europe and the US. We don't currently handle those barcode clashes, but it should be doable to do so by getting the user's general location (it's even more rare to have barcode clashes within a country).
+---
 
-In the long term, we encourage producers to move to EAN-13 to avoid those barcode clashes.
+## 同じ製品でも国ごとに栄養成分値が異なる場合がありますが、Open Food Facts ではどのように扱っていますか？
+
+ほとんどの場合（99%）、生産者は製品のバージョンごとに異なるバーコードを作成します。有名な例としては、国によってパンが異なることに起因する、フランスとドイツの Nutella の固さの違いが挙げられます。配合が2通りなら、バーコードも2通り。
+
+ただし、ヨーロッパやアメリカの一部の店舗で使い回されている短いコード（EAN-8）では、バーコードの重複が起こる可能性があります。現在、こうしたバーコードの重複には対応していませんが、ユーザーの大まかな位置情報を取得することで対応できる見込みです（同じ国の中でのバーコードの重複はさらにまれです）。
+
+長期的には、こうしたバーコードの重複を避けるため、生産者に EAN-13 への移行を呼びかけています。
 
 ---
 
