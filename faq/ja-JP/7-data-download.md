@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cloud-download size=2x >}} Data download"
-description: "1 question"
+title: "{{< fa cloud-download size=2x >}} データのダウンロード"
+description: "1件の質問"
 lang: en-gb
 order: 7
 category-level: 0
@@ -9,13 +9,13 @@ icon: cloud-download
 
 {{< fa "cloud-download" size=3x >}}
 
-## Where to get the data for a specific country?
+## 特定の国のデータはどこで入手できますか？
 
-Currently, there are no exports dedicated to specific countries.
+現在、特定の国専用のエクスポートはありません。
 
-There are many ways to use our different exports combined with different tools to select the data related to a specific country.
+エクスポートした各種データとさまざまなツールを組み合わせて、特定の国のデータを抽出する方法はたくさんあります。
 
-You can have a look at [some of this techniques on our wiki](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
+[こうした手法の一部はウィキでご覧いただけます](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data)。
 
 ---
 
