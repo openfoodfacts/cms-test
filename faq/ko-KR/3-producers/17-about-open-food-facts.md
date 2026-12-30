@@ -1,27 +1,27 @@
 ---
-title: "{{< fa info-circle size=2x >}} About Open Food Facts"
+title: "{{< fa info-circle size=2x >}} Open Food Facts에 관해"
 description: "4 questions"
 lang: en-gb
 order: 17
 category-level: 1
-icon: info-circle
+icon: 정보 서클
 ---
 
-{{< fa "info-circle" size=3x >}}
+{{< fa "정보 서클" size=3x >}}
 
-## What type of information should be shared?
+## 어떤 정보를 공유해야 할까요?
 
-Any information you have is welcome, from nutritional information to packaging information.
+영양 정보부터 포장 정보까지, 어떤 정보든 환영합니다.
 
-This makes it possible to establish a complete file, to calculate all the scores with precision and more generally a transparency appreciated by consumers.
+이를 통해 완전한 파일을 구축하고 모든 점수를 정확하게 계산할 수 있으며, 더 나아가 소비자들이 높이 평가하는 투명성을 제공할 수 있습니다.
 
-However we do recommend you prioritize the following fields:
+하지만 저희는 다음 필드를 우선적으로 입력하실 것을 권장합니다:
 
-- Nutritional information
-- Product category (e.g. drinks, cheese, yogurt, etc.)
-- Name of the product
-- Allergens
-- and the ingredients, this field is not mandatory but recommended for an optimal usage and determination of the scores
+- 영양 정보
+- 제품 카테고리(예: 음료, 치즈, 호상요거트 등)
+- 제품명
+- 알레르기 정보
+- 원료 정보는 필수 입력 사항은 아니지만, 최적의 사용과 점수 산출을 위해 입력을 권장합니다.
 
 → For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
