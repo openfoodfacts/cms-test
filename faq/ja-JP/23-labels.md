@@ -1,6 +1,6 @@
 ---
-title: "{{< fa bookmark size=2x >}} Labels"
-description: "2 questions"
+title: "{{< fa bookmark size=2x >}} ラベル"
+description: "2件の質問"
 lang: en-gb
 order: 23
 category-level: 0
@@ -9,15 +9,15 @@ icon: bookmark
 
 {{< fa "bookmark" size=3x >}}
 
-## As a label, is it important to create an account ?
+## 認証ラベルの団体として、アカウントを作成する必要はありますか？
 
-As a label, as you are not the direct producer of the products, you do not need to create a producer’s account.
+認証ラベルの団体は、製品の直接の生産者ではないため、生産者アカウントを作成する必要はありません。
 
 ---
 
-## I am a label, how can I participate in the project?
+## 認証ラベルの団体ですが、プロジェクトに参加するにはどうすればよいですか？
 
-As a label the most relevant thing to do is to contact us **(producers@openfoodfacts.org)** and send us the list of the products on which your label is displayed so that we can add them on the related product sheets.
+認証ラベルの団体として最も有効なのは、**(producers@openfoodfacts.org)** までご連絡いただき、そのラベルが表示されている製品のリストをお送りいただくことです。いただいたリストをもとに、該当する製品ページにラベルを追加します。
 
 ---
 
