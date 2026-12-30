@@ -1,6 +1,6 @@
 ---
 title: "{{< fa paw size=2x >}} Open Pet Food Facts"
-description: "2 questions"
+description: "2件の質問"
 lang: en-gb
 order: 10
 category-level: 0
@@ -9,21 +9,21 @@ icon: paw
 
 {{< fa "paw" size=3x >}}
 
-## Why is there no Nutri-Score for animals?
+## 動物向けのNutri-Scoreがないのはなぜですか？
 
-Each animal is different (a snake does not have the same nutritional needs as a cat or a dog)
+動物はそれぞれ異なります（ヘビの栄養ニーズは猫や犬と同じではありません）。
 
-Even within the same type of animal such as dogs, the nutritional needs vary according to the life of the sedentary lifestyle, a possible castration or diseases.
+犬などの同じ動物種の中でも、運動不足の生活スタイルや、去勢の有無、病気などによって必要な栄養は異なります。
 
-It is therefore complicated to calculate a score for animal feed without involving dozens of researchers and creating dozens of different algorithms, which has not been done to date.
+そのため、動物用飼料のスコアを算出するには、何十人もの研究者が関わり、何十種類もの異なるアルゴリズムを作る必要があり、簡単ではありません。こうした取り組みはこれまで行われていません。
 
 ---
 
-## Where can I find the Open Pet Food Facts API ?
+## Open Pet Food FactsのAPIはどこで確認できますか？
 
-Open Pet Food Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Pet Food Facts API.
+Open Pet Food FactsのAPIはOpen Food FactsのAPIと98%同じなので、Open Food FactsのAPIドキュメントを使えば、Open Pet Food FactsのAPIもおおむね把握できるはずです。
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+なお、ナレッジパネルやEco-Score、Nutri-Scoreといった機能には対応していません（テーマ上の理由か、古いコードベースによるものです）。
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
