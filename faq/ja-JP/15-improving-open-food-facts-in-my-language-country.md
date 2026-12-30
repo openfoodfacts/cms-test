@@ -1,6 +1,6 @@
 ---
-title: "{{< fa globe size=2x >}} Improving Open Food Facts in my language/country"
-description: "3 questions"
+title: "{{< fa globe size=2x >}} 自分の言語・国で Open Food Facts を改善する"
+description: "3件の質問"
 lang: en-gb
 order: 15
 category-level: 0
@@ -9,32 +9,30 @@ icon: globe
 
 {{< fa "globe" size=3x >}}
 
-## I would like to add a new logo for labels
+## ラベルの新しいロゴを追加したい
 
-Here is the process:
+手順は次のとおりです：
 
-- find the **canonical name** of the label in the [labels' taxonomy](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) (it's the first item in the list of the labels' synonyms, eg. en:100% vegetable)
+- [ラベルの分類体系（タクソノミー）](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) で、そのラベルの **正規名（canonical name）** を探します（ラベルの同義語リストの最初の項目です。例：en:100% vegetable）
 -
 
-**get the logo in a good quality**: avoid using the contributor's photo which are not suited for this case; most labels have official websistes high quality logos, sometimes in vector format (even better for us); as long as we use a logo to objectively inform about the presence of a
-label on the packaging of a product, there is no need to ask permission.
-----------------------------------------------------------------------------------------
+## **良質なロゴを用意する**：コントリビューターが撮影した写真はこの用途に適さないため、使わないでください。ほとんどのラベルは公式サイトで高品質のロゴを公開しており、ベクター形式のものもあります（ベクター形式は当プロジェクトにとってさらに好都合です）。製品のパッケージにラベルが付いていることを客観的に伝える目的でロゴを使用する限り、許可を求める必要はありません。
 
-**name the file like this**:   name-of-the-label.[width]x90.png  where width is the width for the logo when it is 90 pixels high. The filenames need to be unaccented, in lowercase and using "-" instead of spaces.
+**ファイル名は次のようにします**： name-of-the-label.[width]x90.png（width には、ロゴの高さが 90 ピクセルのときの幅を入れます）。ファイル名はアクセント記号なしの小文字にし、スペースの代わりに「-」を使用してください。
 
-- then add the logo in the directory that corresponds to its canonical name. If the canonical name is en:something, then they need to be in /en/. The root directory for logos is [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang)
+- 次に、その正規名に対応するディレクトリにロゴを追加します。正規名が en:something の場合は、/en/ に置く必要があります。ロゴのルートディレクトリは [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang) です。
 
 ---
 
-## How do I translate Open Food Facts to my language ?
+## Open Food Facts を自分の言語に翻訳するにはどうすればよいですか？
 
-Head over to [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
+[https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support) をご覧ください。
 
 ---
 
-## How do I translate this FAQ to my language ?
+## この FAQ を自分の言語に翻訳するにはどうすればよいですか？
 
-Please ask contact@openfoodfacts.org for edit access to the knowledge base.
+ナレッジベースの編集権限が必要な場合は、contact@openfoodfacts.org までご連絡ください。
 
 ---
 
