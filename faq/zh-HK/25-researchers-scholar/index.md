@@ -1,6 +1,6 @@
 ---
-title: "{{< fa graduation-cap size=2x >}} Researchers/Scholar"
-description: "1 subcategory"
+title: "{{< fa graduation-cap size=2x >}} 研究人員／學者"
+description: "1 個子類別"
 lang: en-gb
 order: 25
 category-level: 0
