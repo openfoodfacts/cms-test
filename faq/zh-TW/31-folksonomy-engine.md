@@ -11,7 +11,7 @@ icon: book
 
 ## Folksonomy Engine 是什麼？
 
-Folksonomy Engine 是一套系統，讓使用者可以為 Open Food Facts（全球最大的開放食品資料庫）中的食品新增自訂標籤或屬性。這讓人們能以全新的方式分類和描述食品，不受既有預設屬性的限制。
+Folksonomy Engine 是一套系統，讓用戶可以為 Open Food Facts（全球最大的開放食品資料庫）中的食品新增自訂標籤或屬性。這讓人們能以全新的方式分類和描述食品，不受既有預設屬性的限制。
 
 ---
 
