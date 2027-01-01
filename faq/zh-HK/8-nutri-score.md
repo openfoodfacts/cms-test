@@ -1,6 +1,6 @@
 ---
 title: "{{< fa heartbeat size=2x >}} Nutri-Score"
-description: "3 questions"
+description: "3 個問題"
 lang: en-gb
 order: 8
 category-level: 0
@@ -9,23 +9,23 @@ icon: heartbeat
 
 {{< fa "heartbeat" size=3x >}}
 
-## What should I do if the Nutri-Score of my products is not correct?
+## 如果我的產品 Nutri-Score 不正確，該怎麼辦？
 
-In the event of a problem with your Nutri-Score, check that your information is correct on the “modify” tab of your product sheet. If any information is missing or incorrect, do not hesitate to contact us at\*\* producers@openfoodfacts.org\*\*
-
----
-
-## What type of information should I provide so that the Nutri-Score is calculated as accurately as possible?
-
-The calculation of the Nutri-Score will be done with the nutritional table of your product.
-
-Don't forget to include the percentage of fruits, vegetables and nuts in your table, so that the calculated Nutri-Score is not incorrect.
+如果你的 Nutri-Score 出現問題，請檢查產品資料頁「修改」分頁上的資料是否正確。如有任何資料缺失或不正確，歡迎聯絡我們：\*\* producers@openfoodfacts.org\*\*
 
 ---
 
-## Where does the Nutri-Score come from ?
+## 我應提供哪類資訊，才能盡可能準確地計算 Nutri-Score？
 
-The Nutri-Score is managed by Santé Publique France. It summarizes the table of nutritional values ​​so that everyone can understand it. The goal is to provide access to clear and understandable nutritional information for everyone.
+Nutri-Score 會根據你產品的營養表計算。
+
+別忘了在表中列出水果、蔬菜及堅果的百分比，以免計算出的 Nutri-Score 出錯。
+
+---
+
+## Nutri-Score 從何而來？
+
+Nutri-Score 由 Santé Publique France 管理。它把營養數值表濃縮為人人也能明白的資訊。目標是讓所有人都能取得清晰、易明的營養資訊。
 
 ---
 
