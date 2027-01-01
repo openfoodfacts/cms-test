@@ -1,6 +1,6 @@
 ---
-title: "{{< fa industry size=2x >}} Producers"
-description: "6 subcategories"
+title: "{{< fa industry size=2x >}} 生產商"
+description: "6 個子分類"
 lang: en-gb
 order: 3
 category-level: 0
