@@ -1,6 +1,6 @@
 ---
-title: "{{< fa edit size=2x >}} Volunteering / Contribution"
-description: "3 questions"
+title: "{{< fa edit size=2x >}} 義工／貢獻"
+description: "3 個問題"
 lang: en-gb
 order: 13
 category-level: 0
@@ -9,29 +9,29 @@ icon: 編輯
 
 {{< fa "編輯" size=3x >}}
 
-## Is there a way to remove uploaded images for products?
+## 有方法移除已上載的產品圖片嗎？
 
-Only moderators can remove photos, to avoid potential vandalism.
+為免遭到惡意破壞，只有管理員可以移除相片。
 
-Just ask on Slack or at **contact@openfoodfacts.org** to remove your duplicates or any inappropriate photos (you should try to provide the barcode number or URL to so).
+只需在 Slack 或透過 **contact@openfoodfacts.org** 提出，以移除你的重複相片或任何不當相片（你應盡量提供條碼編號或 URL）。
 
-We also have a new image report API if you're a programmer.
-
----
-
-## I'm a designer. How can I help ?
-
-We coordinate all design related activities on [https://github.com/openfoodfacts/openfoodfacts-design](https://github.com/openfoodfacts/openfoodfacts-design) and on a dedicated chat channel. We regularly do team meetings and brainjams on specific challenges.
+如果你是程式設計員，我們也有新的圖片檢舉 API。
 
 ---
 
-## In some cases the same product can have different nutritional values for each country, how is this handled in Open Food Facts ?
+## 我是設計師。我可以怎樣幫忙？
 
-99% of the time, producers will create different barcodes for different versions of their products. A famous example is the difference between French and German Nutella in terms of thickness, due to difference in bread across countries. 2 different formulas, 2 different barcodes.
+我們在 [https://github.com/openfoodfacts/openfoodfacts-design](https://github.com/openfoodfacts/openfoodfacts-design) 及一個專屬聊天頻道上協調所有設計相關活動。我們會定期舉行團隊會議及針對特定挑戰的腦力激盪。
 
-Barcode clash can however happen on shorter codes (EAN-8) that are typically reused by some stores across Europe and the US. We don't currently handle those barcode clashes, but it should be doable to do so by getting the user's general location (it's even more rare to have barcode clashes within a country).
+---
 
-In the long term, we encourage producers to move to EAN-13 to avoid those barcode clashes.
+## 在某些情況下，同一產品在各國可能有不同的營養價值，Open Food Facts 如何處理？
+
+99% 的情況下，生產商會為產品的不同版本建立不同的條碼。一個著名的例子是法國與德國的 Nutella 在稠度上的差異，這是由於各國麵包的不同。兩種不同配方，兩個不同條碼。
+
+然而，較短的條碼（EAN-8）可能會出現條碼衝突，這些條碼通常由歐洲及美國的一些店舖重用。我們目前不處理這些條碼衝突，但透過取得使用者的大致位置應該可以做到（在同一國家內出現條碼衝突的情況更為罕見）。
+
+長遠而言，我們鼓勵生產商改用 EAN-13，以避免這些條碼衝突。
 
 ---
 
