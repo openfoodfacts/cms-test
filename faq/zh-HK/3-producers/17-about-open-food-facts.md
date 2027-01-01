@@ -1,6 +1,6 @@
 ---
-title: "{{< fa info-circle size=2x >}} About Open Food Facts"
-description: "4 questions"
+title: "{{< fa info-circle size=2x >}} 關於 Open Food Facts"
+description: "4 個問題"
 lang: en-gb
 order: 17
 category-level: 1
@@ -9,50 +9,50 @@ icon: info-circle
 
 {{< fa "info-circle" size=3x >}}
 
-## What type of information should be shared?
+## 應該分享哪些類型的資訊？
 
-Any information you have is welcome, from nutritional information to packaging information.
+任何你擁有的資訊都歡迎提供，由營養資訊到包裝資訊。
 
-This makes it possible to establish a complete file, to calculate all the scores with precision and more generally a transparency appreciated by consumers.
+這樣可以建立完整的檔案，精確計算各項評分，並更普遍地提供消費者所欣賞的透明度。
 
-However we do recommend you prioritize the following fields:
+不過，我們建議你優先提供以下欄位：
 
-- Nutritional information
-- Product category (e.g. drinks, cheese, yogurt, etc.)
-- Name of the product
-- Allergens
-- and the ingredients, this field is not mandatory but recommended for an optimal usage and determination of the scores
+- 營養資訊
+- 產品類別（例如飲品、芝士、乳酪等）
+- 產品名稱
+- 致敏原
+- 以及成分，此欄位並非強制，但建議提供，以達致最佳使用效果及評分釐定
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
-
----
-
-## Can I download Open Food Facts data?
-
-You can download all the data available on Open Food Facts. Beware, this requires a lot of disk space, a powerful computer if you want to use a spreadsheet or knowledge of R or Python otherwise.
-
-You can also download a subset of the data (your brand for example) thanks to the advanced search.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ 如欲了解更多詳情，歡迎 下載我們的[使用者指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 及／或參閱我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Is access to the Pro platform and the import of data free?
+## 我可以下載 Open Food Facts 的資料嗎？
 
-Absolutely, and it will be forever.All services provided by Open Food Facts are free of charge.  
-We are very pleased that you have decided to contribute your product data to food transparency, and we thank you for this.
+你可以下載 Open Food Facts 上所有可用的資料。請注意，這需要大量磁碟空間、一部效能強勁的電腦（如要使用試算表），否則需要具備 R 或 Python 的知識。
+
+你亦可以透過進階搜尋，下載資料的子集（例如你的品牌）。
+
+→ 如欲了解更多詳情，歡迎 下載我們的 [使用者指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 及／或參閱我們的 [影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## I would like to suggest improvements for the professional platform, how can I do so ?
+## 使用 Pro 平台及匯入資料是否免費？
 
-Thank you for your willingness to participate in food transparency!
+絕對免費，而且永遠免費。Open Food Facts 提供的所有服務均為免費。  
+我們非常高興你決定貢獻產品資料以促進食品透明度，並為此感謝你。
 
-The best way to share feedback is by filling in [this form](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit).
+---
 
-You can also contact us to make suggestions either via [our forum](https://forum.openfoodfacts.org/) or via [Slack](https://openfoodfacts.slack.com/ssb/redirect).
+## 我想為專業平台提出改善建議，可以怎樣做？
 
-Join our Slack and enter the channel #producers to get in touch with us.
+感謝你願意參與食品透明度！
+
+分享意見的最佳方式是填寫[此表格](https://docs.google.com/forms/d/1QSZ_v50Ueoe8JPCqivvcyEdv8AnsuUbrbKQQofSAMFc/edit).
+
+你亦可透過 [我們的論壇](https://forum.openfoodfacts.org/) 或 [Slack](https://openfoodfacts.slack.com/ssb/redirect). 聯絡我們提出建議。
+
+加入我們的 Slack 並進入 #producers 頻道與我們聯絡。
 
 ---
 
