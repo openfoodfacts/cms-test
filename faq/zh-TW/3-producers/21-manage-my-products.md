@@ -1,6 +1,6 @@
 ---
-title: "{{< fa box size=2x >}} Manage my products"
-description: "16 questions"
+title: "{{< fa box size=2x >}} 管理我的產品"
+description: "16 個問題"
 lang: en-gb
 order: 21
 category-level: 1
@@ -9,169 +9,167 @@ icon: box
 
 {{< fa "box" size=3x >}}
 
-## What guarantees the quality of the data in Open Food Facts?
+## Open Food Facts 如何確保資料品質？
 
-**To continuously improve the quality of the data we rely on 4 pillars:**
+**為了持續提升資料品質，我們仰賴 4 大支柱：**
 
-1. The community is constantly adding data and photos and is a veritable patrol of reviewers.
+1. 社群持續新增資料與照片，並組成一支名副其實的審查巡邏隊。
 
-2. We have set logic rules to identify errors on the product sheets.For example: if the sum of the weight of the ingredients is greater than the total weight of the product, there is an anomaly. We have around 50 others quality checks.
+2. 我們設定了邏輯規則，用來找出產品資料頁上的錯誤。例如：如果各成分重量加總大於產品總重量，就代表資料有異常。我們還有大約 50 項其他品質檢查。
 
-3. Thanks to Machine Learning, we limit the risk of input errors. Our technology allows us to extract textual data from photos taken by contributors
+3. 透過機器學習，我們降低了輸入錯誤的風險。我們的技術可以從貢獻者拍攝的照片中擷取文字資料
 
-4. Thanks to the support of Santé Publique France, we developed a portal allowing producers to upload their mass-produced data and thus correct/complete the community's contributions.
-
----
-
-## How to add products?
-
-To add products to our platform, you first need to decide how you want to proceed. There are 4 options:
-
-- **Manually**: if you have a small number of products, it is still possible to create each product sheet by hand on the Pro Platform.
-
-- **Via a spreadsheet import**: you can download the spreadsheet [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) provided by Open Food Facts, or import directly an extraction from your IT system into the Pro platform.
-
-- **Via product catalogues' connectors**. If you are client at EQUADIS, AGENA3000 or BAYARD, you can upload data in Open Food Facts in 1 click. If you are working with another PIM (Product Information Management), please contact us : producers@openfoodfacts.org
-
-- **Via a tailored connexion** between your company and Open Food Facts. If you count more than 1000 products in your portfolio, we can discuss the opportunity of build a specific connector to ease the data transfer.
-
-For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+4. 在 Santé Publique France 的支持下，我們開發了一個入口網站，讓生產者上傳其量產產品的資料，進而修正或補足社群的貢獻內容。
 
 ---
 
-## Is there a way to automate product updates to the public database?
+## 如何新增產品？
 
-Yes, if you use EQUADIS, AGENA3000 or BAYARD product catalogues, and set up the right configuration, the import can be done automatically and therefore update the product data on Open Food Facts.
+要將產品新增到我們的平台，首先需要決定你想採用哪種方式。共有 4 種選項：
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+- **手動建立**：如果你的產品數量不多，仍然可以在 Pro 平台上逐一建立每份產品資料頁。
 
----
+- **透過試算表匯入**：你可以下載 Open Food Facts 提供的試算表[範本](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl)，或直接將資訊系統匯出的資料匯入 Pro 平台。
 
-## Is the number of added products limited?
+- **透過產品目錄連接器**。如果你是 EQUADIS、AGENA3000 或 BAYARD 的客戶，只要按一下就能將資料上傳到 Open Food Facts。如果你使用其他 PIM（產品資訊管理）系統，請聯絡我們：producers@openfoodfacts.org
 
-There is no limit, you can upload the number of products you want on our platform.
+- **透過量身打造的連線**，串接你的公司與 Open Food Facts。如果你的產品組合超過 1000 項，我們可以討論建立專屬連接器，讓資料傳輸更輕鬆。
 
----
-
-## Is it possible to delete products that are no longer sold?
-
-If you want to remove a product that is no longer available on the market, you just have to check the box "this product is no longer sold" when you edit your product sheet.
-
-If you want to remove several products, we recommend you follow the procedure mentioned in the [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf), on p. 18.
-
-You can also contact us via producers@openfoodfacts.org if you have any questions.
-
-When the product is archived, it will no longer appear in Open Food Facts.It will however remain in our database so that we can keep a history of products sold over time.
+如欲了解更多詳情，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)，或觀看我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Does company information take precedence over information already present on the platform?
+## 有辦法自動更新公開資料庫中的產品資料嗎？
 
-When a producer places one of his products online with his producer account and a product sheet already exists, this will complete it.
+可以。如果你使用 EQUADIS、AGENA3000 或 BAYARD 的產品目錄，並完成正確的設定，就能自動匯入，進而更新 Open Food Facts 上的產品資料。
 
-The information that the producer will have posted will always have priority and he alone will be able to modify his products when the information is filled in.
-
-If the data sent via the platform is fragmented, the information added by the community from the packaging may complete it.
+→ 如需更多詳細資訊，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 和／或參考我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## In what format should I send my data?
+## 新增的產品數量有限制嗎？
 
-A [template](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) is provided by Open Food Facts.
-
-However, any spreadsheet format (xlsx, csv) will be importable in the platform.  
-Our algorithm is designed to automatically match the attributes from your file, with the ones present in Open Food Facts. Beware to always double-check the matching stage as you may need to adjust manually some of them.
-
-If your information is fragmented between several spreadsheets, you can import them consecutively - making sure to do the matching if the format changes.
-
-You can also import an Excel file in addition to an EQUADIS or AGENA3000 import, if the data is not yet in your information system. In these cases, don't forget to request an export to the public database from the interface.
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+沒有任何限制，你可以上傳任意數量的產品到我們的平台。
 
 ---
 
-## With which product catalogs are you integrated?
+## 可以刪除已停止販售的產品嗎？
 
-Manufacturers can now send their product data and photos in real time from **Equadis,** **AGENA3000 and BAYARD consulting** to Open Food Facts.
+如果你想移除已不再於市面上販售的產品，只要在編輯產品資料頁時勾選「此產品已不再販售」即可。
 
-You will of course also benefit from the reformulation suggestions and all the features of the platform.
+如果想移除多項產品，建議你依照[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Platform-User-Guide.pdf)第 18 頁所述的步驟操作。
 
-[Our blog post](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration) explains the steps to follow if you are an EQUADIS customer.
+如有任何疑問，也可以透過 producers@openfoodfacts.org 聯絡我們。
 
-If you are an AGENA3000 customer (Product A3 PIM INDUSTRY), you just have to select the recipient "Open Food Facts" when sending your product sheets. [More information on this blog post](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector).
-
-If you are a customer of another product data catalog (Salsify - ex-Alkemics, ConsoTrust, 1worldSync, Akeneo, PIMWorks, etc.) please let us know at [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org)
-
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+產品封存後，就不會再出現在 Open Food Facts 上。不過它仍會保留在我們的資料庫中，以便我們保存歷來販售產品的紀錄。
 
 ---
 
-## How to add products without barcodes via the Pro platform?
+## 公司提供的資訊會優先於平台上既有的資訊嗎？
 
-For products without a barcode, on the site or on the producer platform, there is a "Product without barcode" button in the left column which allows you to add them. An identifier is then generated automatically.
+當生產者用生產者帳號上架自家產品時，若該產品已有資料頁，就會在既有頁面上補充資訊。
 
----
+生產者發布的資訊一律優先，而且一旦資訊填寫完成，只有生產者本人能修改自家產品。
 
-## Can animal products, non-food products, cosmetics and other products be integrated into Open Food Facts?
-
-We have created specific projects for cosmetics, for animal feed, as well as for other products:Open Beauty Facts,Open Pet Food FactsandOpen Products Factsrespectively.
-We are therefore happy to be able to import your products into the project that suits them.
+如果透過平台傳送的資料較為零散，社群根據包裝補充的資訊可以將其補全。
 
 ---
 
-## Product data from my company is available on Open Food Facts. Is it possible to take control of the associated producer account?
+## 我應該以什麼格式傳送資料？
 
-Yes of course! You can take control of the associated producer account by creating an Open Food Facts account with your business address. When you register, mention the name of the organization present on the form to be able to access the corresponding producer space.
+Open Food Facts 提供了[範本](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl)。
 
-A short validation step will be necessary to ensure that you are indeed the producer.
+不過，任何試算表格式（xlsx、csv）都可以匯入平台。  
+我們的演算法會自動將你檔案中的屬性與 Open Food Facts 既有的屬性進行對應。請務必仔細核對對應結果，因為有些欄位可能需要手動調整。
 
-You will be able to complete the data, add images, obtain automatic recommendations for improving the Nutri-Score, and much more. All this is of course completely free. You can also connect a third-party product data management system such as EQUADIS , AGENA3000 and Bayard consulting.
+如果你的資訊分散在多份試算表中，可以依序匯入；若格式有變，請記得重新進行對應。
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+如果資料尚未納入你的資訊系統，除了 EQUADIS 或 AGENA3000 匯入之外，也可以另外匯入 Excel 檔案。在這些情況下，請別忘了在介面上要求將資料匯出到公開資料庫。
 
----
-
-## How long does it take for producer data to be updated on other app reusing Open Food Facts database?
-
-It depends on the apps. For those that use our APIs, which is the vast majority, it is immediate.  
-For the ones that use our daily exports, it's D+1 provided that they update it.
+→ 如需更多詳細資訊，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 和／或參考我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Does importing the data from a product record complete or overwrite the existing product record?
+## 你們與哪些產品目錄系統整合？
 
-We use the barcode to identify products, if you import a record with the same barcode as an existing record, the information will be merged.
+製造商現在可以從 **Equadis**、**AGENA3000 與 BAYARD consulting** 即時傳送產品資料和照片到 Open Food Facts。
 
-For data such as ingredient list, nutritional values (only one correct value possible), the data sent via the producer platform will overwrite the existing data.
+當然，你也能享有配方調整建議以及平台的所有功能。
 
-For data such as labels/categories/brands (several correct values possible), the information is merged. If data is incorrect on the public platform, you can modify the product sheet on the public platform to remove the incorrect values.
+如果你是 EQUADIS 的客戶，請參閱我們的[部落格文章](https://blog.openfoodfacts.org/en/news/real-time-product-data-from-producers-on-open-food-facts-thanks-to-the-new-equadis-integration)，了解應遵循的步驟。
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+如果你是 AGENA3000（Product A3 PIM INDUSTRY）的客戶，在傳送產品資料頁時，只要選擇收件對象「Open Food Facts」即可。更多資訊請見[這篇部落格文章](https://blog.openfoodfacts.org/en/news/share-your-product-data-in-1-click-with-the-new-agena3000-connector)。
 
----
+如果你使用的是其他產品資料目錄，例如 Salsify（前 Alkemics）、ConsoTrust、1worldSync、Akeneo、PIMWorks 等請透過 [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org) 告訴我們
 
-## Is the order of ingredients important?
-
-The order of the ingredientsis important: it represents the order by quantity.
-The best way to fill the ingredients is to follow exactly what is written on the packaging. That's why it is also so important to have photos of the ingredients printed.
+→ 如需更多詳細資訊，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 和／或參考我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
-## Can I send images via AGENA3000 too?
+## 如何透過 Pro 平台新增沒有條碼的產品？
 
-You can send images but in practice only the main image will be selected automatically, the other images will be sent, but not cropped / selected for ingredients, nutrition etc.
+對於沒有條碼的產品，網站和生產者平台上都有「無條碼產品」按鈕，位於左側欄，可用來新增這類產品。系統接著會自動產生一組識別碼。
 
 ---
 
-## How to access the Pro platform’s tutorials?
+## 動物性產品、非食品、化妝品和其他產品也能加入 Open Food Facts 嗎？
 
-You can access the pro platform’s tutorials:
+我們為化妝品、動物飼料以及其他產品分別建立了專屬專案：Open Beauty Facts、Open Pet Food Facts 和 Open Products Facts。因此，我們很樂意協助將你的產品匯入最合適的專案。
 
-- Via the pro platform itself: [https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+---
 
-- Directly on [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55)
+## 我們公司的產品資料已經在 Open Food Facts 上了。我可以接管相關的生產者帳號嗎？
 
-→ You can also download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
+當然可以！你可以用公司電子郵件地址建立 Open Food Facts 帳號，藉此接管相關的生產者帳號。註冊時，請填寫表單上的組織名稱，以便存取對應的生產者空間。
+
+我們會進行簡短的驗證程序，確認你確實是該產品的生產者。
+
+你可以補全資料、新增圖片、取得改善 Nutri-Score 的自動建議，還有更多功能。當然，這些全都完全免費。你也可以連接第三方產品資料管理系統，例如 EQUADIS、AGENA3000 和 Bayard consulting。
+
+→ 如欲了解更多詳情，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)，或觀看我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+
+---
+
+## 生產者提供的資料需要多久才會更新到其他重複使用 Open Food Facts 資料庫的應用程式？
+
+這取決於各應用程式。使用我們 API 的應用程式佔絕大多數，這類應用程式會立即更新。  
+使用我們每日匯出檔的應用程式，只要對方有更新，就會在隔天（D+1）同步。
+
+---
+
+## 匯入產品紀錄的資料時，會補全還是覆蓋既有的產品紀錄？
+
+我們以條碼識別產品。如果你匯入的紀錄與既有紀錄具有相同條碼，資訊會合併處理。
+
+對於成分表、營養價值（只可能有一個正確數值）等資料，透過生產者平台傳送的資料會覆蓋既有的資料。
+
+至於標籤、類別、品牌（可能有多個正確值）等資料，資訊則會合併。如果公開平台上的資料有誤，你可以到公開平台修改產品資料頁，移除錯誤的數值。
+
+→ 如欲了解更多詳情，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)，或觀看我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+
+---
+
+## 成分的排列順序重要嗎？
+
+成分的順序很重要：它代表依含量由多到少排列的順序。填寫成分的最佳方式，就是完全依照包裝上標示的內容。所以，拍下包裝上印製的成分標示照片也同樣重要。
+
+---
+
+## 我也可以透過 AGENA3000 傳送圖片嗎？
+
+你可以傳送圖片，但實際上只有主圖會自動被選取；其他圖片雖然會傳送，但不會被裁切或選取為成分、營養標示等圖片。
+
+---
+
+## 如何存取 Pro 平台的教學內容？
+
+你可以透過以下方式存取 Pro 平台的教學內容：
+
+- 透過 Pro 平台本身：[https://world.pro.openfoodfacts.org/](https://world.pro.openfoodfacts.org/)
+
+- 直接在 [YouTube](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) 上觀看
+
+→ 你也可以下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf)
 
 ---
 
