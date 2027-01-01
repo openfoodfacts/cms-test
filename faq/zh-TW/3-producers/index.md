@@ -1,6 +1,6 @@
 ---
-title: "{{< fa industry size=2x >}} Producers"
-description: "6 subcategories"
+title: "{{< fa industry size=2x >}} 生產者"
+description: "6 個子類別"
 lang: en-gb
 order: 3
 category-level: 0
@@ -13,7 +13,7 @@ listing:
   type: grid
   grid-columns: 4
   sort: "order"
-  fields: [ title, description ]
+  fields: [ title, 描述 ]
   page-size: 100
 ---
 
