@@ -23,7 +23,7 @@ icon: paw
 
 Open Pet Food Facts API 與 Open Food Facts API 有 98% 相同，因此如果你使用 Open Food Facts API 文件，應該就能相當清楚 Open Pet Food Facts API 的用法。
 
-請注意，知識面板、Eco-Score、Nutri-Score 等功能並未支援（原因可能是主題本身，或是程式碼庫較舊）。
+請注意，知識面板、環保評分、Nutri-Score 等功能並未支援（原因可能是主題本身，或是程式碼庫較舊）。
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
