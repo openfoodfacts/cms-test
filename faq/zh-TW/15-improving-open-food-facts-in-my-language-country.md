@@ -1,6 +1,6 @@
 ---
-title: "{{< fa globe size=2x >}} Improving Open Food Facts in my language/country"
-description: "3 questions"
+title: "{{< fa globe size=2x >}} 在我的語言／國家改善 Open Food Facts"
+description: "3 個問題"
 lang: en-gb
 order: 15
 category-level: 0
@@ -9,32 +9,32 @@ icon: globe
 
 {{< fa "globe" size=3x >}}
 
-## I would like to add a new logo for labels
+## 我想為標籤新增標誌
 
-Here is the process:
+流程如下：
 
-- find the **canonical name** of the label in the [labels' taxonomy](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) (it's the first item in the list of the labels' synonyms, eg. en:100% vegetable)
+- 在 [標籤分類法](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/labels.txt) 中找出該標籤的**標準名稱**（即標籤同義詞清單中的第一項，例如 en:100% vegetable）
 -
 
-**get the logo in a good quality**: avoid using the contributor's photo which are not suited for this case; most labels have official websistes high quality logos, sometimes in vector format (even better for us); as long as we use a logo to objectively inform about the presence of a
-label on the packaging of a product, there is no need to ask permission.
-----------------------------------------------------------------------------------------
+**取得高品質的標誌**：避免使用貢獻者的照片，那些照片並不適合這種用途；大多數標籤都有官方網站提供的高品質標誌，有時甚至是向量格式（對我們更好）；只要使用標誌是為了客觀告知產品包裝上
+是否有這項標籤，就不需要徵求許可。
+-----------------
 
-**name the file like this**:   name-of-the-label.[width]x90.png  where width is the width for the logo when it is 90 pixels high. The filenames need to be unaccented, in lowercase and using "-" instead of spaces.
+**檔案命名方式如下**：name-of-the-label.[width]x90.png，其中 width 是標誌高度為 90 像素時的寬度。檔名必須去除重音符號、全部使用小寫，並以「-」取代空格。
 
-- then add the logo in the directory that corresponds to its canonical name. If the canonical name is en:something, then they need to be in /en/. The root directory for logos is [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang)
-
----
-
-## How do I translate Open Food Facts to my language ?
-
-Head over to [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
+- 接著將標誌加入對應其標準名稱的目錄中。如果標準名稱是 en:something，就必須放在 /en/ 目錄中。標誌的根目錄是 [https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang](https://github.com/openfoodfacts/openfoodfacts-server/tree/main/html/images/lang)
 
 ---
 
-## How do I translate this FAQ to my language ?
+## 我要如何將 Open Food Facts 翻譯成我的語言？
 
-Please ask contact@openfoodfacts.org for edit access to the knowledge base.
+請前往 [https://wiki.openfoodfacts.org/Country_Support](https://wiki.openfoodfacts.org/Country_Support)
+
+---
+
+## 我要如何將這份常見問題翻譯成我的語言？
+
+請向 contact@openfoodfacts.org 申請知識庫的編輯權限。
 
 ---
 
