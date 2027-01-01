@@ -1,6 +1,6 @@
 ---
-title: "{{< fa file-o size=2x >}} School projects"
-description: "2 questions"
+title: "{{< fa file-o size=2x >}} 學校專案"
+description: "2 個問題"
 lang: en-gb
 order: 26
 category-level: 1
@@ -9,15 +9,15 @@ icon: file-o
 
 {{< fa "file-o" size=3x >}}
 
-## I have a school project to do, I want to use Open Food Facts’ data, can I do so?
+## 我有一個學校專案要做，想使用 Open Food Facts 的資料，可以嗎？
 
-Open Food Facts, is an open database, an open project which is operating under an ODbL license, therefore as long as you agree with the requirements of the ODbL license, you are welcome to re-use our data for your projects :).
+Open Food Facts 是一個開放資料庫，也是以 ODbL 授權運作的開放專案，因此只要你同意 ODbL 授權的條件，歡迎將我們的資料再利用於你的專案 :)。
 
 ---
 
-## How can I access/collect data for my projects ?
+## 我要如何為我的專案取得／收集資料？
 
-On Open Food Facts’ main page, at the top left corner of the screen, there’s a scrolling menu. At the bottom of it, you’ll find the “advanced search” option, on which you can click. It is then up to you to determine which criteria are the most relevant to your project(s). Once chosen, you’ll be able to download the obtained results by scrolling down at the bottom of the page and clicking on “Download results”.
+在 Open Food Facts 首頁的螢幕左上角，有一個可捲動的選單。選單底部有「進階搜尋」選項，點選即可。接下來就由你決定哪些條件最符合你的專案需求。選好之後，捲動到頁面底部並點選「下載結果」，即可下載取得的搜尋結果。
 
 ---
 
