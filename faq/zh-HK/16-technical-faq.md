@@ -1,6 +1,6 @@
 ---
-title: "{{< fa brands github size=2x >}} Technical FAQ"
-description: "1 question"
+title: "{{< fa brands github size=2x >}} 技術常見問題"
+description: "1 個問題"
 lang: en-gb
 order: 16
 category-level: 0
@@ -9,15 +9,15 @@ icon: brands github
 
 {{< fa "品牌" "github" size=3x >}}
 
-## Should I update all language files when I change a source string?
+## 更改來源字串時，我需要更新所有語言檔案嗎？
 
-No you don't. You just need to update the English one
+不需要。你只需更新英文版本
 
-- Create your PR
+- 建立你的 PR
 
-Once it's merged, we will rebase crowdin-trigger manually and the Crowdin translation system triggerd by GitHub Actions will do the rest for other languages.
+合併後，我們會手動重新整理 crowdin-trigger，而由 GitHub Actions 觸發的 Crowdin 翻譯系統會為其他語言完成餘下工作。
 
-GitHub bot then creates a new PR automatically that we then review.
+GitHub 機械人隨後會自動建立新的 PR，再由我們審核。
 
 ---
 
