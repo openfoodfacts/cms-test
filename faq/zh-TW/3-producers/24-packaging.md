@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cube size=2x >}} Packaging"
-description: "3 questions"
+title: "{{< fa cube size=2x >}} 包裝"
+description: "3 個問題"
 lang: en-gb
 order: 24
 category-level: 1
@@ -9,41 +9,41 @@ icon: cube
 
 {{< fa "cube" size=3x >}}
 
-## How can I add my packaging data to Open Food Facts?
+## 我要如何將包裝資料新增到 Open Food Facts？
 
-As a producer, the most efficient way to add packaging data to your products is by filling in this [excel spreadsheet](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl) the necessary information, from column "AU".
+身為生產者，要為產品新增包裝資料，最有效率的方式是填寫這份 [Excel 試算表](https://world.pro.openfoodfacts.org/cgi/generate_sample_import_file.pl)，從「AU」欄開始填入所需資訊。
 
-For each packaging component, you will need to enter:
+每個包裝元件都需要填寫：
 
-- The number of units (ex: **4** pots of yogurts)
+- 數量（例如：**4** 杯優格）
 
-- The shape (ex: **pot, lid, box, etc**)
+- 形狀（例如：**杯、蓋、盒等**）
 
-- The material (ex: **PET, paper, glass, etc**)
+- 材質（例如：**PET、紙、玻璃等**）
 
-- The recycling instruction (ex: **to recycle, to discard, etc**)
+- 回收指示（例如：**可回收、丟棄等**）
 
-- The weight of one empty unit (in gr)
+- 單一空包裝的重量（公克）
 
-- The net quantity of product contained per unit
+- 每單位所含產品的淨含量
 
-This spreadsheet can then be imported into our platform dedicated to professionals.
-
----
-
-## What is the Tackling Food Packaging project?
-
-The "Tackling Food Packaging" project consists of collecting detailed information on the packaging of the most consumed products (shape, material, sorting instructions, weight, capacity).
-
-Based on a participatory science approach, it will rely both on companies agreeing to share their packaging data and to play the game of transparency, and on citizens allowing the collection of information on products. This information will be freely reusable ("open data").
-
-**For more info:** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+填寫完成後，即可將這份試算表匯入我們專為專業人士打造的平台。
 
 ---
 
-## Even after the end of the Tackling Food Packaging project, can I still add my packaging data?
+## 「正視食品包裝」專案是什麼？
 
-Even after the end of the project, it is possible to add packaging data as the packaging fields will remain on our website.
+「正視食品包裝」專案旨在蒐集最常消費產品包裝的詳細資訊（形狀、材質、分類回收指示、重量、容量）。
+
+這個專案採用公民參與科學的方式，一方面仰賴企業願意分享包裝資料並實踐透明化，另一方面仰賴民眾協助蒐集產品資訊。這些資訊將可自由再利用（「開放資料」）。
+
+**更多資訊：** [https://blog.openfoodfacts.org/en/packaging-projet-producers](https://blog.openfoodfacts.org/en/packaging-projet-producers)
+
+---
+
+## 「正視食品包裝」專案結束後，我還能新增包裝資料嗎？
+
+即使專案結束，仍可新增包裝資料，因為包裝欄位會保留在我們的網站上。
 
 ---
 
