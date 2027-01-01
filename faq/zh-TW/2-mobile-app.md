@@ -1,6 +1,6 @@
 ---
-title: "{{< fa mobile size=2x >}} Mobile app"
-description: "4 questions"
+title: "{{< fa mobile size=2x >}} 行動應用程式"
+description: "4 個問題"
 lang: en-gb
 order: 2
 category-level: 0
@@ -9,44 +9,44 @@ icon: mobile
 
 {{< fa "mobile" size=3x >}}
 
-## How do I know which version of the app I'm using?
+## 我要如何知道自己在使用哪個版本的應用程式？
 
-Go to **Profile**,
-then **FAQ**, then **About this app.**
+前往**個人檔案**，
+接著點選**常見問題**，再點選**關於此應用程式。**
 
-You should
-see a version number like 3.4.5+662. Don't forget to tell us the make and model
-of the phone if it's debugging.
-
----
-
-## The app does not scan
-
-This may be due to
-
-- a network problem
-
-- a permissions problem
-
-- a barcode problem
-
-Send us an email via Profile >> Contact Us >> Send us an email.
-
-All relevant information should be attached to your request.
+你應該會
+看到類似 3.4.5+662 的版本編號。如果是除錯相關問題，別忘了告訴我們
+手機的品牌和型號。
 
 ---
 
-## How can I help with improving the mobile app ?
+## 應用程式無法掃描
 
-How can I help with improving the mobile app ?
+這可能是因為
 
-You can [do so on the Mobile app repository](https://github.com/openfoodfacts/smooth-app)
+- 網路問題
+
+- 權限問題
+
+- 條碼問題
+
+透過「個人檔案」→「聯絡我們」→「寄送電子郵件」寄信給我們。
+
+請在請求中附上所有相關資訊。
 
 ---
 
-## Where can I send feedback about the app ?
+## 我要如何協助改善行動應用程式？
 
-You can send feedback to mobile@openfoodfacts.org
+我要如何協助改善行動應用程式？
+
+你可以[在行動應用程式儲存庫中參與](https://github.com/openfoodfacts/smooth-app)
+
+---
+
+## 我可以在哪裡傳送關於應用程式的意見回饋？
+
+你可以將意見回饋寄到 mobile@openfoodfacts.org
 
 ---
 
