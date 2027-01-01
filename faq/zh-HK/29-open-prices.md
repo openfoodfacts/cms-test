@@ -1,6 +1,6 @@
 ---
 title: "{{< fa dollar size=2x >}} Open Prices"
-description: "3 questions"
+description: "3 個問題"
 lang: en-gb
 order: 29
 category-level: 0
@@ -9,23 +9,23 @@ icon: dollar
 
 {{< fa "dollar" size=3x >}}
 
-## I’m a retailer and I want to contribute prices. How can I do that?
+## 我是零售商，想貢獻價格。我可以怎樣做？
 
-You can contribute prices by using [our API](https://prices.openfoodfacts.org/api/docs). If you want to contribute prices at scale, please get in touch with us at [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
+如要貢獻價格，你可以使用 [我們的 API](https://prices.openfoodfacts.org/api/docs). 如果你想大規模貢獻價格，請透過以下電郵與我們聯絡： [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org).
 
 ---
 
-## Do you consider scraping prices from retailers’ websites?
+## 你們會考慮從零售商網站擷取價格嗎？
 
-For legal and technical reasons, we don’t consider scraping prices from retailers’ websites as a valid way to contribute to Open Prices. We want to make sure that the prices we collect are accurate and up-to-date, and receiving scraped prices from contributors doesn’t allow us to do that.
+基於法律及技術原因，我們不認為從零售商網站擷取價格是貢獻 Open Prices 的有效方式。我們希望確保所收集的價格準確且最新，而接收貢獻者擷取的價格無法讓我們做到這一點。
 
 價格抓取是未來版 Open Prices 中考慮的一個選項，但將由 Open Prices 本身完成，這樣我們就可以基於 HTML 頁面提供價格證明。
 
 ---
 
-## Why is Open Food Facts doing this (Open Prices)?
+## 為甚麼 Open Food Facts 要這樣做（Open Prices）？
 
-Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
+價格資訊對於理解食品系統至關重要。這是理解食品成本及推廣更健康飲食的關鍵因素。公開價格資料是讓研究人員、記者及公民更容易了解食品價格如何隨地區及時間變化的方法。
 
 ---
 
