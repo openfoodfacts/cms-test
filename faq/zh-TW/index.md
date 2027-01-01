@@ -1,6 +1,6 @@
 ---
 # To be translated (strings between quotation marks)
-title: "FAQ - English"
+title: "常見問題 - 英文"
 lang: "en-gb"
 
 # DO NOT TRANSLATE >>
@@ -13,11 +13,11 @@ listing:
   type: grid
   grid-columns: 4
   sort: "order"
-  fields: [ title, description ]
+  fields: [ title, 描述 ]
   page-size: 100
 
 # << DO NOT TRANSLATE
 ---
 
-# Frequently Asked Questions
+# 常見問題
 
