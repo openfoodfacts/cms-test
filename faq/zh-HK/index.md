@@ -1,6 +1,6 @@
 ---
 # To be translated (strings between quotation marks)
-title: "FAQ - English"
+title: "常見問題 - 英文"
 lang: "en-gb"
 
 # DO NOT TRANSLATE >>
