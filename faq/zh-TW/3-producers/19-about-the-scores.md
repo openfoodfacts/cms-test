@@ -1,6 +1,6 @@
 ---
-title: "{{< fa chart-line size=2x >}} About the scores"
-description: "3 questions"
+title: "{{< fa chart-line size=2x >}} 關於評分"
+description: "3 個問題"
 lang: en-gb
 order: 19
 category-level: 1
@@ -9,31 +9,31 @@ icon: chart-line
 
 {{< fa "chart-line" size=3x >}}
 
-## Who is responsible for calculating the footprint and/or score?
+## 由誰負責計算環境足跡和／或評分？
 
-The Nutri-Score, NOVA group and Eco-Score are calculated based on the data present in Open Food Facts. Our algorithms strictly follow the official methodologies of these scores.
-
----
-
-## What is the difference between the Eco-Score, the Nutri-Score and the NOVA group?
-
-The purpose of these indicators is to provide easy-to-understand information for the consumer.
-
-The [NOVA group](https://fr.openfoodfacts.org/nova) deals with the transformation of the product, the[Eco-Score](https://fr.openfoodfacts.org/ecoscore) with its environmental impact and the [Nutri-Score](https://fr.openfoodfacts.org/nutriscore) with the nutritional elements, knowing that the more a product has scores close to A, the more qualitative it is.
-
-The 3 scores do not deal with the same elements. It is therefore not possible to compare them with each other.
+Nutri-Score、NOVA 分組和 Eco-Score 都是根據 Open Food Facts 中現有的資料計算。我們的演算法嚴格遵循這些評分的官方方法。
 
 ---
 
-## Is it possible to simulate the Eco-Score or Nutri-Score of my products?
+## Eco-Score、Nutri-Score 和 NOVA 分組有什麼不同？
 
-By registering on the producers' platform and upload your products' data, you can compute the Nutri-Score and Eco-Score associated with your products.
+這些指標的目的是為消費者提供容易理解的資訊。
+
+[NOVA 分組](https://fr.openfoodfacts.org/nova) 關注產品的加工程度，[Eco-Score](https://fr.openfoodfacts.org/ecoscore) 關注環境影響，[Nutri-Score](https://fr.openfoodfacts.org/nutriscore) 則關注營養成分；產品評分越接近 A，品質就越好。
+
+這 3 種評分處理的要素不同。因此無法互相比較。
+
+---
+
+## 我可以模擬自己產品的 Eco-Score 或 Nutri-Score 嗎？
+
+在生產者平台註冊並上傳產品資料後，就能計算出產品對應的 Nutri-Score 和 Eco-Score。
 
 
 
-However, you must delete it once the simulation has been carried out so that it is not exported to the public platform with the products already marketed in your range.
+不過，模擬完成後，你必須將其刪除，以免它連同你產品系列中已上市的產品一起匯出到公開平台。
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ 如需更多詳細資訊，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 和／或參考我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
