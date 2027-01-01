@@ -1,6 +1,6 @@
 ---
-title: "{{< fa newspaper size=2x >}} Press & Media Requests"
-description: "1 question"
+title: "{{< fa newspaper size=2x >}} 傳媒及媒體查詢"
+description: "1 個問題"
 lang: en-gb
 order: 14
 category-level: 0
@@ -9,9 +9,9 @@ icon: newspaper
 
 {{< fa "newspaper" size=3x >}}
 
-## How can I get press visuals on Open Food Facts?
+## 如何取得 Open Food Facts 的新聞圖片？
 
-Please contact : presse@openfoodfacts.org
+請聯絡：presse@openfoodfacts.org
 [https://blog.openfoodfacts.org/en/press-release-new-mobile-app](https://blog.openfoodfacts.org/en/press-release-new-mobile-app)
 
 ---
