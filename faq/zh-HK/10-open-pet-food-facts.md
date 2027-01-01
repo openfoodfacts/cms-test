@@ -1,6 +1,6 @@
 ---
 title: "{{< fa paw size=2x >}} Open Pet Food Facts"
-description: "2 questions"
+description: "2 個問題"
 lang: en-gb
 order: 10
 category-level: 0
@@ -9,21 +9,21 @@ icon: paw
 
 {{< fa "paw" size=3x >}}
 
-## Why is there no Nutri-Score for animals?
+## 為甚麼動物沒有 Nutri-Score？
 
-Each animal is different (a snake does not have the same nutritional needs as a cat or a dog)
+每種動物都不同（蛇的營養需求與貓或狗並不相同）
 
-Even within the same type of animal such as dogs, the nutritional needs vary according to the life of the sedentary lifestyle, a possible castration or diseases.
+即使在同一類動物（例如狗）之中，營養需求亦會因生活習慣、是否久坐、是否絕育或患病而有所不同。
 
-It is therefore complicated to calculate a score for animal feed without involving dozens of researchers and creating dozens of different algorithms, which has not been done to date.
+因此，要為動物飼料計算評分，必須動用數十名研究人員並建立數十種不同演算法，過程十分複雜，至今仍未做到。
 
 ---
 
-## Where can I find the Open Pet Food Facts API ?
+## 在哪裡可以找到 Open Pet Food Facts API？
 
-Open Pet Food Facts API is 98% the same as Open Food Facts API so if you use Open Food Facts API documentation you should have a pretty clear view of the Open Pet Food Facts API.
+Open Pet Food Facts API 與 Open Food Facts API 有 98% 相同，因此如果你使用 Open Food Facts API 說明，應該能相當清楚了解 Open Pet Food Facts API。
 
-Note that features like the Knowledge Panels, Eco-Score, Nutri-Score are not supported (either due to the topic, or to the old codebase).
+請注意，Knowledge Panels、Eco-Score、Nutri-Score 等功能並不支援（原因可能是主題不合，或程式碼庫過舊）。
 
 [https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-v2/)
 
