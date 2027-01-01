@@ -11,23 +11,23 @@ icon: chart-line
 
 ## 由誰負責計算環境足跡和／或評分？
 
-Nutri-Score、NOVA 分組和 Eco-Score 都是根據 Open Food Facts 中現有的資料計算。我們的演算法嚴格遵循這些評分的官方方法。
+Nutri-Score、NOVA 分組和環保評分都是根據 Open Food Facts 中現有的資料計算。我們的演算法嚴格遵循這些評分的官方方法。
 
 ---
 
-## Eco-Score、Nutri-Score 和 NOVA 分組有什麼不同？
+## 環保評分、Nutri-Score 和 NOVA 分組有什麼不同？
 
 這些指標的目的是為消費者提供容易理解的資訊。
 
-[NOVA 分組](https://fr.openfoodfacts.org/nova) 關注產品的加工程度，[Eco-Score](https://fr.openfoodfacts.org/ecoscore) 關注環境影響，[Nutri-Score](https://fr.openfoodfacts.org/nutriscore) 則關注營養成分；產品評分越接近 A，品質就越好。
+[NOVA 分組](https://fr.openfoodfacts.org/nova) 關注產品的加工程度，[環保評分](https://fr.openfoodfacts.org/ecoscore) 關注環境影響，[Nutri-Score](https://fr.openfoodfacts.org/nutriscore) 則關注營養成分；產品評分越接近 A，品質就越好。
 
 這 3 種評分處理的要素不同。因此無法互相比較。
 
 ---
 
-## 我可以模擬自己產品的 Eco-Score 或 Nutri-Score 嗎？
+## 我可以模擬自己產品的環保評分或 Nutri-Score 嗎？
 
-在生產者平台註冊並上傳產品資料後，就能計算出產品對應的 Nutri-Score 和 Eco-Score。
+在生產者平台註冊並上傳產品資料後，就能計算出產品對應的 Nutri-Score 和環保評分。
 
 
 
