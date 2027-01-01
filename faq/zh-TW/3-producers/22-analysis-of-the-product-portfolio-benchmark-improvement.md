@@ -1,6 +1,6 @@
 ---
-title: "{{< fa chart-bar size=2x >}} Analysis of the product portfolio (benchmark, improvement...)"
-description: "1 question"
+title: "{{< fa chart-bar size=2x >}} 產品組合分析（標竿比較、改善…）"
+description: "1 個問題"
 lang: en-gb
 order: 22
 category-level: 1
@@ -9,17 +9,17 @@ icon: chart-bar
 
 {{< fa "chart-bar" size=3x >}}
 
-## How to access the reformulation recommandation to improve the Nutri-Score of my products?
+## 如何取得改善產品 Nutri-Score 的配方調整建議？
 
-When you are on the home page of the Producers Platform:
+在生產者平台的首頁上：
 
-1. click on the link "→ Number of products with improvement opportunities" at the top of the page.
+1. 點擊頁面頂端的「→ 有改善空間的產品數量」連結。
 
-2. you can consult all the opportunities detected by our system to improve your products
+2. 你可以查看我們系統偵測到的所有產品改善機會
 
-3. clicking on a type of opportunity will lead you to the list of products that are subject to improvement.
+3. 點擊任一種改善機會，即可查看對應的可改善產品清單。
 
-→ For more details, we invite you to download our [user guide](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) and/or consult our [video tutorials](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
+→ 如需更多詳細資訊，歡迎下載我們的[使用指南](https://blog.openfoodfacts.org/en/EN-Pro-Plateform-User-Guide.pdf) 和／或參考我們的[影片教學](https://www.youtube.com/playlist?list=PLjAH-USadsF3xgSVfUUBS4we3XBr-1r55) :-)
 
 ---
 
