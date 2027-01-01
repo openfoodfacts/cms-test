@@ -1,6 +1,6 @@
 ---
-title: "{{< fa cloud-download size=2x >}} Data download"
-description: "1 question"
+title: "{{< fa cloud-download size=2x >}} 資料下載"
+description: "1 個問題"
 lang: en-gb
 order: 7
 category-level: 0
@@ -9,13 +9,13 @@ icon: cloud-download
 
 {{< fa "cloud-download" size=3x >}}
 
-## Where to get the data for a specific country?
+## 如何取得特定國家的資料？
 
-Currently, there are no exports dedicated to specific countries.
+目前沒有專為特定國家提供的匯出檔。
 
-There are many ways to use our different exports combined with different tools to select the data related to a specific country.
+有許多方法可以搭配運用我們的不同匯出檔與各式工具，篩選出與特定國家相關的資料。
 
-You can have a look at [some of this techniques on our wiki](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data).
+你可以參考我們維基上的[部分做法](https://wiki.openfoodfacts.org/Reusing_Open_Food_Facts_Data)。
 
 ---
 
